@@ -1,13 +1,15 @@
 {
-  "updated_at_utc": "2026-11-28T10:38:28.424347+00:00",
+  "updated_at_utc": "2026-11-29T10:36:46.228685+00:00",
   "catalog_channels": 240,
-  "channels_in_previous_tr": 147,
-  "missing_before_search": 93,
+  "channels_in_previous_tr": 146,
+  "missing_before_search": 94,
   "prior_validation_aware": true,
   "missing_names": [
+    "TRT 1",
     "TRT 4K",
     "TV8",
     "Kanal 7",
+    "TRT 2",
     "TYT Türk",
     "AKİT TV",
     "TurkHaber TV",
@@ -91,7 +93,6 @@
     "Can TV",
     "Cekmekoy TV",
     "IBB TV",
-    "Kanal 34",
     "Kanal 38",
     "TV 38",
     "TV 42",
@@ -103,6 +104,12 @@
   "search_delay_seconds": 3,
   "search_batches": [],
   "target_report": [
+    {
+      "name": "TRT 1",
+      "category": "Ulusal",
+      "files_matched": 0,
+      "candidates": 0
+    },
     {
       "name": "TRT 4K",
       "category": "Ulusal",
@@ -117,6 +124,12 @@
     },
     {
       "name": "Kanal 7",
+      "category": "Ulusal",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "TRT 2",
       "category": "Ulusal",
       "files_matched": 0,
       "candidates": 0
@@ -615,12 +628,6 @@
     },
     {
       "name": "IBB TV",
-      "category": "Yerel",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "Kanal 34",
       "category": "Yerel",
       "files_matched": 0,
       "candidates": 0
