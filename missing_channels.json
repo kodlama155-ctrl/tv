@@ -6,14 +6,21 @@
   "core_channels_device_restricted": 4,
   "core_channels_not_verified": 20,
   "status_counts": {
+    "restricted": 2,
     "verified": 50,
-    "restricted": 1,
     "geo-restricted": 7,
     "absent": 2,
-    "unknown": 6,
+    "unknown": 5,
     "device-restricted": 4
   },
   "missing_channels": [
+    {
+      "name": "TRT 1",
+      "expected_category": "Ulusal",
+      "status": "restricted",
+      "reason": "manifest HTTP 403",
+      "candidate_url": "https://tv-trt1.medya.trt.com.tr/master.m3u8"
+    },
     {
       "name": "TV8",
       "expected_category": "Ulusal",
@@ -41,13 +48,6 @@
       "status": "absent",
       "reason": "No candidate found in current sources",
       "candidate_url": ""
-    },
-    {
-      "name": "Meltem TV",
-      "expected_category": "Ulusal",
-      "status": "unknown",
-      "reason": "response is not HLS",
-      "candidate_url": "https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8"
     },
     {
       "name": "Kanal B",

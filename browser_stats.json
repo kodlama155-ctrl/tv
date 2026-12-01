@@ -1,22 +1,22 @@
 {
-  "updated_at_utc": "2026-11-30T11:41:49.981220+00:00",
+  "updated_at_utc": "2026-12-01T19:24:32.832911+00:00",
   "fallback_targets": 19,
   "pages_scanned": 19,
   "pages_with_candidates": 3,
-  "raw_candidates": 10,
-  "accepted_unique_candidates": 9,
+  "raw_candidates": 8,
+  "accepted_unique_candidates": 7,
   "probe_statuses": {
-    "restricted": 2,
+    "restricted": 1,
     "dead": 1,
-    "verified": 7
+    "verified": 6
   },
   "sources": [
     {
       "name": "A2",
       "page": "https://www.atv.com.tr/a2tv/canli-yayin",
       "status": "ok",
-      "network_events": 3,
-      "response_bodies_scanned": 415,
+      "network_events": 2,
+      "response_bodies_scanned": 1535,
       "candidates": [
         {
           "url": "https://trkvz.daioncdn.net/a2tv/a2tv.m3u8?ce=3&app=59363a60-be96-4f73-9eff-355d0ff2c758",
@@ -29,12 +29,6 @@
           "referer": "https://www.atv.com.tr/",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "via": "script-body"
-        },
-        {
-          "url": "https://trkvz-live.ercdn.net/a2tv/a2tv.m3u8",
-          "referer": "https://www.atv.com.tr/",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "via": "fetch-body"
         }
       ]
     },
@@ -43,7 +37,7 @@
       "page": "https://www.akittv.com.tr/canli-izle",
       "status": "ok",
       "network_events": 0,
-      "response_bodies_scanned": 82,
+      "response_bodies_scanned": 79,
       "candidates": []
     },
     {
@@ -66,8 +60,8 @@
       "name": "EKOTÜRK",
       "page": "https://www.ekoturk.com/canli-yayin/",
       "status": "ok",
-      "network_events": 27,
-      "response_bodies_scanned": 44,
+      "network_events": 20,
+      "response_bodies_scanned": 37,
       "candidates": [
         {
           "url": "https://cdn.ekoturk.net/hls/master.m3u8",
@@ -77,12 +71,6 @@
         },
         {
           "url": "https://cdn.ekoturk.net/hls/240p.m3u8",
-          "referer": "https://cdn.ekoturk.net/2.html?embed=1",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-          "via": "request"
-        },
-        {
-          "url": "https://cdn.ekoturk.net/hls/320p.m3u8",
           "referer": "https://cdn.ekoturk.net/2.html?embed=1",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "via": "request"
@@ -100,7 +88,7 @@
       "page": "https://www.fenerbahce.org/fenerbahcetv/canliyayin",
       "status": "ok",
       "network_events": 0,
-      "response_bodies_scanned": 12,
+      "response_bodies_scanned": 11,
       "candidates": []
     },
     {
@@ -108,7 +96,7 @@
       "page": "https://www.gzt.com/gzttv-canli-yayin",
       "status": "ok",
       "network_events": 0,
-      "response_bodies_scanned": 63,
+      "response_bodies_scanned": 65,
       "candidates": []
     },
     {
@@ -140,7 +128,7 @@
       "page": "https://www.showtv.com.tr/canli-yayin",
       "status": "ok",
       "network_events": 0,
-      "response_bodies_scanned": 141,
+      "response_bodies_scanned": 142,
       "candidates": []
     },
     {
@@ -148,7 +136,7 @@
       "page": "https://www.startv.com.tr/canli-yayin",
       "status": "ok",
       "network_events": 7,
-      "response_bodies_scanned": 134,
+      "response_bodies_scanned": 129,
       "candidates": [
         {
           "url": "https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9",
@@ -163,7 +151,7 @@
           "via": "script-body"
         },
         {
-          "url": "https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8yoahyn0d5uq&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3",
+          "url": "https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8yt08qxbrn0f&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3",
           "referer": "https://www.startv.com.tr/",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "via": "request"
@@ -175,7 +163,7 @@
       "page": "https://www.sozcu.com.tr/sozcu-tv-canli-yayin-wp7630113",
       "status": "ok",
       "network_events": 0,
-      "response_bodies_scanned": 329,
+      "response_bodies_scanned": 382,
       "candidates": []
     },
     {
@@ -183,7 +171,7 @@
       "page": "https://www.tele1.com.tr/canli-yayin",
       "status": "ok",
       "network_events": 0,
-      "response_bodies_scanned": 152,
+      "response_bodies_scanned": 99,
       "candidates": []
     },
     {
@@ -191,7 +179,7 @@
       "page": "https://www.tgrtbelgesel.com.tr/canli-yayin",
       "status": "ok",
       "network_events": 0,
-      "response_bodies_scanned": 104,
+      "response_bodies_scanned": 83,
       "candidates": []
     },
     {
@@ -199,7 +187,7 @@
       "page": "https://www.trtspor.com.tr/canli-yayin-izle/trt-3-spor",
       "status": "ok",
       "network_events": 0,
-      "response_bodies_scanned": 155,
+      "response_bodies_scanned": 132,
       "candidates": []
     },
     {
@@ -223,7 +211,7 @@
       "page": "https://beinsports.com.tr/canli-yayin",
       "status": "ok",
       "network_events": 0,
-      "response_bodies_scanned": 67,
+      "response_bodies_scanned": 68,
       "candidates": []
     }
   ]
