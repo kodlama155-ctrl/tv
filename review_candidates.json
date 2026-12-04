@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-03T00:42:22.267900+00:00",
-  "count": 52,
+  "updated_at_utc": "2026-12-04T03:22:58.730843+00:00",
+  "count": 51,
   "candidates": [
     {
       "name": "Al-Rafidain TV (720p) [Not 24/7]",
@@ -8,15 +8,6 @@
       "url": "https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8",
       "source_kind": "iptv_org",
       "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
-      "reason": "uncatalogued-tr-identity"
-    },
-    {
-      "name": "beIN Sports 1 Turk",
-      "tvg_id": "beINSports1Turk.tr@SD",
-      "url": "http://57.129.0.61:1990/stream/117/index.m3u8",
-      "source_repo": "SeaItSelf/iptv",
-      "source_path": "türk.m3u",
-      "source_updated": "2026-11-19T18:42:19Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -342,18 +333,18 @@
     {
       "name": "Show Turk (1080p)",
       "tvg_id": "ShowTurk.tr@SD",
-      "url": "https://raw.githubusercontent.com/bnyusuf67-crypto/streams/refs/heads/main/streams/shturk.m3u8",
-      "source_repo": "SeaItSelf/iptv",
-      "source_path": "türk.m3u",
-      "source_updated": "2026-11-19T18:42:19Z",
-      "reason": "uncatalogued-tr-identity"
-    },
-    {
-      "name": "Show Turk (1080p)",
-      "tvg_id": "ShowTurk.tr@SD",
       "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8",
       "source_kind": "iptv_org",
       "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
+      "name": "Tabii",
+      "tvg_id": "TABİİ.tr",
+      "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8",
+      "source_repo": "YosemiteSam6/turkiye-iptv-m3u-m3u8",
+      "source_path": "kanallar.m3u",
+      "source_updated": "2026-12-03T03:36:48Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
