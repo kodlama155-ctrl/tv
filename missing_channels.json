@@ -1,18 +1,18 @@
 {
   "standard": "Core Turkish TV lineup tracked against current Türksat and major IPTV platform channel lineups",
   "core_channels_total": 70,
-  "core_channels_verified": 52,
-  "core_channels_geo_restricted": 6,
-  "core_channels_device_restricted": 3,
-  "core_channels_not_verified": 18,
+  "core_channels_verified": 48,
+  "core_channels_geo_restricted": 7,
+  "core_channels_device_restricted": 4,
+  "core_channels_not_verified": 22,
   "status_counts": {
-    "verified": 52,
-    "restricted": 1,
+    "verified": 48,
+    "restricted": 2,
     "dead": 2,
+    "geo-restricted": 7,
     "absent": 2,
-    "unknown": 4,
-    "geo-restricted": 6,
-    "device-restricted": 3
+    "unknown": 5,
+    "device-restricted": 4
   },
   "missing_channels": [
     {
@@ -35,6 +35,13 @@
       "status": "dead",
       "reason": "manifest HTTP 404",
       "candidate_url": "https://turkmedya-live.ercdn.net/tv4/tv4.m3u8"
+    },
+    {
+      "name": "TRT 2",
+      "expected_category": "Ulusal",
+      "status": "geo-restricted",
+      "reason": "manifest HTTP 403",
+      "candidate_url": "https://tv-trt2.medya.trt.com.tr/master.m3u8"
     },
     {
       "name": "FM TV",
@@ -72,6 +79,13 @@
       "candidate_url": "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor"
     },
     {
+      "name": "FB TV",
+      "expected_category": "Spor",
+      "status": "device-restricted",
+      "reason": "manifest HTTP 403",
+      "candidate_url": "https://fbtv.fenerbahce.org/fenerbahcetv.stream_1080p/chunklist.m3u8"
+    },
+    {
       "name": "beIN Sports Haber",
       "expected_category": "Spor",
       "status": "device-restricted",
@@ -79,11 +93,25 @@
       "candidate_url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
     },
     {
+      "name": "TRT 3 Spor",
+      "expected_category": "Spor",
+      "status": "unknown",
+      "reason": "manifest HTTP 429",
+      "candidate_url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243"
+    },
+    {
       "name": "FX",
       "expected_category": "Film & Dizi",
       "status": "geo-restricted",
       "reason": "manifest HTTP 401",
       "candidate_url": "https://saran-live.ercdn.net/fx/index.m3u8"
+    },
+    {
+      "name": "TRT Çocuk",
+      "expected_category": "Çocuk",
+      "status": "restricted",
+      "reason": "manifest HTTP 403",
+      "candidate_url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
     },
     {
       "name": "BabyTV Türkiye",

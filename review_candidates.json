@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-04T03:22:58.730843+00:00",
-  "count": 51,
+  "updated_at_utc": "2026-12-05T10:54:10.033477+00:00",
+  "count": 56,
   "candidates": [
     {
       "name": "Al-Rafidain TV (720p) [Not 24/7]",
@@ -291,6 +291,15 @@
       "reason": "uncatalogued-tr-identity"
     },
     {
+      "name": "Koza TV",
+      "tvg_id": "KozaTV.tr",
+      "url": "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8",
+      "source_repo": "merihfiliz/m3u-tv-list",
+      "source_path": "tr-tv.m3u",
+      "source_updated": "2026-12-05T03:17:32Z",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
       "name": "Moj TV (1080p)",
       "tvg_id": "MojTV.tr@SD",
       "url": "https://mojhls.wns.live/hls/stream.m3u8",
@@ -304,6 +313,15 @@
       "url": "http://playhdnewjj.xyz:8080/recc121412/KVqfhtdJ2nQ7/174",
       "source_kind": "iptv_org",
       "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
+      "name": "NR1 Damar",
+      "tvg_id": "NR1.DAMAR.HD.tr",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8",
+      "source_repo": "merihfiliz/m3u-tv-list",
+      "source_path": "tr-tv.m3u",
+      "source_updated": "2026-12-05T03:17:32Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -339,12 +357,39 @@
       "reason": "uncatalogued-tr-identity"
     },
     {
+      "name": "Sinema 1",
+      "tvg_id": "SİNEMA.1002.tr",
+      "url": "https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8",
+      "source_repo": "merihfiliz/m3u-tv-list",
+      "source_path": "tr-tv.m3u",
+      "source_updated": "2026-12-05T03:17:32Z",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
+      "name": "Spacetoon Türkiye",
+      "tvg_id": "SPACETOON.tr",
+      "url": "https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8",
+      "source_repo": "merihfiliz/m3u-tv-list",
+      "source_path": "tr-tv.m3u",
+      "source_updated": "2026-12-05T03:17:32Z",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
       "name": "Tabii",
       "tvg_id": "TABİİ.tr",
       "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8",
       "source_repo": "YosemiteSam6/turkiye-iptv-m3u-m3u8",
       "source_path": "kanallar.m3u",
-      "source_updated": "2026-12-03T03:36:48Z",
+      "source_updated": "2026-12-04T05:04:35Z",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
+      "name": "Tabii TV",
+      "tvg_id": "tabii.TV.tr",
+      "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8?sid=IUlyczhCBES7nvvwJSIycw&bvr_flags=10&bvr_ch=tabiitv&bvr_bw=2800000",
+      "source_repo": "merihfiliz/m3u-tv-list",
+      "source_path": "tr-tv.m3u",
+      "source_updated": "2026-12-05T03:17:32Z",
       "reason": "uncatalogued-tr-identity"
     },
     {

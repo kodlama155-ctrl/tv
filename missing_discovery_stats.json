@@ -1,19 +1,21 @@
 {
-  "updated_at_utc": "2026-12-04T03:22:45.669022+00:00",
+  "updated_at_utc": "2026-12-05T10:53:57.231471+00:00",
   "catalog_channels": 240,
-  "channels_in_previous_tr": 145,
-  "missing_before_search": 95,
+  "channels_in_previous_tr": 138,
+  "missing_before_search": 102,
   "prior_validation_aware": true,
   "missing_names": [
     "TRT 4K",
     "TV8",
     "Kanal 7",
+    "TRT 2",
     "360",
     "TYT Türk",
     "AKİT TV",
     "TurkHaber TV",
     "A News",
     "DHA",
+    "Finans Turk TV",
     "Guneydogu TV",
     "Kudüs TV",
     "TRT Spor",
@@ -26,6 +28,8 @@
     "GEM Pixel",
     "Disney Junior",
     "BabyTV",
+    "TRT Çocuk",
+    "TRT Genc",
     "TRT Belgesel",
     "National Geographic",
     "National Geographic Wild",
@@ -41,6 +45,7 @@
     "Dream TV",
     "Number1 Rap TV",
     "Number1 Türk TV",
+    "KN Music TV",
     "Ada TV",
     "Kurdistan TV",
     "MyZen TV",
@@ -48,13 +53,14 @@
     "Finest TV",
     "TMB TV",
     "TV4",
+    "Semerkand TV",
     "Kanal 33",
     "Afroturk TV",
     "Alanya Posta TV",
     "Altas TV",
-    "Bir TV",
     "Cay TV",
     "Edessa TV",
+    "Elsharq TV",
     "Erzurum Web TV",
     "ETV Manisa",
     "Euro Star",
@@ -71,6 +77,8 @@
     "Öncü TV",
     "TV 1",
     "TV 52",
+    "TV Den",
+    "Aras TV",
     "Kanal B",
     "GZT",
     "S Sport",
@@ -94,7 +102,6 @@
     "Can TV",
     "Cekmekoy TV",
     "IBB TV",
-    "Kanal 34",
     "Kanal 38",
     "TV 38",
     "V TV",
@@ -119,6 +126,12 @@
     },
     {
       "name": "Kanal 7",
+      "category": "Ulusal",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "TRT 2",
       "category": "Ulusal",
       "files_matched": 0,
       "candidates": 0
@@ -155,6 +168,12 @@
     },
     {
       "name": "DHA",
+      "category": "Haber",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Finans Turk TV",
       "category": "Haber",
       "files_matched": 0,
       "candidates": 0
@@ -227,6 +246,18 @@
     },
     {
       "name": "BabyTV",
+      "category": "Çocuk",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "TRT Çocuk",
+      "category": "Çocuk",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "TRT Genc",
       "category": "Çocuk",
       "files_matched": 0,
       "candidates": 0
@@ -322,6 +353,12 @@
       "candidates": 0
     },
     {
+      "name": "KN Music TV",
+      "category": "Müzik",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
       "name": "Ada TV",
       "category": "Uluslararası",
       "files_matched": 0,
@@ -364,6 +401,12 @@
       "candidates": 0
     },
     {
+      "name": "Semerkand TV",
+      "category": "Dini",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
       "name": "Kanal 33",
       "category": "Yerel",
       "files_matched": 0,
@@ -388,12 +431,6 @@
       "candidates": 0
     },
     {
-      "name": "Bir TV",
-      "category": "Haber",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
       "name": "Cay TV",
       "category": "Yerel",
       "files_matched": 0,
@@ -402,6 +439,12 @@
     {
       "name": "Edessa TV",
       "category": "Yerel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Elsharq TV",
+      "category": "Uluslararası",
       "files_matched": 0,
       "candidates": 0
     },
@@ -497,6 +540,18 @@
     },
     {
       "name": "TV 52",
+      "category": "Yerel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "TV Den",
+      "category": "Yerel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Aras TV",
       "category": "Yerel",
       "files_matched": 0,
       "candidates": 0
@@ -635,12 +690,6 @@
     },
     {
       "name": "IBB TV",
-      "category": "Yerel",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "Kanal 34",
       "category": "Yerel",
       "files_matched": 0,
       "candidates": 0
