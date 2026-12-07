@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-06T10:34:53.986503+00:00",
-  "count": 56,
+  "updated_at_utc": "2026-12-07T11:45:10.144689+00:00",
+  "count": 59,
   "candidates": [
     {
       "name": "Al-Rafidain TV (720p) [Not 24/7]",
@@ -51,11 +51,29 @@
       "reason": "uncatalogued-tr-identity"
     },
     {
+      "name": "Cine 5",
+      "tvg_id": "Cine5.tr",
+      "url": "https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8",
+      "source_repo": "merihfiliz/m3u-tv-list",
+      "source_path": "tr-tv.m3u",
+      "source_updated": "2026-12-07T11:41:26Z",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
       "name": "Deha TV (720p) [Geo-blocked]",
       "tvg_id": "DehaTV.tr@SD",
       "url": "https://live.artidijitalmedya.com/artidijital_dehatv/dehatv/playlist.m3u8",
       "source_kind": "upstream",
       "source_name": "https://raw.githubusercontent.com/omerdenizhan/IPTV-M3U/refs/heads/main/m3u/turkiye-iptv-org.m3u",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
+      "name": "Fashion World",
+      "tvg_id": "FashionWorld.tr",
+      "url": "https://live.euromediacenter.com/fashionworld/tracks-v1a1/mono.m3u8",
+      "source_repo": "merihfiliz/m3u-tv-list",
+      "source_path": "tr-tv.m3u",
+      "source_updated": "2026-12-07T11:41:26Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -291,12 +309,12 @@
       "reason": "uncatalogued-tr-identity"
     },
     {
-      "name": "Koza TV",
-      "tvg_id": "KozaTV.tr",
-      "url": "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8",
+      "name": "Kral TV",
+      "tvg_id": "KRAL.TV.tr",
+      "url": "https://dogus-live.daioncdn.net/kraltv/kraltv.m3u8",
       "source_repo": "merihfiliz/m3u-tv-list",
       "source_path": "tr-tv.m3u",
-      "source_updated": "2026-12-06T10:31:41Z",
+      "source_updated": "2026-12-07T11:41:26Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -321,7 +339,7 @@
       "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8",
       "source_repo": "merihfiliz/m3u-tv-list",
       "source_path": "tr-tv.m3u",
-      "source_updated": "2026-12-06T10:31:41Z",
+      "source_updated": "2026-12-07T11:41:26Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -362,7 +380,7 @@
       "url": "https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8",
       "source_repo": "merihfiliz/m3u-tv-list",
       "source_path": "tr-tv.m3u",
-      "source_updated": "2026-12-06T10:31:41Z",
+      "source_updated": "2026-12-07T11:41:26Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -371,7 +389,7 @@
       "url": "https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8",
       "source_repo": "merihfiliz/m3u-tv-list",
       "source_path": "tr-tv.m3u",
-      "source_updated": "2026-12-06T10:31:41Z",
+      "source_updated": "2026-12-07T11:41:26Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -380,7 +398,7 @@
       "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8",
       "source_repo": "YosemiteSam6/turkiye-iptv-m3u-m3u8",
       "source_path": "kanallar.m3u",
-      "source_updated": "2026-12-05T13:09:28Z",
+      "source_updated": "2026-12-06T13:07:50Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -389,7 +407,7 @@
       "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8?sid=IUlyczhCBES7nvvwJSIycw&bvr_flags=10&bvr_ch=tabiitv&bvr_bw=2800000",
       "source_repo": "merihfiliz/m3u-tv-list",
       "source_path": "tr-tv.m3u",
-      "source_updated": "2026-12-06T10:31:41Z",
+      "source_updated": "2026-12-07T11:41:26Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -404,6 +422,14 @@
       "name": "Thaqalayn TV (480p)",
       "tvg_id": "ThaqalaynTV.tr@SD",
       "url": "http://62.60.207.173:8080/hls/thaqalayn/index.m3u8",
+      "source_kind": "iptv_org",
+      "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
+      "name": "Tivibu Spor (1080p)",
+      "tvg_id": "TivibuSpor.tr@SD",
+      "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8",
       "source_kind": "iptv_org",
       "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
       "reason": "uncatalogued-tr-identity"

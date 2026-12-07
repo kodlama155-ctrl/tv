@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-06T10:34:41.060871+00:00",
+  "updated_at_utc": "2026-12-07T11:44:57.152099+00:00",
   "catalog_channels": 240,
-  "channels_in_previous_tr": 140,
-  "missing_before_search": 100,
+  "channels_in_previous_tr": 141,
+  "missing_before_search": 99,
   "prior_validation_aware": true,
   "missing_names": [
     "TRT 4K",
@@ -17,7 +17,6 @@
     "DHA",
     "Guneydogu TV",
     "Kudüs TV",
-    "Mekameleen TV",
     "TRT Spor",
     "TRT Spor Yıldız",
     "FB TV",
@@ -45,7 +44,6 @@
     "Dream TV",
     "Number1 Rap TV",
     "KN Music TV",
-    "Number 1 Ask",
     "Ada TV",
     "Kurdistan TV",
     "MyZen TV",
@@ -57,6 +55,8 @@
     "Afroturk TV",
     "Alanya Posta TV",
     "Altas TV",
+    "ATV Alanya",
+    "Bir TV",
     "Cay TV",
     "Edessa TV",
     "Erzurum Web TV",
@@ -75,9 +75,7 @@
     "Öncü TV",
     "TV 1",
     "TV 52",
-    "TV Den",
     "Aras TV",
-    "TELE1",
     "Kanal B",
     "GZT",
     "S Sport",
@@ -93,6 +91,7 @@
     "TRT EBA Lise",
     "Üniversite TV",
     "Woman TV",
+    "Number 1 Türk",
     "Milyon TV",
     "ON Medya Haber",
     "A Türk Izmir",
@@ -178,12 +177,6 @@
     },
     {
       "name": "Kudüs TV",
-      "category": "Haber",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "Mekameleen TV",
       "category": "Haber",
       "files_matched": 0,
       "candidates": 0
@@ -351,12 +344,6 @@
       "candidates": 0
     },
     {
-      "name": "Number 1 Ask",
-      "category": "Müzik",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
       "name": "Ada TV",
       "category": "Uluslararası",
       "files_matched": 0,
@@ -419,6 +406,18 @@
     {
       "name": "Altas TV",
       "category": "Yerel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "ATV Alanya",
+      "category": "Yerel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Bir TV",
+      "category": "Haber",
       "files_matched": 0,
       "candidates": 0
     },
@@ -531,20 +530,8 @@
       "candidates": 0
     },
     {
-      "name": "TV Den",
-      "category": "Yerel",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
       "name": "Aras TV",
       "category": "Yerel",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "TELE1",
-      "category": "Haber",
       "files_matched": 0,
       "candidates": 0
     },
@@ -635,6 +622,12 @@
     {
       "name": "Woman TV",
       "category": "Belgesel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Number 1 Türk",
+      "category": "Müzik",
       "files_matched": 0,
       "candidates": 0
     },
