@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-08T13:16:55.683885+00:00",
+  "updated_at_utc": "2026-12-09T14:55:43.551945+00:00",
   "official_pages": 38,
-  "pages_ok": 34,
+  "pages_ok": 35,
   "pages_with_candidates": 13,
   "raw_candidates": 16,
   "accepted_unique_candidates": 14,
@@ -94,12 +94,12 @@
     {
       "name": "BengüTürk",
       "page": "https://www.benguturk.com/canli-yayin",
-      "status": "page_error",
-      "page_final_url": null,
+      "status": "ok",
+      "page_final_url": "https://www.benguturk.com/canli-yayin",
       "page_candidates": 0,
-      "aux_scanned": 0,
+      "aux_scanned": 1,
       "candidates": [],
-      "error": "HTTPError"
+      "identity_rejected_candidates": 0
     },
     {
       "name": "CNN Türk",
@@ -121,7 +121,7 @@
       "page_candidates": 1,
       "aux_scanned": 2,
       "candidates": [
-        "https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7&token=THVTMGNpZW5FNjNoTGhFZjhXdVh6bVBXMG9TNWdJRHI1eU5QYXhXTkJyVT0="
+        "https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7&token=MHlpTEU1ejJpNHcxUEVyQ2o0Yzdzb1ptM2pLSGcrcHVNcU5xNTBBeEtqTT0="
       ],
       "identity_rejected_candidates": 0
     },
@@ -304,7 +304,7 @@
       "page_candidates": 1,
       "aux_scanned": 2,
       "candidates": [
-        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=VmIxUDNZTHZSclhLQmdnZzM1MTJtbUJHOXVtbC8rbmhONnlPYW5taHFBVT0="
+        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=emRrUXR3YURDTlA3VmQvd0Z3M0d6VVBBaWFuK1g4cDBuN2IvS0MxNG5pRT0="
       ],
       "identity_rejected_candidates": 0
     },
