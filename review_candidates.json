@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-09T15:05:23.723423+00:00",
+  "updated_at_utc": "2026-12-10T17:03:03.338923+00:00",
   "count": 53,
   "candidates": [
     {
@@ -352,7 +352,7 @@
       "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8",
       "source_repo": "YosemiteSam6/turkiye-iptv-m3u-m3u8",
       "source_path": "kanallar.m3u",
-      "source_updated": "2026-12-08T15:20:10Z",
+      "source_updated": "2026-12-09T17:46:28Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -388,11 +388,11 @@
       "reason": "uncatalogued-tr-identity"
     },
     {
-      "name": "Trabzon Buyuksehir Belediyesi TV (1080p)",
+      "name": "Trabzon Buyuksehir Belediyesi TV",
       "tvg_id": "TrabzonBuyuksehirBelediyesiTV.tr@FHD",
       "url": "https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8",
-      "source_kind": "upstream",
-      "source_name": "https://raw.githubusercontent.com/omerdenizhan/IPTV-M3U/refs/heads/main/m3u/turkiye-iptv-org.m3u",
+      "source_kind": "iptv_org",
+      "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
       "reason": "uncatalogued-tr-identity"
     },
     {

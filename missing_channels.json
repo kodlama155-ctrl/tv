@@ -2,16 +2,16 @@
   "standard": "Core Turkish TV lineup tracked against current Türksat and major IPTV platform channel lineups",
   "core_channels_total": 70,
   "core_channels_verified": 49,
-  "core_channels_geo_restricted": 6,
+  "core_channels_geo_restricted": 7,
   "core_channels_device_restricted": 3,
   "core_channels_not_verified": 21,
   "status_counts": {
     "verified": 49,
-    "restricted": 2,
+    "restricted": 1,
     "dead": 2,
+    "geo-restricted": 7,
     "absent": 2,
     "unknown": 6,
-    "geo-restricted": 6,
     "device-restricted": 3
   },
   "missing_channels": [
@@ -35,6 +35,13 @@
       "status": "dead",
       "reason": "manifest HTTP 404",
       "candidate_url": "https://turkmedya-live.ercdn.net/tv4/tv4.m3u8"
+    },
+    {
+      "name": "TRT 2",
+      "expected_category": "Ulusal",
+      "status": "geo-restricted",
+      "reason": "manifest HTTP 403",
+      "candidate_url": "https://tv-trt2.medya.trt.com.tr/master.m3u8"
     },
     {
       "name": "FM TV",
@@ -105,13 +112,6 @@
       "status": "geo-restricted",
       "reason": "manifest HTTP 401",
       "candidate_url": "https://saran-live.ercdn.net/fx/index.m3u8"
-    },
-    {
-      "name": "TRT Çocuk",
-      "expected_category": "Çocuk",
-      "status": "restricted",
-      "reason": "manifest HTTP 403",
-      "candidate_url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
     },
     {
       "name": "BabyTV Türkiye",
