@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T17:04:47.434815+00:00",
+  "updated_at_utc": "2026-12-11T18:25:57.614533+00:00",
   "validation_mode": "Header-aware HLS manifest + variant + live-safe real media segment probes",
   "sources": [
     {
@@ -50,10 +50,10 @@
     {
       "url": "local:discovered.m3u",
       "status": "ok",
-      "entries": 245
+      "entries": 290
     }
   ],
-  "raw_entries": 1345,
+  "raw_entries": 1390,
   "priority_entries": 79,
   "reuse_validation_mode": false,
   "cached_output_entries": 0,
@@ -61,45 +61,45 @@
   "official_entries": 14,
   "turkuvaz_official_entries": 7,
   "browser_official_entries": 8,
-  "discovered_entries": 245,
+  "discovered_entries": 290,
   "targeted_missing_entries": 0,
-  "unique_entries": 407,
-  "unique_stream_candidates": 407,
-  "prevalidation_raw_candidates": 466,
+  "unique_entries": 450,
+  "unique_stream_candidates": 450,
+  "prevalidation_raw_candidates": 509,
   "prevalidation_rejected": {
     "uncatalogued": 6,
     "vod-or-event-like": 1
   },
   "prevalidation_review_candidates": 52,
   "semantic_channels": 234,
-  "fallback_channels": 43,
-  "turkey_device_channels": 147,
+  "fallback_channels": 65,
+  "turkey_device_channels": 149,
   "turkey_device_reasons": {
-    "curated-category": 147
+    "curated-category": 149
   },
-  "duplicate_stream_variants_collapsed": 173,
+  "duplicate_stream_variants_collapsed": 216,
   "filtered_private_style_entries": 331,
   "filtered_false_identity_entries": 4,
   "header_aware_entries": 48,
   "validation_cache_enabled": false,
   "validation_cache_hits": 0,
-  "validation_fresh_checks": 407,
+  "validation_fresh_checks": 450,
   "selected_stream_sources": {
-    "priority": 39,
+    "priority": 40,
+    "github_discovery": 4,
     "iptv_org": 141,
-    "upstream": 41,
-    "official_html": 7,
+    "upstream": 37,
+    "official_html": 8,
     "official_api": 2,
-    "official_browser": 2,
-    "github_discovery": 2
+    "official_browser": 2
   },
-  "domain_score_count": 196,
+  "domain_score_count": 200,
   "top_domain_scores": [
     {
-      "domain": "livetv.powerapp.com.tr",
-      "score": 89.29,
-      "samples": 9,
-      "verified": 9,
+      "domain": "rnttwmjcin.turknet.ercdn.net",
+      "score": 91.67,
+      "samples": 13,
+      "verified": 13,
       "restricted": 0,
       "unknown": 0,
       "dead": 0,
@@ -108,9 +108,20 @@
     },
     {
       "domain": "dogus.daioncdn.net",
-      "score": 88.46,
-      "samples": 8,
-      "verified": 8,
+      "score": 90.0,
+      "samples": 10,
+      "verified": 10,
+      "restricted": 0,
+      "unknown": 0,
+      "dead": 0,
+      "drm": 0,
+      "verified_rate": 100.0
+    },
+    {
+      "domain": "livetv.powerapp.com.tr",
+      "score": 90.0,
+      "samples": 10,
+      "verified": 10,
       "restricted": 0,
       "unknown": 0,
       "dead": 0,
@@ -119,20 +130,20 @@
     },
     {
       "domain": "live.artidijitalmedya.com",
-      "score": 87.25,
-      "samples": 46,
-      "verified": 41,
+      "score": 88.1,
+      "samples": 58,
+      "verified": 52,
       "restricted": 0,
       "unknown": 0,
-      "dead": 5,
+      "dead": 6,
       "drm": 0,
-      "verified_rate": 89.13
+      "verified_rate": 89.66
     },
     {
-      "domain": "cdn.ekoturk.net",
-      "score": 83.33,
-      "samples": 4,
-      "verified": 4,
+      "domain": "ciner.daioncdn.net",
+      "score": 86.36,
+      "samples": 6,
+      "verified": 6,
       "restricted": 0,
       "unknown": 0,
       "dead": 0,
@@ -140,7 +151,7 @@
       "verified_rate": 100.0
     },
     {
-      "domain": "ciner.daioncdn.net",
+      "domain": "cdn.ekoturk.net",
       "score": 83.33,
       "samples": 4,
       "verified": 4,
@@ -162,59 +173,48 @@
       "verified_rate": 100.0
     },
     {
+      "domain": "livetv.radyotvonline.net",
+      "score": 83.33,
+      "samples": 4,
+      "verified": 4,
+      "restricted": 0,
+      "unknown": 0,
+      "dead": 0,
+      "drm": 0,
+      "verified_rate": 100.0
+    },
+    {
       "domain": "trkvz-live.ercdn.net",
-      "score": 81.54,
-      "samples": 8,
-      "verified": 6,
+      "score": 82.86,
+      "samples": 9,
+      "verified": 7,
       "restricted": 2,
       "unknown": 0,
       "dead": 0,
       "drm": 0,
-      "verified_rate": 75.0
-    },
-    {
-      "domain": "b01c02nl.mediatriple.net",
-      "score": 81.25,
-      "samples": 15,
-      "verified": 12,
-      "restricted": 0,
-      "unknown": 3,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 80.0
-    },
-    {
-      "domain": "livetv.radyotvonline.net",
-      "score": 81.25,
-      "samples": 3,
-      "verified": 3,
-      "restricted": 0,
-      "unknown": 0,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 100.0
-    },
-    {
-      "domain": "rmtftbjlne.turknet.ercdn.net",
-      "score": 81.25,
-      "samples": 3,
-      "verified": 3,
-      "restricted": 0,
-      "unknown": 0,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 100.0
+      "verified_rate": 77.78
     },
     {
       "domain": "live.duhnet.tv",
-      "score": 80.5,
-      "samples": 5,
-      "verified": 4,
+      "score": 82.27,
+      "samples": 6,
+      "verified": 5,
       "restricted": 1,
       "unknown": 0,
       "dead": 0,
       "drm": 0,
-      "verified_rate": 80.0
+      "verified_rate": 83.33
+    },
+    {
+      "domain": "b01c02nl.mediatriple.net",
+      "score": 79.55,
+      "samples": 17,
+      "verified": 13,
+      "restricted": 0,
+      "unknown": 4,
+      "dead": 0,
+      "drm": 0,
+      "verified_rate": 76.47
     },
     {
       "domain": "ackaxsqacw.turknet.ercdn.net",
@@ -261,7 +261,29 @@
       "verified_rate": 100.0
     },
     {
+      "domain": "eustr73.mediatriple.net",
+      "score": 78.57,
+      "samples": 2,
+      "verified": 2,
+      "restricted": 0,
+      "unknown": 0,
+      "dead": 0,
+      "drm": 0,
+      "verified_rate": 100.0
+    },
+    {
       "domain": "helga.iptv2022.com",
+      "score": 78.57,
+      "samples": 2,
+      "verified": 2,
+      "restricted": 0,
+      "unknown": 0,
+      "dead": 0,
+      "drm": 0,
+      "verified_rate": 100.0
+    },
+    {
+      "domain": "hnpsechtsc.turknet.ercdn.net",
       "score": 78.57,
       "samples": 2,
       "verified": 2,
@@ -283,7 +305,7 @@
       "verified_rate": 100.0
     },
     {
-      "domain": "win8.yayin.com.tr",
+      "domain": "tv-trt2.medya.trt.com.tr",
       "score": 78.57,
       "samples": 2,
       "verified": 2,
@@ -292,68 +314,46 @@
       "dead": 0,
       "drm": 0,
       "verified_rate": 100.0
-    },
-    {
-      "domain": "tv.ensonhaber.com",
-      "score": 76.92,
-      "samples": 8,
-      "verified": 6,
-      "restricted": 0,
-      "unknown": 2,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 75.0
-    },
-    {
-      "domain": "tjktv-live.tjk.org",
-      "score": 75.62,
-      "samples": 3,
-      "verified": 2,
-      "restricted": 1,
-      "unknown": 0,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 66.67
     }
   ],
   "channel_name_sources": {
-    "turksat": 135,
-    "digiturk": 27,
-    "cleaned-source": 228,
-    "official-fallback": 17
+    "turksat": 154,
+    "digiturk": 33,
+    "cleaned-source": 244,
+    "official-fallback": 19
   },
   "stream_validation_statuses": {
-    "verified": 202,
-    "restricted": 42,
-    "unknown": 144,
-    "dead": 19
+    "verified": 237,
+    "restricted": 47,
+    "unknown": 143,
+    "dead": 23
   },
-  "verified_entries": 147,
-  "restricted_entries": 17,
-  "unknown_entries": 63,
-  "unknown_retry_candidates": 22,
-  "unknown_retry_skipped_verified_sibling": 123,
-  "unknown_retry_recovered": 1,
+  "verified_entries": 149,
+  "restricted_entries": 19,
+  "unknown_entries": 59,
+  "unknown_retry_candidates": 17,
+  "unknown_retry_skipped_verified_sibling": 126,
+  "unknown_retry_recovered": 0,
   "unknown_retry_delay_seconds": 3,
   "unknown_retry_workers": 12,
   "dead_entries": 7,
   "drm_entries": 0,
   "all_non_dead_non_drm_entries": 227,
-  "turkey_device_entries": 147,
+  "turkey_device_entries": 149,
   "turkey_device_geo_fallbacks": 0,
   "turkey_device_restricted_fallbacks": 0,
   "turkey_device_ephemeral_overrides": 0,
   "core_channels_total": 70,
-  "core_channels_verified": 49,
-  "core_channels_geo_restricted": 7,
+  "core_channels_verified": 50,
+  "core_channels_geo_restricted": 6,
   "core_channels_device_restricted": 3,
-  "core_channels_not_verified": 21,
+  "core_channels_not_verified": 20,
   "categories_verified": {
-    "Ulusal": 18,
-    "Haber": 29,
+    "Ulusal": 20,
+    "Haber": 30,
     "Spor": 5,
     "Film & Dizi": 4,
-    "Çocuk": 7,
+    "Çocuk": 6,
     "Belgesel": 5,
     "Dini": 10,
     "Müzik": 16,
@@ -362,12 +362,12 @@
     "Diğer": 0
   },
   "categories_restricted": {
-    "Ulusal": 3,
+    "Ulusal": 2,
     "Haber": 1,
     "Spor": 5,
-    "Film & Dizi": 1,
-    "Çocuk": 2,
-    "Belgesel": 4,
+    "Film & Dizi": 2,
+    "Çocuk": 3,
+    "Belgesel": 5,
     "Dini": 0,
     "Müzik": 1,
     "Yerel": 0,
@@ -375,12 +375,12 @@
     "Diğer": 0
   },
   "categories_unknown": {
-    "Ulusal": 1,
-    "Haber": 7,
+    "Ulusal": 0,
+    "Haber": 6,
     "Spor": 5,
-    "Film & Dizi": 1,
+    "Film & Dizi": 0,
     "Çocuk": 0,
-    "Belgesel": 12,
+    "Belgesel": 11,
     "Dini": 1,
     "Müzik": 4,
     "Yerel": 24,

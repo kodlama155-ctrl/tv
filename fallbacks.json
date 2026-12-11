@@ -1,23 +1,34 @@
 {
-  "updated_at_utc": "2026-12-10T17:04:47.395896+00:00",
-  "count": 43,
+  "updated_at_utc": "2026-12-11T18:25:57.576231+00:00",
+  "count": 65,
   "channels": {
     "ahaber": {
       "channel_key": "ahaber",
       "name": "A Haber",
       "primary_url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
-      "fallback_url": "https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8?st=GPmrBE9vqX1zj0RAvrF5Ww&e=1796966872",
+      "fallback_url": "https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8?st=cgmKtSzTaUOZEoK-tCsnpg&e=1797058125",
       "fallback_status": "verified",
       "fallback_source_kind": "official_api",
       "fallback_source_name": "turkuvaz_discovered.m3u",
       "fallback_user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
       "fallback_referrer": "https://www.ahaber.com.tr/video/canli-yayin"
     },
+    "aksutv": {
+      "channel_key": "aksutv",
+      "name": "Aksu TV",
+      "primary_url": "https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8",
+      "fallback_url": "https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/chunks.m3u8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "github_discovery",
+      "fallback_source_name": "discovered.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
     "anews": {
       "channel_key": "anews",
       "name": "A News",
       "primary_url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8",
-      "fallback_url": "https://trkvz-live.ercdn.net/anewshd/anewshd.m3u8?st=6MPvy5tDvT0xlIOweyDTZA&e=1796966879",
+      "fallback_url": "https://trkvz-live.ercdn.net/anewshd/anewshd.m3u8?st=MT2RK9kLGyWQ0dGw69o-9A&e=1797058133",
       "fallback_status": "verified",
       "fallback_source_kind": "official_api",
       "fallback_source_name": "turkuvaz_discovered.m3u",
@@ -28,7 +39,7 @@
       "channel_key": "apara",
       "name": "A Para",
       "primary_url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8",
-      "fallback_url": "https://trkvz-live.ercdn.net/aparahd/aparahd.m3u8?st=O3NOiD6ywiw4DGHO9X7YGg&e=1796966877",
+      "fallback_url": "https://trkvz-live.ercdn.net/aparahd/aparahd.m3u8?st=DMQgXtZH9bAX7Di1OpoOkQ&e=1797058130",
       "fallback_status": "verified",
       "fallback_source_kind": "official_api",
       "fallback_source_name": "turkuvaz_discovered.m3u",
@@ -50,7 +61,7 @@
       "channel_key": "aspor",
       "name": "A Spor",
       "primary_url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8",
-      "fallback_url": "https://trkvz.daioncdn.net/aspor/aspor.m3u8?ce=3&app=45f847c4-04e8-419a-a561-2ebf87084765&st=WCFfF-yRmRyBG3rOUSFgXw&e=1796966874",
+      "fallback_url": "https://trkvz.daioncdn.net/aspor/aspor.m3u8?ce=3&app=45f847c4-04e8-419a-a561-2ebf87084765&st=RRBIfnU4AlK68XrBETZu3A&e=1797058128",
       "fallback_status": "verified",
       "fallback_source_kind": "official_api",
       "fallback_source_name": "turkuvaz_discovered.m3u",
@@ -60,13 +71,13 @@
     "atv": {
       "channel_key": "atv",
       "name": "ATV",
-      "primary_url": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8",
-      "fallback_url": "https://trkvz-live.ercdn.net/atvhd/atvhd.m3u8?st=EBGEoagxyUlXBPFDlTp86w&e=1796966866",
+      "primary_url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
+      "fallback_url": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8",
       "fallback_status": "verified",
-      "fallback_source_kind": "official_api",
-      "fallback_source_name": "turkuvaz_discovered.m3u",
-      "fallback_user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-      "fallback_referrer": "https://www.atv.com.tr/canli-yayin"
+      "fallback_source_kind": "upstream",
+      "fallback_source_name": "https://raw.githubusercontent.com/omerdenizhan/IPTV-M3U/refs/heads/main/m3u/turkiye-iptv-org.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
     },
     "atvalanya": {
       "channel_key": "atvalanya",
@@ -123,6 +134,17 @@
       "fallback_user_agent": null,
       "fallback_referrer": null
     },
+    "cnbce": {
+      "channel_key": "cnbce",
+      "name": "CNBC-e",
+      "primary_url": "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8",
+      "fallback_url": "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8?tv=1",
+      "fallback_status": "verified",
+      "fallback_source_kind": "github_discovery",
+      "fallback_source_name": "discovered.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
     "cnnturk": {
       "channel_key": "cnnturk",
       "name": "CNN Türk",
@@ -145,6 +167,28 @@
       "fallback_user_agent": null,
       "fallback_referrer": null
     },
+    "diyanettv": {
+      "channel_key": "diyanettv",
+      "name": "Diyanet TV",
+      "primary_url": "https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8",
+      "fallback_url": "https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/mt_0.m3u8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "github_discovery",
+      "fallback_source_name": "discovered.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
+    "dreamturk": {
+      "channel_key": "dreamturk",
+      "name": "Dream Türk",
+      "primary_url": "https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8",
+      "fallback_url": "https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/track_4_1250/playlist.m3u8?",
+      "fallback_status": "verified",
+      "fallback_source_kind": "github_discovery",
+      "fallback_source_name": "discovered.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
     "ekoturk": {
       "channel_key": "ekoturk",
       "name": "EKOTÜRK",
@@ -155,6 +199,28 @@
       "fallback_source_name": "browser_discovered.m3u",
       "fallback_user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
       "fallback_referrer": "https://cdn.ekoturk.net/2.html?embed=1"
+    },
+    "ertv": {
+      "channel_key": "ertv",
+      "name": "ERTV",
+      "primary_url": "https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8",
+      "fallback_url": "https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/chunks.m3u8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "github_discovery",
+      "fallback_source_name": "discovered.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
+    "estv": {
+      "channel_key": "estv",
+      "name": "ES TV",
+      "primary_url": "https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8",
+      "fallback_url": "https://live.artidijitalmedya.com/artidijital_estv/estv/chunks.m3u8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "github_discovery",
+      "fallback_source_name": "discovered.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
     },
     "eurod": {
       "channel_key": "eurod",
@@ -189,6 +255,28 @@
       "fallback_user_agent": null,
       "fallback_referrer": null
     },
+    "htsportv": {
+      "channel_key": "htsportv",
+      "name": "HT Spor",
+      "primary_url": "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web",
+      "fallback_url": "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web&dfp_paln=AQzzBGQEBm1BO0E2iVe9tLfcsqJ3gAOMJ63P8Ch&ppid=675956db19f9bb686edda21d15d911e8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "github_discovery",
+      "fallback_source_name": "discovered.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
+    "kanal12": {
+      "channel_key": "kanal12",
+      "name": "Kanal 12",
+      "primary_url": "https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8",
+      "fallback_url": "https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/chunks.m3u8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "github_discovery",
+      "fallback_source_name": "discovered.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
     "kanal23": {
       "channel_key": "kanal23",
       "name": "Kanal 23",
@@ -197,6 +285,17 @@
       "fallback_status": "verified",
       "fallback_source_kind": "upstream",
       "fallback_source_name": "https://raw.githubusercontent.com/omerdenizhan/IPTV-M3U/refs/heads/main/m3u/turkiye-iptv-org.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
+    "kanal26": {
+      "channel_key": "kanal26",
+      "name": "Kanal 26",
+      "primary_url": "https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8",
+      "fallback_url": "https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/chunks.m3u8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "github_discovery",
+      "fallback_source_name": "discovered.m3u",
       "fallback_user_agent": null,
       "fallback_referrer": null
     },
@@ -233,6 +332,28 @@
       "fallback_user_agent": null,
       "fallback_referrer": null
     },
+    "kanalfirat": {
+      "channel_key": "kanalfirat",
+      "name": "Kanal Firat",
+      "primary_url": "https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8",
+      "fallback_url": "https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/chunks.m3u8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "github_discovery",
+      "fallback_source_name": "discovered.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
+    "kanalv": {
+      "channel_key": "kanalv",
+      "name": "Kanal V",
+      "primary_url": "https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8",
+      "fallback_url": "https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/chunks.m3u8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "github_discovery",
+      "fallback_source_name": "discovered.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
     "lifetv": {
       "channel_key": "lifetv",
       "name": "Life TV",
@@ -266,11 +387,44 @@
       "fallback_user_agent": null,
       "fallback_referrer": null
     },
+    "minikacocuk": {
+      "channel_key": "minikacocuk",
+      "name": "Minika Çocuk",
+      "primary_url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
+      "fallback_url": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "upstream",
+      "fallback_source_name": "https://raw.githubusercontent.com/omerdenizhan/IPTV-M3U/refs/heads/main/m3u/turkiye-iptv-org.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
+    "minikago": {
+      "channel_key": "minikago",
+      "name": "Minika GO",
+      "primary_url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
+      "fallback_url": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "upstream",
+      "fallback_source_name": "https://raw.githubusercontent.com/omerdenizhan/IPTV-M3U/refs/heads/main/m3u/turkiye-iptv-org.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
+    "nowtv": {
+      "channel_key": "nowtv",
+      "name": "NOW TV",
+      "primary_url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
+      "fallback_url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "upstream",
+      "fallback_source_name": "https://raw.githubusercontent.com/omerdenizhan/IPTV-M3U/refs/heads/main/m3u/turkiye-iptv-org.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
     "ntv": {
       "channel_key": "ntv",
       "name": "NTV",
       "primary_url": "https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web",
-      "fallback_url": "https://dogus.daioncdn.net/ntv/ntv_720p.m3u8",
+      "fallback_url": "https://dogus.daioncdn.net/ntv/ntv.m3u8?app=7c4bb802-0c41-409e-8cd2-799984995694",
       "fallback_status": "verified",
       "fallback_source_kind": "github_discovery",
       "fallback_source_name": "discovered.m3u",
@@ -379,8 +533,8 @@
     "showtv": {
       "channel_key": "showtv",
       "name": "Show TV",
-      "primary_url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8",
-      "fallback_url": "https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558",
+      "primary_url": "https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558",
+      "fallback_url": "https://ciner.daioncdn.net/showtv/showtv_1080p.m3u8?ex=1664766175&st=RBzhSuGauna0OGld-DJUVA&tv=1&sid=88iye2ldl2ew&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558&ce=3",
       "fallback_status": "verified",
       "fallback_source_kind": "github_discovery",
       "fallback_source_name": "discovered.m3u",
@@ -390,13 +544,24 @@
     "startv": {
       "channel_key": "startv",
       "name": "Star TV",
-      "primary_url": "https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=1740db13-3ee9-4858-8d2c-b1a9cfaa3718",
-      "fallback_url": "https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9",
+      "primary_url": "https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9",
+      "fallback_url": "https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=1740db13-3ee9-4858-8d2c-b1a9cfaa3718",
       "fallback_status": "verified",
       "fallback_source_kind": "official_browser",
       "fallback_source_name": "browser_discovered.m3u",
       "fallback_user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
       "fallback_referrer": "https://www.startv.com.tr/"
+    },
+    "sunrtv": {
+      "channel_key": "sunrtv",
+      "name": "Sun RTV",
+      "primary_url": "https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8",
+      "fallback_url": "https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/chunks.m3u8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "github_discovery",
+      "fallback_source_name": "discovered.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
     },
     "teve2": {
       "channel_key": "teve2",
@@ -425,6 +590,61 @@
       "name": "TJK TV",
       "primary_url": "https://tjktv-live.tjk.org/tjktv.m3u8",
       "fallback_url": "https://tjktv-live.tjk.org/tjktv_1080p.m3u8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "github_discovery",
+      "fallback_source_name": "discovered.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
+    "tontv": {
+      "channel_key": "tontv",
+      "name": "Ton TV",
+      "primary_url": "https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8",
+      "fallback_url": "https://live.artidijitalmedya.com/artidijital_tontv/tontv/chunks.m3u8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "github_discovery",
+      "fallback_source_name": "discovered.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
+    "trt1": {
+      "channel_key": "trt1",
+      "name": "TRT 1",
+      "primary_url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
+      "fallback_url": "http://89.187.191.41/TRT-1-HD-TR/video.m3u8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "github_discovery",
+      "fallback_source_name": "discovered.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
+    "trt2": {
+      "channel_key": "trt2",
+      "name": "TRT 2",
+      "primary_url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
+      "fallback_url": "http://tv-trt2.medya.trt.com.tr/master_1440.m3u8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "priority",
+      "fallback_source_name": "priority_sources.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
+    "trtavaz": {
+      "channel_key": "trtavaz",
+      "name": "TRT AVAZ",
+      "primary_url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
+      "fallback_url": "https://tv-trtavaz.medya.trt.com.tr/master_1440.m3u8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "github_discovery",
+      "fallback_source_name": "discovered.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
+    "trtdiyanetcocuk": {
+      "channel_key": "trtdiyanetcocuk",
+      "name": "TRT Diyanet Cocuk",
+      "primary_url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
+      "fallback_url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_1440.m3u8",
       "fallback_status": "verified",
       "fallback_source_kind": "github_discovery",
       "fallback_source_name": "discovered.m3u",
@@ -469,6 +689,28 @@
       "name": "TV 264",
       "primary_url": "https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8",
       "fallback_url": "https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8?md5=qb_9l3erQIDqZMjbKfALzA&expires=1651666386#all",
+      "fallback_status": "verified",
+      "fallback_source_kind": "github_discovery",
+      "fallback_source_name": "discovered.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
+    "tv41": {
+      "channel_key": "tv41",
+      "name": "TV 41",
+      "primary_url": "https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8",
+      "fallback_url": "https://live.artidijitalmedya.com/artidijital_tv41/tv41/chunks.m3u8",
+      "fallback_status": "verified",
+      "fallback_source_kind": "github_discovery",
+      "fallback_source_name": "discovered.m3u",
+      "fallback_user_agent": null,
+      "fallback_referrer": null
+    },
+    "ulketv": {
+      "channel_key": "ulketv",
+      "name": "Ülke TV",
+      "primary_url": "https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8",
+      "fallback_url": "https://livetv.radyotvonline.net/kanal7live/ulketv/chunklist.m3u8",
       "fallback_status": "verified",
       "fallback_source_kind": "github_discovery",
       "fallback_source_name": "discovered.m3u",

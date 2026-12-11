@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T16:56:06.751434+00:00",
+  "updated_at_utc": "2026-12-11T18:16:03.727596+00:00",
   "fallback_targets": 19,
   "pages_scanned": 19,
   "pages_with_candidates": 3,
@@ -16,7 +16,7 @@
       "page": "https://www.atv.com.tr/a2tv/canli-yayin",
       "status": "ok",
       "network_events": 2,
-      "response_bodies_scanned": 765,
+      "response_bodies_scanned": 621,
       "candidates": [
         {
           "url": "https://trkvz.daioncdn.net/a2tv/a2tv.m3u8?ce=3&app=59363a60-be96-4f73-9eff-355d0ff2c758",
@@ -37,7 +37,7 @@
       "page": "https://www.akittv.com.tr/canli-izle",
       "status": "ok",
       "network_events": 0,
-      "response_bodies_scanned": 58,
+      "response_bodies_scanned": 99,
       "candidates": []
     },
     {
@@ -45,7 +45,7 @@
       "page": "https://www.benguturk.com/canli-yayin",
       "status": "ok",
       "network_events": 0,
-      "response_bodies_scanned": 29,
+      "response_bodies_scanned": 30,
       "candidates": []
     },
     {
@@ -102,7 +102,7 @@
       "page": "https://www.gzt.com/gzttv-canli-yayin",
       "status": "ok",
       "network_events": 0,
-      "response_bodies_scanned": 60,
+      "response_bodies_scanned": 74,
       "candidates": []
     },
     {
@@ -134,7 +134,7 @@
       "page": "https://www.showtv.com.tr/canli-yayin",
       "status": "ok",
       "network_events": 0,
-      "response_bodies_scanned": 142,
+      "response_bodies_scanned": 125,
       "candidates": []
     },
     {
@@ -142,7 +142,7 @@
       "page": "https://www.startv.com.tr/canli-yayin",
       "status": "ok",
       "network_events": 7,
-      "response_bodies_scanned": 186,
+      "response_bodies_scanned": 188,
       "candidates": [
         {
           "url": "https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9",
@@ -157,7 +157,7 @@
           "via": "script-body"
         },
         {
-          "url": "https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8zor2mx2mv14&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3",
+          "url": "https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8zsinkldu2y3&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3",
           "referer": "https://www.startv.com.tr/",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
           "via": "request"
@@ -169,7 +169,7 @@
       "page": "https://www.sozcu.com.tr/sozcu-tv-canli-yayin-wp7630113",
       "status": "ok",
       "network_events": 0,
-      "response_bodies_scanned": 310,
+      "response_bodies_scanned": 373,
       "candidates": []
     },
     {
@@ -177,7 +177,7 @@
       "page": "https://www.tele1.com.tr/canli-yayin",
       "status": "ok",
       "network_events": 0,
-      "response_bodies_scanned": 117,
+      "response_bodies_scanned": 124,
       "candidates": []
     },
     {
@@ -201,7 +201,7 @@
       "page": "https://www.tv100.com/canli-yayin",
       "status": "ok",
       "network_events": 0,
-      "response_bodies_scanned": 11,
+      "response_bodies_scanned": 12,
       "candidates": []
     },
     {
@@ -209,7 +209,7 @@
       "page": "https://www.yabantv.com/broadcast/",
       "status": "ok",
       "network_events": 0,
-      "response_bodies_scanned": 46,
+      "response_bodies_scanned": 47,
       "candidates": []
     },
     {
