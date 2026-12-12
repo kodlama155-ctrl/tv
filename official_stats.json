@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-11T18:14:59.825419+00:00",
+  "updated_at_utc": "2026-12-12T16:56:39.867007+00:00",
   "official_pages": 38,
-  "pages_ok": 35,
-  "pages_with_candidates": 13,
-  "raw_candidates": 16,
-  "accepted_unique_candidates": 14,
+  "pages_ok": 34,
+  "pages_with_candidates": 12,
+  "raw_candidates": 15,
+  "accepted_unique_candidates": 13,
   "probe_statuses": {
-    "verified": 8,
-    "restricted": 6,
-    "unknown": 2
+    "restricted": 3,
+    "verified": 11,
+    "unknown": 1
   },
   "sources": [
     {
@@ -121,7 +121,7 @@
       "page_candidates": 1,
       "aux_scanned": 2,
       "candidates": [
-        "https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7&token=emk5TnJBVjFaZGVvZFVFR25vc0FiVTFGenhrckEwZlhsRzAyUmZjd3RCTT0="
+        "https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7&token=aGZCZDZxZVJhWDJMbnNuVXBMRTlpZzhiRlBZUzdQVnVlNkQ3ZHpUZ1QvMD0="
       ],
       "identity_rejected_candidates": 0
     },
@@ -304,7 +304,7 @@
       "page_candidates": 1,
       "aux_scanned": 2,
       "candidates": [
-        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=N1NrdFlhd0FTSGhtb2ZHSGZVUTlUT2o4TkpvN2hUQ1l4Tkc3enkyMHcrdz0="
+        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=K29yS205Wk13aFdZUkVpcE1vWVFKQlBWSzVCMnZtT1djRUFvbVduRTJVdz0="
       ],
       "identity_rejected_candidates": 0
     },
@@ -391,14 +391,12 @@
     {
       "name": "Vav TV",
       "page": "https://www.vavtv.com.tr/canli-yayin",
-      "status": "ok",
-      "page_final_url": "https://www.vavtv.com.tr/canli-yayin",
-      "page_candidates": 19,
+      "status": "page_error",
+      "page_final_url": null,
+      "page_candidates": 0,
       "aux_scanned": 0,
-      "candidates": [
-        "https://trkvz-live.ercdn.net/vavtv/vavtv.m3u8"
-      ],
-      "identity_rejected_candidates": 18
+      "candidates": [],
+      "error": "TimeoutError"
     },
     {
       "name": "Yaban TV",

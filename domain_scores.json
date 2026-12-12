@@ -1,17 +1,7 @@
 {
-  "updated_at_utc": "2026-12-11T18:25:57.570360+00:00",
+  "updated_at_utc": "2026-12-12T17:07:06.232923+00:00",
   "method": "Bayesian-smoothed reliability: verified=1.0, restricted=0.55, unknown=0.25, dead/drm=0; prior=70 over 5 samples",
   "domains": {
-    "rnttwmjcin.turknet.ercdn.net": {
-      "score": 91.67,
-      "samples": 13,
-      "verified": 13,
-      "restricted": 0,
-      "unknown": 0,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 100.0
-    },
     "dogus.daioncdn.net": {
       "score": 90.0,
       "samples": 10,
@@ -42,25 +32,25 @@
       "drm": 0,
       "verified_rate": 89.66
     },
-    "ciner.daioncdn.net": {
-      "score": 86.36,
-      "samples": 6,
-      "verified": 6,
+    "rnttwmjcin.turknet.ercdn.net": {
+      "score": 87.5,
+      "samples": 13,
+      "verified": 12,
       "restricted": 0,
-      "unknown": 0,
+      "unknown": 1,
       "dead": 0,
       "drm": 0,
-      "verified_rate": 100.0
+      "verified_rate": 92.31
     },
-    "cdn.ekoturk.net": {
-      "score": 83.33,
-      "samples": 4,
-      "verified": 4,
-      "restricted": 0,
+    "live.duhnet.tv": {
+      "score": 83.75,
+      "samples": 7,
+      "verified": 6,
+      "restricted": 1,
       "unknown": 0,
       "dead": 0,
       "drm": 0,
-      "verified_rate": 100.0
+      "verified_rate": 85.71
     },
     "listen.powerapp.com.tr": {
       "score": 83.33,
@@ -92,30 +82,30 @@
       "drm": 0,
       "verified_rate": 77.78
     },
-    "live.duhnet.tv": {
-      "score": 82.27,
-      "samples": 6,
-      "verified": 5,
-      "restricted": 1,
+    "b01c02nl.mediatriple.net": {
+      "score": 82.14,
+      "samples": 16,
+      "verified": 13,
+      "restricted": 0,
+      "unknown": 3,
+      "dead": 0,
+      "drm": 0,
+      "verified_rate": 81.25
+    },
+    "cdn.ekoturk.net": {
+      "score": 81.25,
+      "samples": 3,
+      "verified": 3,
+      "restricted": 0,
       "unknown": 0,
       "dead": 0,
       "drm": 0,
-      "verified_rate": 83.33
+      "verified_rate": 100.0
     },
-    "b01c02nl.mediatriple.net": {
-      "score": 79.55,
-      "samples": 17,
-      "verified": 13,
-      "restricted": 0,
-      "unknown": 4,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 76.47
-    },
-    "ackaxsqacw.turknet.ercdn.net": {
-      "score": 78.57,
-      "samples": 2,
-      "verified": 2,
+    "rmtftbjlne.turknet.ercdn.net": {
+      "score": 81.25,
+      "samples": 3,
+      "verified": 3,
       "restricted": 0,
       "unknown": 0,
       "dead": 0,
@@ -192,7 +182,7 @@
       "drm": 0,
       "verified_rate": 100.0
     },
-    "tv-trt2.medya.trt.com.tr": {
+    "tv-trtavaz.medya.trt.com.tr": {
       "score": 78.57,
       "samples": 2,
       "verified": 2,
@@ -202,7 +192,7 @@
       "drm": 0,
       "verified_rate": 100.0
     },
-    "tv-trtavaz.medya.trt.com.tr": {
+    "tv-trtcocuk.medya.trt.com.tr": {
       "score": 78.57,
       "samples": 2,
       "verified": 2,
@@ -242,6 +232,16 @@
       "drm": 0,
       "verified_rate": 100.0
     },
+    "ciner.daioncdn.net": {
+      "score": 78.18,
+      "samples": 6,
+      "verified": 4,
+      "restricted": 2,
+      "unknown": 0,
+      "dead": 0,
+      "drm": 0,
+      "verified_rate": 66.67
+    },
     "tv.ensonhaber.com": {
       "score": 76.92,
       "samples": 8,
@@ -262,15 +262,15 @@
       "drm": 0,
       "verified_rate": 66.67
     },
-    "1.rtmp.org": {
-      "score": 75.0,
-      "samples": 1,
-      "verified": 1,
-      "restricted": 0,
+    "trt.daioncdn.net": {
+      "score": 75.62,
+      "samples": 3,
+      "verified": 2,
+      "restricted": 1,
       "unknown": 0,
       "dead": 0,
       "drm": 0,
-      "verified_rate": 100.0
+      "verified_rate": 66.67
     },
     "139.162.182.79": {
       "score": 75.0,
@@ -283,26 +283,6 @@
       "verified_rate": 100.0
     },
     "190.93.224.42": {
-      "score": 75.0,
-      "samples": 1,
-      "verified": 1,
-      "restricted": 0,
-      "unknown": 0,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 100.0
-    },
-    "2.rtmp.org": {
-      "score": 75.0,
-      "samples": 1,
-      "verified": 1,
-      "restricted": 0,
-      "unknown": 0,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 100.0
-    },
-    "54.36.110.140": {
       "score": 75.0,
       "samples": 1,
       "verified": 1,
@@ -332,7 +312,7 @@
       "drm": 0,
       "verified_rate": 100.0
     },
-    "89.187.191.41": {
+    "ackaxsqacw.turknet.ercdn.net": {
       "score": 75.0,
       "samples": 1,
       "verified": 1,
@@ -523,6 +503,16 @@
       "verified_rate": 100.0
     },
     "ip252.ozelip.com": {
+      "score": 75.0,
+      "samples": 1,
+      "verified": 1,
+      "restricted": 0,
+      "unknown": 0,
+      "dead": 0,
+      "drm": 0,
+      "verified_rate": 100.0
+    },
+    "kanal7.daioncdn.net": {
       "score": 75.0,
       "samples": 1,
       "verified": 1,
@@ -862,16 +852,6 @@
       "drm": 0,
       "verified_rate": 50.0
     },
-    "rmtftbjlne.turknet.ercdn.net": {
-      "score": 71.88,
-      "samples": 3,
-      "verified": 2,
-      "restricted": 0,
-      "unknown": 1,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 66.67
-    },
     "rrr.sz.xlcdn.com": {
       "score": 71.88,
       "samples": 3,
@@ -882,16 +862,6 @@
       "drm": 0,
       "verified_rate": 66.67
     },
-    "trt.daioncdn.net": {
-      "score": 70.0,
-      "samples": 3,
-      "verified": 1,
-      "restricted": 2,
-      "unknown": 0,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 33.33
-    },
     "edge.taksimbilisim.com": {
       "score": 68.75,
       "samples": 3,
@@ -901,16 +871,6 @@
       "dead": 1,
       "drm": 0,
       "verified_rate": 66.67
-    },
-    "vhxyrsly.rocketcdn.com": {
-      "score": 67.86,
-      "samples": 2,
-      "verified": 1,
-      "restricted": 0,
-      "unknown": 1,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 50.0
     },
     "1nyaler.streamhostingcdn.top": {
       "score": 67.5,
@@ -963,16 +923,6 @@
       "verified_rate": 0.0
     },
     "demiroren-live.daioncdn.net": {
-      "score": 67.5,
-      "samples": 1,
-      "verified": 0,
-      "restricted": 1,
-      "unknown": 0,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 0.0
-    },
-    "kanal7.daioncdn.net": {
       "score": 67.5,
       "samples": 1,
       "verified": 0,
@@ -1072,7 +1022,7 @@
       "drm": 0,
       "verified_rate": 0.0
     },
-    "tv-trtcocuk.medya.trt.com.tr": {
+    "tv-trt2.medya.trt.com.tr": {
       "score": 65.71,
       "samples": 2,
       "verified": 0,
@@ -1112,6 +1062,16 @@
       "drm": 0,
       "verified_rate": 50.0
     },
+    "vhxyrsly.rocketcdn.com": {
+      "score": 64.29,
+      "samples": 2,
+      "verified": 1,
+      "restricted": 0,
+      "unknown": 0,
+      "dead": 1,
+      "drm": 0,
+      "verified_rate": 50.0
+    },
     "dogus-live.daioncdn.net": {
       "score": 63.33,
       "samples": 4,
@@ -1138,6 +1098,16 @@
       "verified": 0,
       "restricted": 5,
       "unknown": 0,
+      "dead": 0,
+      "drm": 0,
+      "verified_rate": 0.0
+    },
+    "1.rtmp.org": {
+      "score": 62.5,
+      "samples": 1,
+      "verified": 0,
+      "restricted": 0,
+      "unknown": 1,
       "dead": 0,
       "drm": 0,
       "verified_rate": 0.0
@@ -1739,6 +1709,26 @@
       "restricted": 0,
       "unknown": 1,
       "dead": 0,
+      "drm": 0,
+      "verified_rate": 0.0
+    },
+    "2.rtmp.org": {
+      "score": 58.33,
+      "samples": 1,
+      "verified": 0,
+      "restricted": 0,
+      "unknown": 0,
+      "dead": 1,
+      "drm": 0,
+      "verified_rate": 0.0
+    },
+    "54.36.110.140": {
+      "score": 58.33,
+      "samples": 1,
+      "verified": 0,
+      "restricted": 0,
+      "unknown": 0,
+      "dead": 1,
       "drm": 0,
       "verified_rate": 0.0
     },

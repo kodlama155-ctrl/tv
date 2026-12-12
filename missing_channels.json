@@ -9,9 +9,9 @@
     "verified": 50,
     "restricted": 2,
     "dead": 2,
+    "geo-restricted": 6,
     "absent": 2,
     "unknown": 5,
-    "geo-restricted": 6,
     "device-restricted": 3
   },
   "missing_channels": [
@@ -37,6 +37,13 @@
       "candidate_url": "https://turkmedya-live.ercdn.net/tv4/tv4.m3u8"
     },
     {
+      "name": "TRT 2",
+      "expected_category": "Ulusal",
+      "status": "geo-restricted",
+      "reason": "manifest HTTP 403",
+      "candidate_url": "https://tv-trt2.medya.trt.com.tr/master.m3u8"
+    },
+    {
       "name": "FM TV",
       "expected_category": "Dini",
       "status": "absent",
@@ -58,18 +65,18 @@
       "candidate_url": "https://tv.kanalb.tr/hls/kanalb/index.m3u8"
     },
     {
-      "name": "TRT Spor",
-      "expected_category": "Spor",
-      "status": "geo-restricted",
-      "reason": "segment HTTP 403; segment HTTP 403; segment HTTP 403; segment HTTP 403; segment HTTP 403; segment HTTP 403; segment HTTP 403; segment HTTP 403; segment HTTP 403",
-      "candidate_url": "https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor"
-    },
-    {
       "name": "TRT Spor Yıldız",
       "expected_category": "Spor",
       "status": "geo-restricted",
       "reason": "segment HTTP 403; segment HTTP 403; segment HTTP 403; segment HTTP 403; segment HTTP 403; segment HTTP 403; segment HTTP 403; segment HTTP 403; segment HTTP 403",
       "candidate_url": "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor"
+    },
+    {
+      "name": "HT Spor",
+      "expected_category": "Spor",
+      "status": "restricted",
+      "reason": "segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401",
+      "candidate_url": "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web"
     },
     {
       "name": "FB TV",
@@ -98,13 +105,6 @@
       "status": "geo-restricted",
       "reason": "manifest HTTP 401",
       "candidate_url": "https://saran-live.ercdn.net/fx/index.m3u8"
-    },
-    {
-      "name": "TRT Çocuk",
-      "expected_category": "Çocuk",
-      "status": "restricted",
-      "reason": "manifest HTTP 403",
-      "candidate_url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
     },
     {
       "name": "BabyTV Türkiye",
