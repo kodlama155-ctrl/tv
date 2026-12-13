@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-12T17:05:06.557948+00:00",
-  "count": 53,
+  "updated_at_utc": "2026-12-13T16:11:35.242970+00:00",
+  "count": 55,
   "candidates": [
     {
       "name": "Agro TV (Turkiye) (1080p)",
@@ -315,6 +315,14 @@
       "reason": "uncatalogued-tr-identity"
     },
     {
+      "name": "OBB TV (480p)",
+      "tvg_id": "OBBTV.tr@SD",
+      "url": "https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8",
+      "source_kind": "iptv_org",
+      "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
       "name": "On 6 (1080p)",
       "tvg_id": "On6.tr@SD",
       "url": "https://live.artidijitalmedya.com/artidijital_kanal16/kanal16/playlist.m3u8",
@@ -339,6 +347,14 @@
       "reason": "uncatalogued-tr-identity"
     },
     {
+      "name": "Saban TV (720p)",
+      "tvg_id": "SabanTV.tr@SD",
+      "url": "https://radyotelekomtv.com/player/m3u8/f602c115ad39b05b388785cd07bb0027/f602c115ad39b05b388785cd07bb0027.m3u8",
+      "source_kind": "iptv_org",
+      "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
       "name": "Show Turk (1080p)",
       "tvg_id": "ShowTurk.tr@SD",
       "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8",
@@ -352,7 +368,7 @@
       "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8",
       "source_repo": "YosemiteSam6/turkiye-iptv-m3u-m3u8",
       "source_path": "kanallar.m3u",
-      "source_updated": "2026-12-11T20:38:52Z",
+      "source_updated": "2026-12-12T19:26:36Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
