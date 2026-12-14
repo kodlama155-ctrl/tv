@@ -2,15 +2,15 @@
   "standard": "Core Turkish TV lineup tracked against current Türksat and major IPTV platform channel lineups",
   "core_channels_total": 70,
   "core_channels_verified": 51,
-  "core_channels_geo_restricted": 7,
+  "core_channels_geo_restricted": 6,
   "core_channels_device_restricted": 3,
   "core_channels_not_verified": 19,
   "status_counts": {
     "verified": 51,
-    "restricted": 1,
-    "geo-restricted": 7,
+    "restricted": 2,
     "absent": 2,
     "unknown": 6,
+    "geo-restricted": 6,
     "device-restricted": 3
   },
   "missing_channels": [
@@ -20,13 +20,6 @@
       "status": "restricted",
       "reason": "segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401",
       "candidate_url": "https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3"
-    },
-    {
-      "name": "TRT 2",
-      "expected_category": "Ulusal",
-      "status": "geo-restricted",
-      "reason": "manifest HTTP 403",
-      "candidate_url": "https://tv-trt2.medya.trt.com.tr/master.m3u8"
     },
     {
       "name": "FM TV",
@@ -53,7 +46,7 @@
       "name": "Kanal B",
       "expected_category": "Haber",
       "status": "unknown",
-      "reason": "playlist has no media segments",
+      "reason": "manifest URLError",
       "candidate_url": "https://tv.kanalb.tr/hls/kanalb/index.m3u8"
     },
     {
@@ -69,6 +62,13 @@
       "status": "geo-restricted",
       "reason": "segment HTTP 403; segment HTTP 403; segment HTTP 403; segment HTTP 403; segment HTTP 403; segment HTTP 403; segment HTTP 403; segment HTTP 403; segment HTTP 403",
       "candidate_url": "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor"
+    },
+    {
+      "name": "HT Spor",
+      "expected_category": "Spor",
+      "status": "restricted",
+      "reason": "segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401",
+      "candidate_url": "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web"
     },
     {
       "name": "FB TV",

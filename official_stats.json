@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-13T16:02:10.368171+00:00",
+  "updated_at_utc": "2026-12-14T17:30:06.788774+00:00",
   "official_pages": 38,
-  "pages_ok": 35,
-  "pages_with_candidates": 13,
-  "raw_candidates": 16,
-  "accepted_unique_candidates": 14,
+  "pages_ok": 28,
+  "pages_with_candidates": 8,
+  "raw_candidates": 10,
+  "accepted_unique_candidates": 8,
   "probe_statuses": {
-    "restricted": 6,
-    "verified": 9,
-    "unknown": 1
+    "restricted": 3,
+    "verified": 5,
+    "unknown": 2
   },
   "sources": [
     {
@@ -104,14 +104,12 @@
     {
       "name": "CNN Türk",
       "page": "https://www.cnnturk.com/canli-yayin",
-      "status": "ok",
-      "page_final_url": "https://www.cnnturk.com/canli-yayin",
-      "page_candidates": 1,
-      "aux_scanned": 2,
-      "candidates": [
-        "https://live.duhnet.tv//S2/HLS_LIVE/cnnturknp/playlist.m3u8"
-      ],
-      "identity_rejected_candidates": 0
+      "status": "page_error",
+      "page_final_url": null,
+      "page_candidates": 0,
+      "aux_scanned": 0,
+      "candidates": [],
+      "error": "URLError"
     },
     {
       "name": "DMAX",
@@ -121,19 +119,19 @@
       "page_candidates": 1,
       "aux_scanned": 2,
       "candidates": [
-        "https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7&token=bHBVZ01uTERpdCs5VFI1NnhJOUJLejVDUSttSFNaR3YvWjNTR1c4RmI3cz0="
+        "https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7&token=OUU0SnVKTWdxQU9yYlRGd3NORk1jVjNlTC81dC9HWWV0dWkyN1NwdUc5TT0="
       ],
       "identity_rejected_candidates": 0
     },
     {
       "name": "Dream TV",
       "page": "https://www.dreamtv.com.tr/",
-      "status": "ok",
-      "page_final_url": "https://www.dreamtv.com.tr/",
+      "status": "page_error",
+      "page_final_url": null,
       "page_candidates": 0,
-      "aux_scanned": 2,
+      "aux_scanned": 0,
       "candidates": [],
-      "identity_rejected_candidates": 0
+      "error": "URLError"
     },
     {
       "name": "EKOTÜRK",
@@ -168,14 +166,12 @@
     {
       "name": "Habertürk",
       "page": "https://www.haberturk.com/canliyayin",
-      "status": "ok",
-      "page_final_url": "https://www.haberturk.com/canliyayin",
-      "page_candidates": 1,
-      "aux_scanned": 2,
-      "candidates": [
-        "https://ciner.daioncdn.net/haberturktv/haberturktv.m3u8?app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b&ce=3"
-      ],
-      "identity_rejected_candidates": 0
+      "status": "page_error",
+      "page_final_url": null,
+      "page_candidates": 0,
+      "aux_scanned": 0,
+      "candidates": [],
+      "error": "URLError"
     },
     {
       "name": "Habitat TV",
@@ -214,15 +210,12 @@
     {
       "name": "Kanal D",
       "page": "https://www.kanald.com.tr/canli-yayin",
-      "status": "ok",
-      "page_final_url": "https://www.kanald.com.tr/canli-yayin",
-      "page_candidates": 2,
+      "status": "page_error",
+      "page_final_url": null,
+      "page_candidates": 0,
       "aux_scanned": 0,
-      "candidates": [
-        "https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8",
-        "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3"
-      ],
-      "identity_rejected_candidates": 0
+      "candidates": [],
+      "error": "URLError"
     },
     {
       "name": "Meltem TV",
@@ -249,12 +242,12 @@
     {
       "name": "Show TV",
       "page": "https://www.showtv.com.tr/canli-yayin",
-      "status": "ok",
-      "page_final_url": "https://www.showtv.com.tr/canli-yayin",
+      "status": "page_error",
+      "page_final_url": null,
       "page_candidates": 0,
-      "aux_scanned": 2,
+      "aux_scanned": 0,
       "candidates": [],
-      "identity_rejected_candidates": 0
+      "error": "URLError"
     },
     {
       "name": "Star TV",
@@ -304,7 +297,7 @@
       "page_candidates": 1,
       "aux_scanned": 2,
       "candidates": [
-        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=ZXZheHFtRlVWWW9saWlSU3lDVzlESHBFMmRROXcwWHYwUmZGMnlUZUtqcz0="
+        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=S3NOTXk2QUZ3N3NqZjFwZCtnbDdRNTVuaVZEekZucFczZm51dHdOUWNvUT0="
       ],
       "identity_rejected_candidates": 0
     },
@@ -355,26 +348,22 @@
     {
       "name": "TV8",
       "page": "https://www.tv8.com.tr/canli-yayin",
-      "status": "ok",
-      "page_final_url": "https://www.tv8.com.tr/canli-yayin",
-      "page_candidates": 1,
-      "aux_scanned": 2,
-      "candidates": [
-        "https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3"
-      ],
-      "identity_rejected_candidates": 0
+      "status": "page_error",
+      "page_final_url": null,
+      "page_candidates": 0,
+      "aux_scanned": 0,
+      "candidates": [],
+      "error": "URLError"
     },
     {
       "name": "TV8.5",
       "page": "https://img.tv8bucuk.com/tv8-5-canli-yayin",
-      "status": "ok",
-      "page_final_url": "https://img.tv8bucuk.com/tv8-5-canli-yayin",
-      "page_candidates": 1,
-      "aux_scanned": 2,
-      "candidates": [
-        "https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web&ce=3"
-      ],
-      "identity_rejected_candidates": 0
+      "status": "page_error",
+      "page_final_url": null,
+      "page_candidates": 0,
+      "aux_scanned": 0,
+      "candidates": [],
+      "error": "URLError"
     },
     {
       "name": "TVNET",

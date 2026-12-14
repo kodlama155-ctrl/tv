@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-13T16:11:35.242970+00:00",
-  "count": 55,
+  "updated_at_utc": "2026-12-14T17:39:33.441702+00:00",
+  "count": 56,
   "candidates": [
     {
       "name": "Agro TV (Turkiye) (1080p)",
@@ -14,14 +14,6 @@
       "name": "Al-Rafidain TV (720p) [Not 24/7]",
       "tvg_id": "AlRafidainTV.tr@SD",
       "url": "https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8",
-      "source_kind": "iptv_org",
-      "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
-      "reason": "uncatalogued-tr-identity"
-    },
-    {
-      "name": "beIN Sports 1 Turk (1080p)",
-      "tvg_id": "beINSports1Turk.tr@SD",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad",
       "source_kind": "iptv_org",
       "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
       "reason": "uncatalogued-tr-identity"
@@ -315,6 +307,15 @@
       "reason": "uncatalogued-tr-identity"
     },
     {
+      "name": "Number One HD",
+      "tvg_id": "NumberOneTV.tr",
+      "url": "https://n10101m.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8",
+      "source_repo": "AegeanWorks/tr-iptv",
+      "source_path": "tr-merged.m3u",
+      "source_updated": "2026-12-14T11:34:57Z",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
       "name": "OBB TV (480p)",
       "tvg_id": "OBBTV.tr@SD",
       "url": "https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8",
@@ -368,7 +369,7 @@
       "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8",
       "source_repo": "YosemiteSam6/turkiye-iptv-m3u-m3u8",
       "source_path": "kanallar.m3u",
-      "source_updated": "2026-12-12T19:26:36Z",
+      "source_updated": "2026-12-13T18:57:24Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -425,6 +426,15 @@
       "url": "http://176.65.153.26:6004/play/a02s/index.m3u8",
       "source_kind": "iptv_org",
       "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
+      "name": "UçanKuş TV",
+      "tvg_id": "UcankusTV.tr",
+      "url": "https://mn-nl.mncdn.com/blutv_ucankus/ucankus_sd.smil/playlist.m3u8",
+      "source_repo": "AegeanWorks/tr-iptv",
+      "source_path": "tr-merged.m3u",
+      "source_updated": "2026-12-14T11:34:57Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
