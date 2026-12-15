@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-14T17:39:33.441702+00:00",
+  "updated_at_utc": "2026-12-15T21:52:49.882532+00:00",
   "count": 56,
   "candidates": [
     {
@@ -310,7 +310,7 @@
       "name": "Number One HD",
       "tvg_id": "NumberOneTV.tr",
       "url": "https://n10101m.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8",
-      "source_repo": "AegeanWorks/tr-iptv",
+      "source_repo": "AegeanWorks/TR-IPTV",
       "source_path": "tr-merged.m3u",
       "source_updated": "2026-12-14T11:34:57Z",
       "reason": "uncatalogued-tr-identity"
@@ -369,7 +369,7 @@
       "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8",
       "source_repo": "YosemiteSam6/turkiye-iptv-m3u-m3u8",
       "source_path": "kanallar.m3u",
-      "source_updated": "2026-12-13T18:57:24Z",
+      "source_updated": "2026-12-14T20:37:24Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -432,7 +432,7 @@
       "name": "UçanKuş TV",
       "tvg_id": "UcankusTV.tr",
       "url": "https://mn-nl.mncdn.com/blutv_ucankus/ucankus_sd.smil/playlist.m3u8",
-      "source_repo": "AegeanWorks/tr-iptv",
+      "source_repo": "AegeanWorks/TR-IPTV",
       "source_path": "tr-merged.m3u",
       "source_updated": "2026-12-14T11:34:57Z",
       "reason": "uncatalogued-tr-identity"
