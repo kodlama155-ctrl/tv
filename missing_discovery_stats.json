@@ -1,12 +1,11 @@
 {
-  "updated_at_utc": "2026-12-15T21:52:02.941354+00:00",
+  "updated_at_utc": "2026-12-16T13:37:41.506029+00:00",
   "catalog_channels": 240,
-  "channels_in_previous_tr": 150,
-  "missing_before_search": 90,
+  "channels_in_previous_tr": 154,
+  "missing_before_search": 86,
   "prior_validation_aware": true,
   "missing_names": [
     "TRT 4K",
-    "TV8",
     "Kanal 7",
     "AKİT TV",
     "TurkHaber TV",
@@ -17,7 +16,6 @@
     "TRT Spor Yıldız",
     "FB TV",
     "TRT 3 Spor",
-    "HT Spor",
     "beIN Sports Haber",
     "Sports TV",
     "FX",
@@ -31,7 +29,6 @@
     "Manas TV",
     "TGRT Belgesel",
     "Yaban TV",
-    "TLC",
     "VAV TV",
     "On4 TV",
     "FM TV",
@@ -53,6 +50,7 @@
     "Edessa TV",
     "Erzurum Web TV",
     "ETV Manisa",
+    "Euro Star",
     "TGRT EU",
     "ATV Avrupa",
     "Icel TV",
@@ -82,7 +80,6 @@
     "TRT EBA Lise",
     "Üniversite TV",
     "Woman TV",
-    "Number 1 Türk",
     "Milyon TV",
     "ON Medya Haber",
     "A Türk Izmir",
@@ -93,88 +90,35 @@
     "Kanal 38",
     "TV 38",
     "V TV",
-    "Kanal Avrupa",
     "TGRT Europe"
   ],
   "batch_size": 8,
   "search_delay_seconds": 3,
-  "search_batches": [
-    {
-      "names": [
-        "TRT 4K",
-        "TV8",
-        "Kanal 7",
-        "AKİT TV",
-        "TurkHaber TV",
-        "DHA",
-        "Guneydogu TV",
-        "Kudüs TV"
-      ],
-      "query": "\"TRT 4K\" OR \"TV8\" OR \"Kanal 7\" OR \"AKİT TV\" OR \"TurkHaber TV\" OR \"DHA\" OR \"Guneydogu TV\" OR \"Kudüs TV\" extension:m3u",
-      "search_results": 0,
-      "fallback_individual": false
-    },
-    {
-      "names": [
-        "TRT Spor",
-        "TRT Spor Yıldız",
-        "FB TV",
-        "TRT 3 Spor",
-        "HT Spor",
-        "beIN Sports Haber",
-        "Sports TV",
-        "FX"
-      ],
-      "query": "\"TRT Spor\" OR \"TRT Spor Yıldız\" OR \"FB TV\" OR \"TRT 3 Spor\" OR \"HT Spor\" OR \"beIN Sports Haber\" OR \"Sports TV\" OR \"FX\" extension:m3u",
-      "search_results": 5,
-      "fallback_individual": false
-    },
-    {
-      "names": [
-        "GEM Pixel",
-        "Disney Junior",
-        "BabyTV",
-        "TRT Belgesel",
-        "National Geographic",
-        "National Geographic Wild",
-        "Habitat TV",
-        "Manas TV"
-      ],
-      "query": "\"GEM Pixel\" OR \"Disney Junior\" OR \"BabyTV\" OR \"TRT Belgesel\" OR \"National Geographic\" OR \"National Geographic Wild\" OR \"Habitat TV\" OR \"Manas TV\" extension:m3u",
-      "search_results": 0,
-      "fallback_individual": false
-    }
-  ],
+  "search_batches": [],
   "target_report": [
     {
       "name": "TRT 4K",
       "category": "Ulusal",
-      "files_matched": 3,
-      "candidates": 1
-    },
-    {
-      "name": "TV8",
-      "category": "Ulusal",
-      "files_matched": 1,
-      "candidates": 3
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Kanal 7",
       "category": "Ulusal",
-      "files_matched": 1,
-      "candidates": 3
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "AKİT TV",
       "category": "Haber",
-      "files_matched": 5,
-      "candidates": 3
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "TurkHaber TV",
       "category": "Haber",
-      "files_matched": 5,
-      "candidates": 2
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "DHA",
@@ -185,32 +129,32 @@
     {
       "name": "Guneydogu TV",
       "category": "Yerel",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Kudüs TV",
       "category": "Haber",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "TRT Spor",
       "category": "Spor",
-      "files_matched": 2,
-      "candidates": 4
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "TRT Spor Yıldız",
       "category": "Spor",
-      "files_matched": 5,
-      "candidates": 5
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "FB TV",
       "category": "Spor",
-      "files_matched": 5,
-      "candidates": 2
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "TRT 3 Spor",
@@ -219,34 +163,28 @@
       "candidates": 0
     },
     {
-      "name": "HT Spor",
-      "category": "Spor",
-      "files_matched": 2,
-      "candidates": 2
-    },
-    {
       "name": "beIN Sports Haber",
       "category": "Spor",
-      "files_matched": 4,
-      "candidates": 2
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Sports TV",
       "category": "Spor",
-      "files_matched": 4,
-      "candidates": 3
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "FX",
       "category": "Film & Dizi",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "GEM Pixel",
       "category": "Film & Dizi",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Disney Junior",
@@ -257,26 +195,26 @@
     {
       "name": "BabyTV",
       "category": "Çocuk",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "TRT Belgesel",
       "category": "Belgesel",
-      "files_matched": 5,
-      "candidates": 5
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "National Geographic",
       "category": "Belgesel",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "National Geographic Wild",
       "category": "Belgesel",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Habitat TV",
@@ -293,20 +231,14 @@
     {
       "name": "TGRT Belgesel",
       "category": "Belgesel",
-      "files_matched": 5,
-      "candidates": 3
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Yaban TV",
       "category": "Belgesel",
-      "files_matched": 1,
-      "candidates": 1
-    },
-    {
-      "name": "TLC",
-      "category": "Belgesel",
-      "files_matched": 5,
-      "candidates": 3
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "VAV TV",
@@ -323,14 +255,14 @@
     {
       "name": "FM TV",
       "category": "Dini",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Dream TV",
       "category": "Müzik",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Number1 Rap TV",
@@ -353,8 +285,8 @@
     {
       "name": "Ada TV",
       "category": "Uluslararası",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Kurdistan TV",
@@ -377,8 +309,8 @@
     {
       "name": "Finest TV",
       "category": "Uluslararası",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "TMB TV",
@@ -389,14 +321,14 @@
     {
       "name": "Kanal 33",
       "category": "Yerel",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Afroturk TV",
       "category": "Uluslararası",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Alanya Posta TV",
@@ -407,20 +339,20 @@
     {
       "name": "Altas TV",
       "category": "Yerel",
-      "files_matched": 2,
-      "candidates": 2
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Cay TV",
       "category": "Yerel",
-      "files_matched": 2,
-      "candidates": 2
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Edessa TV",
       "category": "Yerel",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Erzurum Web TV",
@@ -431,26 +363,32 @@
     {
       "name": "ETV Manisa",
       "category": "Yerel",
-      "files_matched": 2,
-      "candidates": 2
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Euro Star",
+      "category": "Uluslararası",
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "TGRT EU",
       "category": "Uluslararası",
-      "files_matched": 4,
-      "candidates": 3
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "ATV Avrupa",
       "category": "Uluslararası",
-      "files_matched": 2,
-      "candidates": 2
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Icel TV",
       "category": "Yerel",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Kanal 1",
@@ -461,14 +399,14 @@
     {
       "name": "Kanal 3",
       "category": "Yerel",
-      "files_matched": 2,
-      "candidates": 2
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Kanal 32",
       "category": "Yerel",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Kanal Hayat",
@@ -485,8 +423,8 @@
     {
       "name": "MTurk TV",
       "category": "Yerel",
-      "files_matched": 2,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Natural TV",
@@ -509,38 +447,38 @@
     {
       "name": "TV 52",
       "category": "Yerel",
-      "files_matched": 3,
-      "candidates": 2
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "TELE1",
       "category": "Haber",
-      "files_matched": 4,
-      "candidates": 3
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Kanal B",
       "category": "Haber",
-      "files_matched": 3,
-      "candidates": 2
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "GZT",
       "category": "Haber",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "S Sport",
       "category": "Spor",
-      "files_matched": 4,
-      "candidates": 2
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "S Sport 2",
       "category": "Spor",
-      "files_matched": 4,
-      "candidates": 2
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "TJK TV 2",
@@ -551,14 +489,14 @@
     {
       "name": "Tabii Spor 6",
       "category": "Spor",
-      "files_matched": 2,
-      "candidates": 2
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Discovery Channel",
       "category": "Belgesel",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Tarih TV",
@@ -575,8 +513,8 @@
     {
       "name": "Viasat Explore",
       "category": "Belgesel",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Viasat History",
@@ -599,26 +537,20 @@
     {
       "name": "Üniversite TV",
       "category": "Belgesel",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Woman TV",
       "category": "Belgesel",
-      "files_matched": 4,
-      "candidates": 2
-    },
-    {
-      "name": "Number 1 Türk",
-      "category": "Müzik",
-      "files_matched": 2,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Milyon TV",
       "category": "Müzik",
-      "files_matched": 2,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "ON Medya Haber",
@@ -629,20 +561,20 @@
     {
       "name": "A Türk Izmir",
       "category": "Yerel",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Bursa TV",
       "category": "Yerel",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Can TV",
       "category": "Yerel",
-      "files_matched": 2,
-      "candidates": 2
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "Cekmekoy TV",
@@ -671,14 +603,8 @@
     {
       "name": "V TV",
       "category": "Yerel",
-      "files_matched": 1,
-      "candidates": 1
-    },
-    {
-      "name": "Kanal Avrupa",
-      "category": "Uluslararası",
-      "files_matched": 1,
-      "candidates": 1
+      "files_matched": 0,
+      "candidates": 0
     },
     {
       "name": "TGRT Europe",
@@ -687,8 +613,8 @@
       "candidates": 0
     }
   ],
-  "files_scanned": 5,
-  "unique_candidates_found": 99,
+  "files_scanned": 0,
+  "unique_candidates_found": 0,
   "errors": 1,
   "note": "Channels absent from tr.m3u or present but lacking any verified variant in the previous validation are searched. Candidates must still pass checker.py HLS validation."
 }

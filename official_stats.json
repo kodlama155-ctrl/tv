@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-15T21:43:52.588914+00:00",
+  "updated_at_utc": "2026-12-16T13:29:47.923723+00:00",
   "official_pages": 38,
   "pages_ok": 35,
   "pages_with_candidates": 13,
   "raw_candidates": 16,
   "accepted_unique_candidates": 14,
   "probe_statuses": {
+    "verified": 8,
     "restricted": 6,
-    "verified": 9,
-    "unknown": 1
+    "unknown": 2
   },
   "sources": [
     {
@@ -55,7 +55,7 @@
       "name": "A2",
       "page": "https://www.atv.com.tr/a2tv/canli-yayin",
       "status": "ok",
-      "page_final_url": "https://www.atv.com.tr/canli-yayin",
+      "page_final_url": "https://www.atv.com.tr/a2tv/canli-yayin",
       "page_candidates": 0,
       "aux_scanned": 0,
       "candidates": [],
@@ -121,7 +121,7 @@
       "page_candidates": 1,
       "aux_scanned": 2,
       "candidates": [
-        "https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7&token=MXl0TDFFVytzQlNXc3VLSTBNSlA0b0tQaDhsUTQzcjBRT2RJVVhIaUtkQT0="
+        "https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7&token=akN1QXIvSXpuV09MRU0wRnV5a0gyaSt5dFowWUpoMW93bUhDYnBNdngvOD0="
       ],
       "identity_rejected_candidates": 0
     },
@@ -304,7 +304,7 @@
       "page_candidates": 1,
       "aux_scanned": 2,
       "candidates": [
-        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=MWsxblFIUVFIc1NiYSswNGdDM05xaUFsMHNsdTVQZG1FeGNROW1NRFlRND0="
+        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=MmN5cHQ2YkNobjhxN2VnWDcrcXZxNXlZYVRjZGNaTXhreDhENkxHaklmVT0="
       ],
       "identity_rejected_candidates": 0
     },
