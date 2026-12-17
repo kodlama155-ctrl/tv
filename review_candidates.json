@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-16T13:37:54.362354+00:00",
+  "updated_at_utc": "2026-12-17T08:38:11.202569+00:00",
   "count": 56,
   "candidates": [
     {
@@ -302,8 +302,8 @@
       "name": "MovieSmart Turk (576p)",
       "tvg_id": "MovieSmartTurk.tr@SD",
       "url": "http://playhdnewjj.xyz:8080/recc121412/KVqfhtdJ2nQ7/174",
-      "source_kind": "iptv_org",
-      "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "source_kind": "upstream",
+      "source_name": "https://raw.githubusercontent.com/omerdenizhan/IPTV-M3U/refs/heads/main/m3u/turkiye-iptv-org.m3u",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -343,8 +343,8 @@
       "name": "Qaf TV (1080p)",
       "tvg_id": "QafTV.tr@SD",
       "url": "https://customer-9vqui33qma2rownb.cloudflarestream.com/7792e558fe54e23bdd4b462ec275cdba/manifest/video.m3u8",
-      "source_kind": "iptv_org",
-      "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "source_kind": "upstream",
+      "source_name": "https://raw.githubusercontent.com/omerdenizhan/IPTV-M3U/refs/heads/main/m3u/turkiye-iptv-org.m3u",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -369,7 +369,7 @@
       "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8",
       "source_repo": "umutderler66/turkiye-iptv-m3u-m3u8",
       "source_path": "kanallar.m3u",
-      "source_updated": "2026-12-16T00:09:57Z",
+      "source_updated": "2026-12-16T15:14:37Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -424,8 +424,9 @@
       "name": "Turksat Tanitim (1080p) [Geo-blocked]",
       "tvg_id": "TurksatTanitim.tr@SD",
       "url": "http://176.65.153.26:6004/play/a02s/index.m3u8",
-      "source_kind": "iptv_org",
-      "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "source_repo": "AegeanWorks/TR-IPTV",
+      "source_path": "tr-merged.m3u",
+      "source_updated": "2026-12-14T11:34:57Z",
       "reason": "uncatalogued-tr-identity"
     },
     {

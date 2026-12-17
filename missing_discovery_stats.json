@@ -1,16 +1,19 @@
 {
-  "updated_at_utc": "2026-12-16T13:37:41.506029+00:00",
+  "updated_at_utc": "2026-12-17T08:37:57.581763+00:00",
   "catalog_channels": 240,
-  "channels_in_previous_tr": 154,
-  "missing_before_search": 86,
+  "channels_in_previous_tr": 148,
+  "missing_before_search": 92,
   "prior_validation_aware": true,
   "missing_names": [
     "TRT 4K",
+    "TV8",
     "Kanal 7",
+    "TRT 2",
     "AKİT TV",
     "TurkHaber TV",
     "DHA",
     "Guneydogu TV",
+    "Haber61 TV",
     "Kudüs TV",
     "TRT Spor",
     "TRT Spor Yıldız",
@@ -22,13 +25,14 @@
     "GEM Pixel",
     "Disney Junior",
     "BabyTV",
+    "TRT Genc",
     "TRT Belgesel",
     "National Geographic",
     "National Geographic Wild",
     "Habitat TV",
-    "Manas TV",
     "TGRT Belgesel",
     "Yaban TV",
+    "TLC",
     "VAV TV",
     "On4 TV",
     "FM TV",
@@ -48,9 +52,9 @@
     "Altas TV",
     "Cay TV",
     "Edessa TV",
+    "ERTV",
     "Erzurum Web TV",
     "ETV Manisa",
-    "Euro Star",
     "TGRT EU",
     "ATV Avrupa",
     "Icel TV",
@@ -80,6 +84,7 @@
     "TRT EBA Lise",
     "Üniversite TV",
     "Woman TV",
+    "Number 1 Türk",
     "Milyon TV",
     "ON Medya Haber",
     "A Türk Izmir",
@@ -90,6 +95,7 @@
     "Kanal 38",
     "TV 38",
     "V TV",
+    "Kanal Avrupa",
     "TGRT Europe"
   ],
   "batch_size": 8,
@@ -103,7 +109,19 @@
       "candidates": 0
     },
     {
+      "name": "TV8",
+      "category": "Ulusal",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
       "name": "Kanal 7",
+      "category": "Ulusal",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "TRT 2",
       "category": "Ulusal",
       "files_matched": 0,
       "candidates": 0
@@ -128,6 +146,12 @@
     },
     {
       "name": "Guneydogu TV",
+      "category": "Yerel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Haber61 TV",
       "category": "Yerel",
       "files_matched": 0,
       "candidates": 0
@@ -199,6 +223,12 @@
       "candidates": 0
     },
     {
+      "name": "TRT Genc",
+      "category": "Çocuk",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
       "name": "TRT Belgesel",
       "category": "Belgesel",
       "files_matched": 0,
@@ -223,12 +253,6 @@
       "candidates": 0
     },
     {
-      "name": "Manas TV",
-      "category": "Belgesel",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
       "name": "TGRT Belgesel",
       "category": "Belgesel",
       "files_matched": 0,
@@ -236,6 +260,12 @@
     },
     {
       "name": "Yaban TV",
+      "category": "Belgesel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "TLC",
       "category": "Belgesel",
       "files_matched": 0,
       "candidates": 0
@@ -355,6 +385,12 @@
       "candidates": 0
     },
     {
+      "name": "ERTV",
+      "category": "Yerel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
       "name": "Erzurum Web TV",
       "category": "Yerel",
       "files_matched": 0,
@@ -363,12 +399,6 @@
     {
       "name": "ETV Manisa",
       "category": "Yerel",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "Euro Star",
-      "category": "Uluslararası",
       "files_matched": 0,
       "candidates": 0
     },
@@ -547,6 +577,12 @@
       "candidates": 0
     },
     {
+      "name": "Number 1 Türk",
+      "category": "Müzik",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
       "name": "Milyon TV",
       "category": "Müzik",
       "files_matched": 0,
@@ -603,6 +639,12 @@
     {
       "name": "V TV",
       "category": "Yerel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Kanal Avrupa",
+      "category": "Uluslararası",
       "files_matched": 0,
       "candidates": 0
     },
