@@ -1,30 +1,39 @@
 {
-  "updated_at_utc": "2026-12-17T08:37:57.581763+00:00",
+  "updated_at_utc": "2026-12-18T08:28:32.758751+00:00",
   "catalog_channels": 240,
   "channels_in_previous_tr": 148,
   "missing_before_search": 92,
   "prior_validation_aware": true,
   "missing_names": [
+    "TRT 1",
     "TRT 4K",
+    "ATV",
+    "NOW TV",
     "TV8",
     "Kanal 7",
+    "A2",
+    "CNBC-e",
+    "TV8.5",
     "TRT 2",
+    "A Para",
     "AKİT TV",
-    "TurkHaber TV",
     "DHA",
-    "Guneydogu TV",
-    "Haber61 TV",
     "Kudüs TV",
     "TRT Spor",
+    "A Spor",
     "TRT Spor Yıldız",
     "FB TV",
     "TRT 3 Spor",
+    "HT Spor",
     "beIN Sports Haber",
     "Sports TV",
     "FX",
     "GEM Pixel",
     "Disney Junior",
     "BabyTV",
+    "TRT Çocuk",
+    "Minika Çocuk",
+    "Minika GO",
     "TRT Genc",
     "TRT Belgesel",
     "National Geographic",
@@ -34,7 +43,6 @@
     "Yaban TV",
     "TLC",
     "VAV TV",
-    "On4 TV",
     "FM TV",
     "Dream TV",
     "Number1 Rap TV",
@@ -49,27 +57,19 @@
     "Kanal 33",
     "Afroturk TV",
     "Alanya Posta TV",
-    "Altas TV",
-    "Cay TV",
+    "Deniz Postasi TV",
     "Edessa TV",
-    "ERTV",
     "Erzurum Web TV",
-    "ETV Manisa",
+    "ETV Kayseri",
     "TGRT EU",
     "ATV Avrupa",
-    "Icel TV",
     "Kanal 1",
+    "Show Max",
     "Kanal 3",
-    "Kanal 32",
     "Kanal Hayat",
-    "Line TV",
-    "MTurk TV",
     "Natural TV",
     "Öncü TV",
-    "TV 1",
-    "TV 52",
     "TELE1",
-    "Kanal B",
     "GZT",
     "S Sport",
     "S Sport 2",
@@ -103,7 +103,25 @@
   "search_batches": [],
   "target_report": [
     {
+      "name": "TRT 1",
+      "category": "Ulusal",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
       "name": "TRT 4K",
+      "category": "Ulusal",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "ATV",
+      "category": "Ulusal",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "NOW TV",
       "category": "Ulusal",
       "files_matched": 0,
       "candidates": 0
@@ -121,19 +139,37 @@
       "candidates": 0
     },
     {
+      "name": "A2",
+      "category": "Ulusal",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "CNBC-e",
+      "category": "Ulusal",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "TV8.5",
+      "category": "Ulusal",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
       "name": "TRT 2",
       "category": "Ulusal",
       "files_matched": 0,
       "candidates": 0
     },
     {
-      "name": "AKİT TV",
+      "name": "A Para",
       "category": "Haber",
       "files_matched": 0,
       "candidates": 0
     },
     {
-      "name": "TurkHaber TV",
+      "name": "AKİT TV",
       "category": "Haber",
       "files_matched": 0,
       "candidates": 0
@@ -145,18 +181,6 @@
       "candidates": 0
     },
     {
-      "name": "Guneydogu TV",
-      "category": "Yerel",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "Haber61 TV",
-      "category": "Yerel",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
       "name": "Kudüs TV",
       "category": "Haber",
       "files_matched": 0,
@@ -164,6 +188,12 @@
     },
     {
       "name": "TRT Spor",
+      "category": "Spor",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "A Spor",
       "category": "Spor",
       "files_matched": 0,
       "candidates": 0
@@ -182,6 +212,12 @@
     },
     {
       "name": "TRT 3 Spor",
+      "category": "Spor",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "HT Spor",
       "category": "Spor",
       "files_matched": 0,
       "candidates": 0
@@ -218,6 +254,24 @@
     },
     {
       "name": "BabyTV",
+      "category": "Çocuk",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "TRT Çocuk",
+      "category": "Çocuk",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Minika Çocuk",
+      "category": "Çocuk",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Minika GO",
       "category": "Çocuk",
       "files_matched": 0,
       "candidates": 0
@@ -272,12 +326,6 @@
     },
     {
       "name": "VAV TV",
-      "category": "Dini",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "On4 TV",
       "category": "Dini",
       "files_matched": 0,
       "candidates": 0
@@ -367,13 +415,7 @@
       "candidates": 0
     },
     {
-      "name": "Altas TV",
-      "category": "Yerel",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "Cay TV",
+      "name": "Deniz Postasi TV",
       "category": "Yerel",
       "files_matched": 0,
       "candidates": 0
@@ -385,19 +427,13 @@
       "candidates": 0
     },
     {
-      "name": "ERTV",
-      "category": "Yerel",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
       "name": "Erzurum Web TV",
       "category": "Yerel",
       "files_matched": 0,
       "candidates": 0
     },
     {
-      "name": "ETV Manisa",
+      "name": "ETV Kayseri",
       "category": "Yerel",
       "files_matched": 0,
       "candidates": 0
@@ -415,13 +451,13 @@
       "candidates": 0
     },
     {
-      "name": "Icel TV",
-      "category": "Yerel",
+      "name": "Kanal 1",
+      "category": "Ulusal",
       "files_matched": 0,
       "candidates": 0
     },
     {
-      "name": "Kanal 1",
+      "name": "Show Max",
       "category": "Ulusal",
       "files_matched": 0,
       "candidates": 0
@@ -433,25 +469,7 @@
       "candidates": 0
     },
     {
-      "name": "Kanal 32",
-      "category": "Yerel",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
       "name": "Kanal Hayat",
-      "category": "Yerel",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "Line TV",
-      "category": "Yerel",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "MTurk TV",
       "category": "Yerel",
       "files_matched": 0,
       "candidates": 0
@@ -469,25 +487,7 @@
       "candidates": 0
     },
     {
-      "name": "TV 1",
-      "category": "Yerel",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "TV 52",
-      "category": "Yerel",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
       "name": "TELE1",
-      "category": "Haber",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "Kanal B",
       "category": "Haber",
       "files_matched": 0,
       "candidates": 0

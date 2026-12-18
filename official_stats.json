@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2026-12-17T08:29:43.438000+00:00",
+  "updated_at_utc": "2026-12-18T08:20:41.147843+00:00",
   "official_pages": 38,
-  "pages_ok": 35,
-  "pages_with_candidates": 13,
-  "raw_candidates": 16,
+  "pages_ok": 34,
+  "pages_with_candidates": 12,
+  "raw_candidates": 15,
   "accepted_unique_candidates": 14,
   "probe_statuses": {
-    "verified": 9,
     "restricted": 6,
+    "verified": 8,
     "unknown": 1
   },
   "sources": [
@@ -116,14 +116,12 @@
     {
       "name": "DMAX",
       "page": "https://www.dmax.com.tr/canli-izle",
-      "status": "ok",
-      "page_final_url": "https://www.dmax.com.tr/canli-izle",
-      "page_candidates": 1,
-      "aux_scanned": 2,
-      "candidates": [
-        "https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7&token=c0ZncGJwYnR0aHJVZ3FLR0JNL2xQeTRzWmNodTFJN1FFYUc0dHhWMzUxST0="
-      ],
-      "identity_rejected_candidates": 0
+      "status": "page_error",
+      "page_final_url": null,
+      "page_candidates": 0,
+      "aux_scanned": 0,
+      "candidates": [],
+      "error": "URLError"
     },
     {
       "name": "Dream TV",
@@ -304,7 +302,7 @@
       "page_candidates": 1,
       "aux_scanned": 2,
       "candidates": [
-        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=d0h0emgwQWxKSVd3V1JUN0xUUTNlNlNiaWtERnJCNmt4RGlVYlM5V2lvaz0="
+        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=REhaY1hZd28wZFZWS1o5aC9oTU9PR2lNTVlDTW9YNEt6VTdWdE9jSFA0RT0="
       ],
       "identity_rejected_candidates": 0
     },

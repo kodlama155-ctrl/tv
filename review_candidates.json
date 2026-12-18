@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-17T08:38:11.202569+00:00",
-  "count": 56,
+  "updated_at_utc": "2026-12-18T08:28:45.585280+00:00",
+  "count": 59,
   "candidates": [
     {
       "name": "Agro TV (Turkiye) (1080p)",
@@ -14,6 +14,30 @@
       "name": "Al-Rafidain TV (720p) [Not 24/7]",
       "tvg_id": "AlRafidainTV.tr@SD",
       "url": "https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8",
+      "source_kind": "iptv_org",
+      "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
+      "name": "beIN Sports 1 Turk (1080p)",
+      "tvg_id": "beINSports1Turk.tr@SD",
+      "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8",
+      "source_kind": "iptv_org",
+      "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
+      "name": "beIN Sports 2 Turk (1080p)",
+      "tvg_id": "beINSports2Turk.tr@SD",
+      "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8",
+      "source_kind": "iptv_org",
+      "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
+      "name": "beIN Sports 3 Turk (1080p)",
+      "tvg_id": "beINSports3Turk.tr@SD",
+      "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8",
       "source_kind": "iptv_org",
       "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
       "reason": "uncatalogued-tr-identity"
@@ -369,7 +393,7 @@
       "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8",
       "source_repo": "umutderler66/turkiye-iptv-m3u-m3u8",
       "source_path": "kanallar.m3u",
-      "source_updated": "2026-12-16T15:14:37Z",
+      "source_updated": "2026-12-17T10:53:16Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
