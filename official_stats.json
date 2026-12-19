@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-19T07:57:37.994054+00:00",
+  "updated_at_utc": "2026-12-19T11:16:19.428863+00:00",
   "official_pages": 38,
   "pages_ok": 34,
   "pages_with_candidates": 12,
   "raw_candidates": 15,
   "accepted_unique_candidates": 14,
   "probe_statuses": {
+    "verified": 7,
     "restricted": 6,
-    "verified": 8,
-    "unknown": 1
+    "unknown": 2
   },
   "sources": [
     {
@@ -302,7 +302,7 @@
       "page_candidates": 1,
       "aux_scanned": 2,
       "candidates": [
-        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=SGtWM3NBS3l1NHJQY09wVjJBSEQ5YnByWGlCNk1QZWxPeS9HR0FWeE9ZVT0="
+        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=M3EvZ3BLT3NWNzVzMEZnaE1zS0FTSFpPa1dYOVM4SFdtbCtVOGV1aXZHQT0="
       ],
       "identity_rejected_candidates": 0
     },
