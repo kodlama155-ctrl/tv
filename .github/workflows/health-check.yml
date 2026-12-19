@@ -18,7 +18,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: emirtv-playlist-writes
+  group: tv-liste-writes
   cancel-in-progress: false
 
 jobs:
@@ -139,7 +139,7 @@ jobs:
           import json
           from pathlib import Path
           health = json.loads(Path("health_status.json").read_text(encoding="utf-8"))
-          print("# EmirTV stream health")
+          print("# TV Liste stream health")
           print()
           print(f"Current links checked: **{health['channels_checked']}**")
           counts = health.get("status_counts", {})
@@ -212,7 +212,7 @@ jobs:
       - name: Commit verified targeted replacements
         if: steps.health.outputs.repair_count != '0' || steps.health.outputs.deep_count != '0' && steps.unknowns.outputs.unverified_count != '0' || steps.health.outputs.fallback_count != '0'
         run: |
-          git config user.name "emirtv-bot"
+          git config user.name "tv-liste-bot"
           git config user.email "actions@users.noreply.github.com"
 
           if git diff --quiet -- tr.m3u; then

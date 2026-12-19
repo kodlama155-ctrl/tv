@@ -8,7 +8,7 @@ import urllib.request
 from functools import lru_cache
 from html.parser import HTMLParser
 
-UA = "Mozilla/5.0 (EmirTV-NameBot/1.0)"
+UA = "Mozilla/5.0 (TVListe-NameBot/1.0)"
 TIMEOUT = 6
 
 TURKSAT_URLS = [

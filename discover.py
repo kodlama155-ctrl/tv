@@ -20,7 +20,7 @@ REVIEW = ROOT / "review_candidates.json"
 
 API = "https://api.github.com"
 TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
-UA = "EmirTV-M3U-Discovery/2.0"
+UA = "TVListe-M3U-Discovery/2.0"
 
 MAX_REPOS_PER_QUERY = 50
 MAX_FILES_PER_REPO = 12

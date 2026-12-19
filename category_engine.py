@@ -13,7 +13,7 @@ from html.parser import HTMLParser
 
 from channel_catalog import category_for_channel
 
-# EmirTV dynamic category/order engine.
+# TV Liste dynamic category/order engine.
 #
 # IMPORTANT:
 # - No individual channel is hard-coded into a category.
@@ -61,7 +61,7 @@ PLATFORM_PAGES = {
 # produce false category matches. Use TV+ only as a live lineup/order source.
 TVPLUS_ALL_URL = "https://tvplus.com.tr/canli-tv"
 
-UA = "Mozilla/5.0 (EmirTV-CategoryBot/4.0)"
+UA = "Mozilla/5.0 (TVListe-CategoryBot/4.0)"
 
 # Strong content-type mappings only.
 # Broad tags such as general/entertainment/religious/culture are
@@ -630,10 +630,10 @@ def classify(meta: str) -> dict:
     if curated:
         return {
             "category": curated,
-            "source": "emirtv-catalog",
+            "source": "tv-liste-catalog",
             "score": 1000,
             "votes": {curated: 1000},
-            "evidence": ["EmirTV:authoritative-catalog"],
+            "evidence": ["TVListe:authoritative-catalog"],
             "platform_matches": [],
         }
 
@@ -644,7 +644,7 @@ def classify(meta: str) -> dict:
         "source": "unreviewed",
         "score": 0,
         "votes": {},
-        "evidence": ["not-in-emirtv-catalog->Diğer"],
+        "evidence": ["not-in-tv-liste-catalog->Diğer"],
         "platform_matches": [],
     }
 

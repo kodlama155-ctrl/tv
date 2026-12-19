@@ -21,7 +21,7 @@ DEFAULT_STATS = ROOT / "repair_discovery_stats.json"
 
 API = "https://api.github.com"
 TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
-UA = "EmirTV-Targeted-Repair-Discovery/1.0"
+UA = "TVListe-Targeted-Repair-Discovery/1.0"
 
 BATCH_SIZE = 4
 MAX_RESULTS_PER_BATCH = 30

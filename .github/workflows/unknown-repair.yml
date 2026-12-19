@@ -11,7 +11,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: emirtv-playlist-maintenance
+  group: tv-liste-maintenance
   cancel-in-progress: false
 
 jobs:
@@ -104,7 +104,7 @@ jobs:
 
       - name: Commit verified replacements
         run: |
-          git config user.name "emirtv-bot"
+          git config user.name "tv-liste-bot"
           git config user.email "actions@users.noreply.github.com"
 
           if git diff --quiet -- tr.m3u; then
@@ -112,12 +112,12 @@ jobs:
             exit 0
           fi
 
-          cp tr.m3u /tmp/emirtv-tr.m3u
+          cp tr.m3u /tmp/tv-liste-tr.m3u
           git reset --hard HEAD
           git clean -fd
           git fetch origin main
           git rebase origin/main
-          cp /tmp/emirtv-tr.m3u tr.m3u
+          cp /tmp/tv-liste-tr.m3u tr.m3u
           git add tr.m3u
           git commit -m "bot: replace unknown streams with verified alternatives"
           git push origin HEAD:main

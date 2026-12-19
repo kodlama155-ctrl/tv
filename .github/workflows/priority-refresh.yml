@@ -8,7 +8,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: emirtv-playlist-writes
+  group: tv-liste-writes
   cancel-in-progress: false
 
 jobs:
@@ -34,7 +34,7 @@ jobs:
 
       - name: Commit refreshed playlist
         run: |
-          git config user.name "emirtv-bot"
+          git config user.name "tv-liste-bot"
           git config user.email "actions@users.noreply.github.com"
 
           git fetch origin main

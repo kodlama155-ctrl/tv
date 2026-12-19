@@ -23,7 +23,7 @@ VALIDATION = ROOT / "validation.json"
 
 API = "https://api.github.com"
 TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
-UA = "EmirTV-Missing-Discovery/2.0"
+UA = "TVListe-Missing-Discovery/2.0"
 
 # GitHub code search supports OR. Six channel names per query keeps the query
 # compact and uses only two search requests for a typical 12-channel gap.

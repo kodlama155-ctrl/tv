@@ -61,7 +61,7 @@ DOMAIN_SCORES = ROOT / "domain_scores.json"
 REVIEW_CANDIDATES = ROOT / "review_candidates.json"
 FALLBACKS = ROOT / "fallbacks.json"
 
-UA = "Mozilla/5.0 (EmirTV-M3U-Bot/3.0)"
+UA = "Mozilla/5.0 (TVListe-M3U-Bot/3.0)"
 PLAYLIST_TIMEOUT = 20
 MAX_WORKERS = 24
 RETRY_WORKERS = 12
@@ -482,7 +482,7 @@ def turkey_device_decision(item: dict) -> tuple[bool, str]:
 
         return True, "strong-tr-identity"
 
-    # If an upstream explicitly supplied a known EmirTV group and the service
+    # If an upstream explicitly supplied a known TV Liste group and the service
     # identity is Turkish-labelled by name/source metadata, allow it cautiously.
     if original_group in TURKEY_DEVICE_GROUPS and (
         "turk" in folded_name

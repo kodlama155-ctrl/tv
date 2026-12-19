@@ -4,7 +4,7 @@ from __future__ import annotations
 import re
 import unicodedata
 
-# EmirTV authoritative channel/category catalog.
+# TV Liste authoritative channel/category catalog.
 #
 # Category placement is owned by this file. Category-only edits use fast_rebuild.py.
 # External platforms may still be

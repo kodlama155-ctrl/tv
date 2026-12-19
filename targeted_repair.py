@@ -36,7 +36,7 @@ LOCAL_CANDIDATE_FILES = [
     ("all.m3u", "unknown"),
 ]
 
-UA = "Mozilla/5.0 (EmirTV-Targeted-Repair/1.0)"
+UA = "Mozilla/5.0 (TVListe-Targeted-Repair/1.0)"
 PLAYLIST_TIMEOUT = 20
 MAX_PLAYLIST_BYTES = 8_000_000
 MAX_WORKERS = 8
