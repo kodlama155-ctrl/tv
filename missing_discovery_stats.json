@@ -1,23 +1,22 @@
 {
-  "updated_at_utc": "2026-12-20T08:22:45.816959+00:00",
+  "updated_at_utc": "2026-12-22T09:06:59.786456+00:00",
   "catalog_channels": 240,
   "channels_in_previous_tr": 159,
   "missing_before_search": 81,
   "prior_validation_aware": true,
   "missing_names": [
-    "TRT 1",
     "TRT 4K",
     "TV8",
     "Kanal 7",
     "TRT 2",
     "AKİT TV",
     "DHA",
-    "Haber61 TV",
     "Kudüs TV",
     "TRT Spor",
     "TRT Spor Yıldız",
     "FB TV",
     "TRT 3 Spor",
+    "HT Spor",
     "beIN Sports Haber",
     "Sports TV",
     "FX",
@@ -25,7 +24,6 @@
     "Disney Junior",
     "BabyTV",
     "TRT Çocuk",
-    "Spacetoon Turkey",
     "TRT Belgesel",
     "National Geographic",
     "National Geographic Wild",
@@ -45,9 +43,11 @@
     "West Azerbaijan TV",
     "Finest TV",
     "TMB TV",
+    "Semerkand TV",
     "Kanal 33",
     "Afroturk TV",
     "Alanya Posta TV",
+    "Bric ve Satranc TV",
     "Edessa TV",
     "Erzurum Web TV",
     "TGRT EU",
@@ -59,7 +59,6 @@
     "Öncü TV",
     "Aras TV",
     "TELE1",
-    "Kanal B",
     "S Sport",
     "S Sport 2",
     "TJK TV 2",
@@ -73,6 +72,7 @@
     "TRT EBA Lise",
     "Üniversite TV",
     "Woman TV",
+    "Number 1 Türk",
     "Milyon TV",
     "ON Medya Haber",
     "A Türk Izmir",
@@ -91,12 +91,6 @@
   "search_delay_seconds": 3,
   "search_batches": [],
   "target_report": [
-    {
-      "name": "TRT 1",
-      "category": "Ulusal",
-      "files_matched": 0,
-      "candidates": 0
-    },
     {
       "name": "TRT 4K",
       "category": "Ulusal",
@@ -134,12 +128,6 @@
       "candidates": 0
     },
     {
-      "name": "Haber61 TV",
-      "category": "Yerel",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
       "name": "Kudüs TV",
       "category": "Haber",
       "files_matched": 0,
@@ -165,6 +153,12 @@
     },
     {
       "name": "TRT 3 Spor",
+      "category": "Spor",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "HT Spor",
       "category": "Spor",
       "files_matched": 0,
       "candidates": 0
@@ -207,12 +201,6 @@
     },
     {
       "name": "TRT Çocuk",
-      "category": "Çocuk",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "Spacetoon Turkey",
       "category": "Çocuk",
       "files_matched": 0,
       "candidates": 0
@@ -332,6 +320,12 @@
       "candidates": 0
     },
     {
+      "name": "Semerkand TV",
+      "category": "Dini",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
       "name": "Kanal 33",
       "category": "Yerel",
       "files_matched": 0,
@@ -346,6 +340,12 @@
     {
       "name": "Alanya Posta TV",
       "category": "Yerel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Bric ve Satranc TV",
+      "category": "Spor",
       "files_matched": 0,
       "candidates": 0
     },
@@ -411,12 +411,6 @@
     },
     {
       "name": "TELE1",
-      "category": "Haber",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "Kanal B",
       "category": "Haber",
       "files_matched": 0,
       "candidates": 0
@@ -496,6 +490,12 @@
     {
       "name": "Woman TV",
       "category": "Belgesel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Number 1 Türk",
+      "category": "Müzik",
       "files_matched": 0,
       "candidates": 0
     },

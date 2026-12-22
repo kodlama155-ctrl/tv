@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T08:24:48.010380+00:00",
+  "updated_at_utc": "2026-12-22T09:09:09.604348+00:00",
   "validation_mode": "Header-aware HLS manifest + variant + live-safe real media segment probes",
   "sources": [
     {
@@ -10,12 +10,12 @@
     {
       "url": "local:official_discovered.m3u",
       "status": "ok",
-      "entries": 14
+      "entries": 12
     },
     {
       "url": "local:turkuvaz_discovered.m3u",
       "status": "ok",
-      "entries": 7
+      "entries": 4
     },
     {
       "url": "local:browser_discovered.m3u",
@@ -25,12 +25,12 @@
     {
       "url": "https://iptv-org.github.io/iptv/countries/tr.m3u",
       "status": "ok",
-      "entries": 170
+      "entries": 172
     },
     {
       "url": "https://iptv-org.github.io/iptv/languages/tur.m3u",
       "status": "ok",
-      "entries": 178
+      "entries": 179
     },
     {
       "url": "https://raw.githubusercontent.com/omerdenizhan/IPTV-M3U/refs/heads/main/m3u/turkiye.m3u",
@@ -50,48 +50,48 @@
     {
       "url": "local:discovered.m3u",
       "status": "ok",
-      "entries": 329
+      "entries": 332
     }
   ],
-  "raw_entries": 1398,
+  "raw_entries": 1399,
   "priority_entries": 79,
   "reuse_validation_mode": false,
   "cached_output_entries": 0,
   "cached_turkey_entries": 0,
-  "official_entries": 14,
-  "turkuvaz_official_entries": 7,
+  "official_entries": 12,
+  "turkuvaz_official_entries": 4,
   "browser_official_entries": 7,
-  "discovered_entries": 329,
+  "discovered_entries": 332,
   "targeted_missing_entries": 0,
   "unique_entries": 478,
   "unique_stream_candidates": 478,
-  "prevalidation_raw_candidates": 542,
+  "prevalidation_raw_candidates": 544,
   "prevalidation_rejected": {
-    "uncatalogued": 8,
+    "uncatalogued": 9,
     "vod-or-event-like": 1
   },
-  "prevalidation_review_candidates": 55,
+  "prevalidation_review_candidates": 56,
   "semantic_channels": 235,
-  "fallback_channels": 66,
-  "turkey_device_channels": 165,
+  "fallback_channels": 71,
+  "turkey_device_channels": 171,
   "turkey_device_reasons": {
-    "curated-category": 165
+    "curated-category": 171
   },
   "duplicate_stream_variants_collapsed": 243,
   "filtered_private_style_entries": 331,
   "filtered_false_identity_entries": 4,
-  "header_aware_entries": 46,
+  "header_aware_entries": 42,
   "validation_cache_enabled": false,
   "validation_cache_hits": 0,
   "validation_fresh_checks": 478,
   "selected_stream_sources": {
-    "priority": 36,
-    "iptv_org": 138,
+    "priority": 37,
+    "iptv_org": 137,
     "upstream": 42,
     "official_html": 7,
-    "official_api": 2,
     "official_browser": 2,
-    "github_discovery": 8
+    "github_discovery": 9,
+    "official_api": 1
   },
   "domain_score_count": 202,
   "top_domain_scores": [
@@ -100,17 +100,6 @@
       "score": 92.11,
       "samples": 14,
       "verified": 14,
-      "restricted": 0,
-      "unknown": 0,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 100.0
-    },
-    {
-      "domain": "rnttwmjcin.turknet.ercdn.net",
-      "score": 91.67,
-      "samples": 13,
-      "verified": 13,
       "restricted": 0,
       "unknown": 0,
       "dead": 0,
@@ -149,6 +138,17 @@
       "dead": 6,
       "drm": 0,
       "verified_rate": 89.83
+    },
+    {
+      "domain": "rnttwmjcin.turknet.ercdn.net",
+      "score": 87.5,
+      "samples": 13,
+      "verified": 12,
+      "restricted": 0,
+      "unknown": 1,
+      "dead": 0,
+      "drm": 0,
+      "verified_rate": 92.31
     },
     {
       "domain": "ciner.daioncdn.net",
@@ -195,26 +195,15 @@
       "verified_rate": 100.0
     },
     {
-      "domain": "trkvz-live.ercdn.net",
-      "score": 82.86,
-      "samples": 9,
-      "verified": 7,
-      "restricted": 2,
-      "unknown": 0,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 77.78
-    },
-    {
       "domain": "b01c02nl.mediatriple.net",
-      "score": 82.14,
-      "samples": 16,
-      "verified": 13,
+      "score": 82.95,
+      "samples": 17,
+      "verified": 14,
       "restricted": 0,
       "unknown": 3,
       "dead": 0,
       "drm": 0,
-      "verified_rate": 81.25
+      "verified_rate": 82.35
     },
     {
       "domain": "cdn.ekoturk.net",
@@ -237,6 +226,28 @@
       "dead": 0,
       "drm": 0,
       "verified_rate": 100.0
+    },
+    {
+      "domain": "tv-trt2.medya.trt.com.tr",
+      "score": 81.25,
+      "samples": 3,
+      "verified": 3,
+      "restricted": 0,
+      "unknown": 0,
+      "dead": 0,
+      "drm": 0,
+      "verified_rate": 100.0
+    },
+    {
+      "domain": "trkvz-live.ercdn.net",
+      "score": 80.0,
+      "samples": 7,
+      "verified": 5,
+      "restricted": 2,
+      "unknown": 0,
+      "dead": 0,
+      "drm": 0,
+      "verified_rate": 71.43
     },
     {
       "domain": "ackaxsqacw.turknet.ercdn.net",
@@ -303,72 +314,61 @@
       "dead": 0,
       "drm": 0,
       "verified_rate": 100.0
-    },
-    {
-      "domain": "helga.iptv2022.com",
-      "score": 78.57,
-      "samples": 2,
-      "verified": 2,
-      "restricted": 0,
-      "unknown": 0,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 100.0
     }
   ],
   "channel_name_sources": {
     "turksat": 161,
-    "digiturk": 39,
-    "cleaned-source": 256,
+    "digiturk": 37,
+    "cleaned-source": 258,
     "official-fallback": 22
   },
   "stream_validation_statuses": {
-    "verified": 255,
-    "restricted": 49,
-    "unknown": 150,
-    "dead": 24
+    "verified": 267,
+    "restricted": 43,
+    "unknown": 147,
+    "dead": 21
   },
-  "verified_entries": 165,
-  "restricted_entries": 19,
-  "unknown_entries": 47,
-  "unknown_retry_candidates": 16,
-  "unknown_retry_skipped_verified_sibling": 134,
-  "unknown_retry_recovered": 0,
+  "verified_entries": 171,
+  "restricted_entries": 18,
+  "unknown_entries": 42,
+  "unknown_retry_candidates": 12,
+  "unknown_retry_skipped_verified_sibling": 136,
+  "unknown_retry_recovered": 1,
   "unknown_retry_delay_seconds": 3,
   "unknown_retry_workers": 12,
   "dead_entries": 4,
   "drm_entries": 0,
   "all_non_dead_non_drm_entries": 231,
-  "turkey_device_entries": 165,
+  "turkey_device_entries": 171,
   "turkey_device_geo_fallbacks": 0,
   "turkey_device_restricted_fallbacks": 0,
   "turkey_device_ephemeral_overrides": 0,
   "core_channels_total": 70,
-  "core_channels_verified": 52,
-  "core_channels_geo_restricted": 7,
-  "core_channels_device_restricted": 3,
-  "core_channels_not_verified": 18,
+  "core_channels_verified": 55,
+  "core_channels_geo_restricted": 6,
+  "core_channels_device_restricted": 2,
+  "core_channels_not_verified": 15,
   "categories_verified": {
-    "Ulusal": 21,
-    "Haber": 33,
-    "Spor": 5,
+    "Ulusal": 22,
+    "Haber": 35,
+    "Spor": 6,
     "Film & Dizi": 4,
     "Çocuk": 7,
     "Belgesel": 6,
-    "Dini": 11,
-    "Müzik": 16,
-    "Yerel": 45,
-    "Uluslararası": 17,
+    "Dini": 10,
+    "Müzik": 17,
+    "Yerel": 46,
+    "Uluslararası": 18,
     "Diğer": 0
   },
   "categories_restricted": {
-    "Ulusal": 3,
+    "Ulusal": 2,
     "Haber": 1,
-    "Spor": 5,
+    "Spor": 4,
     "Film & Dizi": 2,
     "Çocuk": 2,
     "Belgesel": 5,
-    "Dini": 0,
+    "Dini": 1,
     "Müzik": 1,
     "Yerel": 0,
     "Uluslararası": 0,
@@ -376,15 +376,15 @@
   },
   "categories_unknown": {
     "Ulusal": 0,
-    "Haber": 4,
+    "Haber": 2,
     "Spor": 5,
     "Film & Dizi": 0,
     "Çocuk": 0,
     "Belgesel": 10,
     "Dini": 0,
-    "Müzik": 4,
-    "Yerel": 16,
-    "Uluslararası": 8,
+    "Müzik": 3,
+    "Yerel": 15,
+    "Uluslararası": 7,
     "Diğer": 0
   }
 }

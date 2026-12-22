@@ -4,40 +4,22 @@
 #EXTINF:-1 group-title="Ulusal",ATV
 #EXTVLCOPT:http-referrer=https://www.atv.com.tr/canli-yayin
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://trkvz-live.ercdn.net/atvhd/atvhd.m3u8?st=L87zz_h-ZFH6wHzmryF1KA&e=1797799696
+https://trkvz-live.ercdn.net/atvhd/atvhd.m3u8?st=9cginONewIhiZthVEuVmnw&e=1797975132
 # SOURCE: official-player-api:https://www.atvavrupa.tv/webtv/canli-yayin
 # PROBE: verified real media segment verified
 #EXTINF:-1 group-title="Uluslararası",ATV Avrupa
 #EXTVLCOPT:http-referrer=https://www.atvavrupa.tv/canli-yayin
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://trkvz-live.ercdn.net/atvavrupa/atvavrupa.m3u8?st=txNDKKYEC8Av2q9khDZs4Q&e=1797799700
+https://trkvz-live.ercdn.net/atvavrupa/atvavrupa.m3u8?st=uqzwvQAnhF-Fj1hSRDh46A&e=1797975137
 # SOURCE: official-player-api:https://www.ahaber.com.tr/video/canli-yayin
 # PROBE: verified real media segment verified
 #EXTINF:-1 group-title="Haber",A Haber
 #EXTVLCOPT:http-referrer=https://www.ahaber.com.tr/video/canli-yayin
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8?st=UE_98Zvzxnx9iHftP5HJ0Q&e=1797799703
-# SOURCE: official-player-api:https://www.aspor.com.tr/webtv/canli-yayin
-# PROBE: verified real media segment verified
-#EXTINF:-1 group-title="Spor",A Spor
-#EXTVLCOPT:http-referrer=https://www.aspor.com.tr/video/canli-yayin
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://trkvz.daioncdn.net/aspor/aspor.m3u8?ce=3&app=45f847c4-04e8-419a-a561-2ebf87084765&st=TbvFecMa0K2kl2xteKNoxQ&e=1797799706
-# SOURCE: official-player-api:https://www.apara.com.tr/canli-yayin
-# PROBE: verified real media segment verified
-#EXTINF:-1 group-title="Haber",A Para
-#EXTVLCOPT:http-referrer=https://www.apara.com.tr/canli-yayin
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://trkvz-live.ercdn.net/aparahd/aparahd.m3u8?st=xFQVC4ampSFoZ6fo3tQbVg&e=1797799709
+https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8?st=wX0Sl5LeaQ56vzyGfJBAQA&e=1797975139
 # SOURCE: official-player-api:https://www.anews.com.tr/webtv/live-broadcast
 # PROBE: verified real media segment verified
 #EXTINF:-1 group-title="Uluslararası",A News
 #EXTVLCOPT:http-referrer=https://www.anews.com.tr/webtv/live-broadcast
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://trkvz-live.ercdn.net/anewshd/anewshd.m3u8?st=Q9MJMyT0s1Er0lpokuxloQ&e=1797799714
-# SOURCE: official-player-api:https://www.vavtv.com.tr/canli-yayin
-# PROBE: verified real media segment verified
-#EXTINF:-1 group-title="Dini",Vav TV
-#EXTVLCOPT:http-referrer=https://www.vavtv.com.tr/canli-yayin
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://trkvz-live.ercdn.net/vavtv/vavtv.m3u8?st=9oeNuD8K0YFL_XKJlljxRw&e=1797799716
+https://trkvz-live.ercdn.net/anewshd/anewshd.m3u8?st=uEWH01A6Pd-Cqm7hj5uRRg&e=1797975143

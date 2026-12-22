@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2026-12-20T08:14:35.914221+00:00",
+  "updated_at_utc": "2026-12-22T08:58:31.903284+00:00",
   "official_pages": 38,
-  "pages_ok": 34,
-  "pages_with_candidates": 12,
-  "raw_candidates": 15,
-  "accepted_unique_candidates": 14,
+  "pages_ok": 29,
+  "pages_with_candidates": 10,
+  "raw_candidates": 13,
+  "accepted_unique_candidates": 12,
   "probe_statuses": {
-    "restricted": 6,
-    "verified": 8,
+    "restricted": 3,
+    "verified": 9,
     "unknown": 1
   },
   "sources": [
@@ -27,19 +27,19 @@
       "status": "ok",
       "page_final_url": "https://www.anews.com.tr/webtv/live-broadcast",
       "page_candidates": 0,
-      "aux_scanned": 2,
+      "aux_scanned": 1,
       "candidates": [],
       "identity_rejected_candidates": 0
     },
     {
       "name": "A Para",
       "page": "https://www.apara.com.tr/canli-yayin",
-      "status": "ok",
-      "page_final_url": "https://www.apara.com.tr/canli-yayin",
+      "status": "page_error",
+      "page_final_url": null,
       "page_candidates": 0,
-      "aux_scanned": 2,
+      "aux_scanned": 0,
       "candidates": [],
-      "identity_rejected_candidates": 0
+      "error": "HTTPError"
     },
     {
       "name": "A Spor",
@@ -54,12 +54,12 @@
     {
       "name": "A2",
       "page": "https://www.atv.com.tr/a2tv/canli-yayin",
-      "status": "ok",
-      "page_final_url": "https://www.atv.com.tr/a2tv/canli-yayin",
+      "status": "page_error",
+      "page_final_url": null,
       "page_candidates": 0,
       "aux_scanned": 0,
       "candidates": [],
-      "identity_rejected_candidates": 0
+      "error": "HTTPError"
     },
     {
       "name": "AKİT TV",
@@ -178,12 +178,12 @@
     {
       "name": "Habitat TV",
       "page": "https://www.habitattv.com.tr/home.php",
-      "status": "ok",
-      "page_final_url": "https://www.habitattv.com.tr/home.php",
+      "status": "page_error",
+      "page_final_url": null,
       "page_candidates": 0,
-      "aux_scanned": 2,
+      "aux_scanned": 0,
       "candidates": [],
-      "identity_rejected_candidates": 0
+      "error": "URLError"
     },
     {
       "name": "KRT TV",
@@ -193,7 +193,7 @@
       "page_candidates": 0,
       "aux_scanned": 0,
       "candidates": [],
-      "error": "HTTPError"
+      "error": "URLError"
     },
     {
       "name": "Kanal 7",
@@ -225,14 +225,12 @@
     {
       "name": "Meltem TV",
       "page": "https://www.meltemtv.com.tr/canli-yayin",
-      "status": "ok",
-      "page_final_url": "https://www.meltemtv.com.tr/canli-yayin",
-      "page_candidates": 1,
-      "aux_scanned": 1,
-      "candidates": [
-        "https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8"
-      ],
-      "identity_rejected_candidates": 0
+      "status": "page_error",
+      "page_final_url": null,
+      "page_candidates": 0,
+      "aux_scanned": 0,
+      "candidates": [],
+      "error": "URLError"
     },
     {
       "name": "NOW TV",
@@ -302,7 +300,7 @@
       "page_candidates": 1,
       "aux_scanned": 2,
       "candidates": [
-        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=Rm5IWEJFOFp4V3A3bjQ2MEcyM0luTC8zSEFORUJ4aWVTWDYrZnN6Q01tST0="
+        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=QndkREZpWVlqRS9OSldmZDI3M1NmT0lrZzl3VVI3S1h5LzZCOWZuWnVzQT0="
       ],
       "identity_rejected_candidates": 0
     },
@@ -389,14 +387,12 @@
     {
       "name": "Vav TV",
       "page": "https://www.vavtv.com.tr/canli-yayin",
-      "status": "ok",
-      "page_final_url": "https://www.vavtv.com.tr/canli-yayin",
-      "page_candidates": 19,
+      "status": "page_error",
+      "page_final_url": null,
+      "page_candidates": 0,
       "aux_scanned": 0,
-      "candidates": [
-        "https://trkvz-live.ercdn.net/vavtv/vavtv.m3u8"
-      ],
-      "identity_rejected_candidates": 18
+      "candidates": [],
+      "error": "HTTPError"
     },
     {
       "name": "Yaban TV",
