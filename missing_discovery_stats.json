@@ -1,10 +1,11 @@
 {
-  "updated_at_utc": "2026-12-23T08:58:20.557418+00:00",
+  "updated_at_utc": "2026-12-24T09:02:10.965629+00:00",
   "catalog_channels": 240,
-  "channels_in_previous_tr": 162,
-  "missing_before_search": 78,
+  "channels_in_previous_tr": 157,
+  "missing_before_search": 83,
   "prior_validation_aware": true,
   "missing_names": [
+    "TRT 1",
     "TRT 4K",
     "TV8",
     "Kanal 7",
@@ -16,6 +17,7 @@
     "TRT Spor Yıldız",
     "FB TV",
     "TRT 3 Spor",
+    "HT Spor",
     "beIN Sports Haber",
     "Sports TV",
     "FX",
@@ -57,6 +59,8 @@
     "Kanal Hayat",
     "Natural TV",
     "Öncü TV",
+    "Ton TV",
+    "TELE1",
     "S Sport",
     "S Sport 2",
     "TJK TV 2",
@@ -70,6 +74,7 @@
     "TRT EBA Lise",
     "Üniversite TV",
     "Woman TV",
+    "Number 1 Türk",
     "Milyon TV",
     "ON Medya Haber",
     "A Türk Izmir",
@@ -88,6 +93,12 @@
   "search_delay_seconds": 3,
   "search_batches": [],
   "target_report": [
+    {
+      "name": "TRT 1",
+      "category": "Ulusal",
+      "files_matched": 0,
+      "candidates": 0
+    },
     {
       "name": "TRT 4K",
       "category": "Ulusal",
@@ -150,6 +161,12 @@
     },
     {
       "name": "TRT 3 Spor",
+      "category": "Spor",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "HT Spor",
       "category": "Spor",
       "files_matched": 0,
       "candidates": 0
@@ -401,6 +418,18 @@
       "candidates": 0
     },
     {
+      "name": "Ton TV",
+      "category": "Yerel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "TELE1",
+      "category": "Haber",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
       "name": "S Sport",
       "category": "Spor",
       "files_matched": 0,
@@ -475,6 +504,12 @@
     {
       "name": "Woman TV",
       "category": "Belgesel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Number 1 Türk",
+      "category": "Müzik",
       "files_matched": 0,
       "candidates": 0
     },

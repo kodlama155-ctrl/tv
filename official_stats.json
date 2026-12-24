@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2026-12-23T08:49:57.038511+00:00",
+  "updated_at_utc": "2026-12-24T08:54:39.615974+00:00",
   "official_pages": 38,
-  "pages_ok": 34,
+  "pages_ok": 33,
   "pages_with_candidates": 12,
   "raw_candidates": 15,
   "accepted_unique_candidates": 14,
   "probe_statuses": {
-    "restricted": 6,
     "verified": 7,
+    "restricted": 6,
     "unknown": 2
   },
   "sources": [
@@ -178,12 +178,12 @@
     {
       "name": "Habitat TV",
       "page": "https://www.habitattv.com.tr/home.php",
-      "status": "ok",
-      "page_final_url": "https://www.habitattv.com.tr/home.php",
+      "status": "page_error",
+      "page_final_url": null,
       "page_candidates": 0,
-      "aux_scanned": 2,
+      "aux_scanned": 0,
       "candidates": [],
-      "identity_rejected_candidates": 0
+      "error": "URLError"
     },
     {
       "name": "KRT TV",
@@ -302,7 +302,7 @@
       "page_candidates": 1,
       "aux_scanned": 2,
       "candidates": [
-        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=V0hkbm4vQ0QrMS8vR3M3bnpJSTUyYU1uTWhKTXQyUERYSVIzZUI3SlVHcz0="
+        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=NkRQWHExeFJWa1ZYS1daSjR1N2NaOTY0U2g1UVNUdVdpOVkrbHNVK20vQT0="
       ],
       "identity_rejected_candidates": 0
     },
