@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-24T08:54:39.615974+00:00",
+  "updated_at_utc": "2026-12-25T09:03:55.045936+00:00",
   "official_pages": 38,
   "pages_ok": 33,
   "pages_with_candidates": 12,
   "raw_candidates": 15,
   "accepted_unique_candidates": 14,
   "probe_statuses": {
-    "verified": 7,
     "restricted": 6,
-    "unknown": 2
+    "verified": 8,
+    "unknown": 1
   },
   "sources": [
     {
@@ -55,7 +55,7 @@
       "name": "A2",
       "page": "https://www.atv.com.tr/a2tv/canli-yayin",
       "status": "ok",
-      "page_final_url": "https://www.atv.com.tr/a2tv/canli-yayin",
+      "page_final_url": "https://www.atv.com.tr/canli-yayin",
       "page_candidates": 0,
       "aux_scanned": 0,
       "candidates": [],
@@ -302,7 +302,7 @@
       "page_candidates": 1,
       "aux_scanned": 2,
       "candidates": [
-        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=NkRQWHExeFJWa1ZYS1daSjR1N2NaOTY0U2g1UVNUdVdpOVkrbHNVK20vQT0="
+        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=SC9Zd3J2a0xyd2JXak92Uk0zVjJlQm1JK0JRaVI2MlRaK0F3bHlaYjZKUT0="
       ],
       "identity_rejected_candidates": 0
     },

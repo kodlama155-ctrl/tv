@@ -1,23 +1,24 @@
 {
-  "updated_at_utc": "2026-12-24T09:02:10.965629+00:00",
+  "updated_at_utc": "2026-12-25T09:11:34.475764+00:00",
   "catalog_channels": 240,
-  "channels_in_previous_tr": 157,
-  "missing_before_search": 83,
+  "channels_in_previous_tr": 156,
+  "missing_before_search": 84,
   "prior_validation_aware": true,
   "missing_names": [
-    "TRT 1",
     "TRT 4K",
     "TV8",
     "Kanal 7",
     "TRT 2",
     "AKİT TV",
+    "Sözcü TV",
+    "A News",
     "DHA",
+    "Guneydogu TV",
     "Kudüs TV",
     "TRT Spor",
     "TRT Spor Yıldız",
     "FB TV",
     "TRT 3 Spor",
-    "HT Spor",
     "beIN Sports Haber",
     "Sports TV",
     "FX",
@@ -31,12 +32,12 @@
     "Habitat TV",
     "TGRT Belgesel",
     "Yaban TV",
+    "DMAX",
     "TLC",
     "VAV TV",
     "FM TV",
     "Dream TV",
     "Number1 Rap TV",
-    "Number1 Türk TV",
     "KN Music TV",
     "Ada TV",
     "Kurdistan TV",
@@ -59,8 +60,8 @@
     "Kanal Hayat",
     "Natural TV",
     "Öncü TV",
-    "Ton TV",
     "TELE1",
+    "KRT TV",
     "S Sport",
     "S Sport 2",
     "TJK TV 2",
@@ -94,12 +95,6 @@
   "search_batches": [],
   "target_report": [
     {
-      "name": "TRT 1",
-      "category": "Ulusal",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
       "name": "TRT 4K",
       "category": "Ulusal",
       "files_matched": 0,
@@ -130,8 +125,26 @@
       "candidates": 0
     },
     {
+      "name": "Sözcü TV",
+      "category": "Haber",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "A News",
+      "category": "Haber",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
       "name": "DHA",
       "category": "Haber",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Guneydogu TV",
+      "category": "Yerel",
       "files_matched": 0,
       "candidates": 0
     },
@@ -161,12 +174,6 @@
     },
     {
       "name": "TRT 3 Spor",
-      "category": "Spor",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "HT Spor",
       "category": "Spor",
       "files_matched": 0,
       "candidates": 0
@@ -250,6 +257,12 @@
       "candidates": 0
     },
     {
+      "name": "DMAX",
+      "category": "Belgesel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
       "name": "TLC",
       "category": "Belgesel",
       "files_matched": 0,
@@ -275,12 +288,6 @@
     },
     {
       "name": "Number1 Rap TV",
-      "category": "Müzik",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "Number1 Türk TV",
       "category": "Müzik",
       "files_matched": 0,
       "candidates": 0
@@ -418,13 +425,13 @@
       "candidates": 0
     },
     {
-      "name": "Ton TV",
-      "category": "Yerel",
+      "name": "TELE1",
+      "category": "Haber",
       "files_matched": 0,
       "candidates": 0
     },
     {
-      "name": "TELE1",
+      "name": "KRT TV",
       "category": "Haber",
       "files_matched": 0,
       "candidates": 0
