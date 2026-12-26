@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-25T09:11:34.475764+00:00",
+  "updated_at_utc": "2026-12-26T08:50:32.244222+00:00",
   "catalog_channels": 240,
-  "channels_in_previous_tr": 156,
-  "missing_before_search": 84,
+  "channels_in_previous_tr": 155,
+  "missing_before_search": 85,
   "prior_validation_aware": true,
   "missing_names": [
     "TRT 4K",
@@ -38,6 +38,7 @@
     "FM TV",
     "Dream TV",
     "Number1 Rap TV",
+    "Number1 Türk TV",
     "KN Music TV",
     "Ada TV",
     "Kurdistan TV",
@@ -52,7 +53,6 @@
     "Bir TV",
     "Edessa TV",
     "Erzurum Web TV",
-    "ETV Manisa",
     "TGRT EU",
     "ATV Avrupa",
     "Kanal 1",
@@ -60,6 +60,7 @@
     "Kanal Hayat",
     "Natural TV",
     "Öncü TV",
+    "Aras TV",
     "TELE1",
     "KRT TV",
     "S Sport",
@@ -293,6 +294,12 @@
       "candidates": 0
     },
     {
+      "name": "Number1 Türk TV",
+      "category": "Müzik",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
       "name": "KN Music TV",
       "category": "Müzik",
       "files_matched": 0,
@@ -377,12 +384,6 @@
       "candidates": 0
     },
     {
-      "name": "ETV Manisa",
-      "category": "Yerel",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
       "name": "TGRT EU",
       "category": "Uluslararası",
       "files_matched": 0,
@@ -420,6 +421,12 @@
     },
     {
       "name": "Öncü TV",
+      "category": "Yerel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Aras TV",
       "category": "Yerel",
       "files_matched": 0,
       "candidates": 0

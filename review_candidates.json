@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T09:11:47.374053+00:00",
+  "updated_at_utc": "2026-12-26T08:50:45.959951+00:00",
   "count": 60,
   "candidates": [
     {
@@ -400,8 +400,8 @@
       "tvg_id": "TABİİ.tr",
       "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8",
       "source_repo": "umutderler66/turkiye-iptv-m3u-m3u8",
-      "source_path": "kanallar.m3u",
-      "source_updated": "2026-12-24T11:17:41Z",
+      "source_path": "kanallar.m3u8",
+      "source_updated": "2026-12-25T11:26:31Z",
       "reason": "uncatalogued-tr-identity"
     },
     {

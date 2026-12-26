@@ -1,17 +1,17 @@
 {
   "standard": "Core Turkish TV lineup tracked against current Türksat and major IPTV platform channel lineups",
   "core_channels_total": 70,
-  "core_channels_verified": 52,
+  "core_channels_verified": 49,
   "core_channels_geo_restricted": 6,
   "core_channels_device_restricted": 5,
-  "core_channels_not_verified": 18,
+  "core_channels_not_verified": 21,
   "status_counts": {
-    "verified": 52,
-    "restricted": 1,
+    "verified": 49,
+    "restricted": 2,
+    "geo-restricted": 6,
     "absent": 2,
     "device-restricted": 5,
-    "geo-restricted": 6,
-    "unknown": 4
+    "unknown": 6
   },
   "missing_channels": [
     {
@@ -20,6 +20,13 @@
       "status": "restricted",
       "reason": "segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401; segment HTTP 401",
       "candidate_url": "https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3"
+    },
+    {
+      "name": "TRT 2",
+      "expected_category": "Ulusal",
+      "status": "geo-restricted",
+      "reason": "manifest HTTP 403",
+      "candidate_url": "https://tv-trt2.medya.trt.com.tr/master.m3u8"
     },
     {
       "name": "FM TV",
@@ -41,6 +48,20 @@
       "status": "device-restricted",
       "reason": "variant HTTP 403",
       "candidate_url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8"
+    },
+    {
+      "name": "Tele1",
+      "expected_category": "Haber",
+      "status": "unknown",
+      "reason": "manifest URLError",
+      "candidate_url": "https://tele1dvr.blutv.com/blutv_tele1_dvr2/live_720p2000000kbps/index.m3u8"
+    },
+    {
+      "name": "Kanal B",
+      "expected_category": "Haber",
+      "status": "unknown",
+      "reason": "manifest URLError",
+      "candidate_url": "https://tv.kanalb.tr/hls/kanalb/index.m3u8"
     },
     {
       "name": "TRT Spor",
@@ -85,11 +106,11 @@
       "candidate_url": "https://saran-live.ercdn.net/fx/index.m3u8"
     },
     {
-      "name": "BabyTV Türkiye",
+      "name": "TRT Çocuk",
       "expected_category": "Çocuk",
-      "status": "geo-restricted",
-      "reason": "manifest HTTP 401",
-      "candidate_url": "https://saran-live.ercdn.net/babytv/index.m3u8"
+      "status": "restricted",
+      "reason": "manifest HTTP 403",
+      "candidate_url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
     },
     {
       "name": "Disney Junior",
