@@ -1,66 +1,138 @@
 {
-  "updated_at_utc": "2026-12-26T08:50:08.593944+00:00",
+  "updated_at_utc": "2026-12-27T09:00:40.367520+00:00",
   "max_file_age_days": 14,
-  "cutoff_utc": "2026-12-12T08:50:08.593944+00:00",
+  "cutoff_utc": "2026-12-13T09:00:40.367520+00:00",
   "repos_per_query": 50,
   "queries": [
     {
       "query": "turkish iptv",
-      "github_query": "turkish iptv pushed:>=2026-12-12",
-      "repos_returned": 10
+      "github_query": "turkish iptv pushed:>=2026-12-13",
+      "repos_returned": 11
     },
     {
       "query": "iptv turkey m3u",
-      "github_query": "iptv turkey m3u pushed:>=2026-12-12",
+      "github_query": "iptv turkey m3u pushed:>=2026-12-13",
       "repos_returned": 2
     },
     {
       "query": "turkiye iptv m3u",
-      "github_query": "turkiye iptv m3u pushed:>=2026-12-12",
+      "github_query": "turkiye iptv m3u pushed:>=2026-12-13",
       "repos_returned": 5
     },
     {
       "query": "turkish iptv playlist",
-      "github_query": "turkish iptv playlist pushed:>=2026-12-12",
+      "github_query": "turkish iptv playlist pushed:>=2026-12-13",
       "repos_returned": 3
     },
     {
       "query": "turkiye canli tv m3u",
-      "github_query": "turkiye canli tv m3u pushed:>=2026-12-12",
+      "github_query": "turkiye canli tv m3u pushed:>=2026-12-13",
       "repos_returned": 1
     }
   ],
-  "repos_scanned": 14,
+  "repos_scanned": 15,
   "stale_repos_skipped": 0,
   "playlist_file_candidates": 30,
-  "fresh_files_scanned": 17,
-  "stale_files_skipped": 13,
+  "fresh_files_scanned": 19,
+  "stale_files_skipped": 11,
   "unique_m3u8_candidates": 277,
-  "review_candidates": 23,
+  "review_candidates": 24,
   "discovery_rejections": {
-    "uncatalogued": 139,
-    "noisy-provider": 4,
-    "vod-or-event-like": 2
+    "noisy-provider": 8,
+    "uncatalogued": 365,
+    "vod-or-event-like": 4
   },
   "header_aware_candidates": 1,
   "fresh_source_files": [
     {
-      "repo": "umutderler66/turkiye-iptv-m3u-m3u8",
-      "path": "kanallar.m3u8",
-      "last_commit": "2026-12-25T11:26:31Z",
-      "entries_found": 440
+      "repo": "merihfiliz/m3u-tv-list",
+      "path": "tr-tv.m3u",
+      "last_commit": "2026-12-27T08:53:48Z",
+      "entries_found": 0
     },
     {
-      "repo": "FeridunN12/ibo-iptv-playlist",
-      "path": "docs/combined.m3u",
-      "last_commit": "2026-12-25T09:44:21Z",
-      "entries_found": 146
+      "repo": "merihfiliz/m3u-tv-list",
+      "path": "kick.m3u",
+      "last_commit": "2026-12-27T08:53:48Z",
+      "entries_found": 109
+    },
+    {
+      "repo": "K3rimoff/IPTV",
+      "path": "Aze.m3u",
+      "last_commit": "2026-12-27T04:37:46Z",
+      "entries_found": 0
     },
     {
       "repo": "alpayaydemir-ui/tv-kanal-listesi",
       "path": "turkiye-ucretsiz.m3u",
-      "last_commit": "2026-12-23T19:56:11Z",
-      "entries_found": 155
+      "last_commit": "2026-12-26T18:50:21Z",
+      "entries_found": 157
+    },
+    {
+      "repo": "umutderler66/turkiye-iptv-m3u-m3u8",
+      "path": "cocuk.m3u",
+      "last_commit": "2026-12-26T10:53:32Z",
+      "entries_found": 0
+    },
+    {
+      "repo": "umutderler66/turkiye-iptv-m3u-m3u8",
+      "path": "top50.m3u",
+      "last_commit": "2026-12-26T10:53:32Z",
+      "entries_found": 0
+    },
+    {
+      "repo": "umutderler66/turkiye-iptv-m3u-m3u8",
+      "path": "cocuk.m3u8",
+      "last_commit": "2026-12-26T10:53:32Z",
+      "entries_found": 0
+    },
+    {
+      "repo": "umutderler66/turkiye-iptv-m3u-m3u8",
+      "path": "top50.m3u8",
+      "last_commit": "2026-12-26T10:53:32Z",
+      "entries_found": 0
+    },
+    {
+      "repo": "umutderler66/turkiye-iptv-m3u-m3u8",
+      "path": "kanallar.m3u",
+      "last_commit": "2026-12-26T10:53:32Z",
+      "entries_found": 444
+    },
+    {
+      "repo": "umutderler66/turkiye-iptv-m3u-m3u8",
+      "path": "kanallar.m3u8",
+      "last_commit": "2026-12-26T10:53:32Z",
+      "entries_found": 444
+    },
+    {
+      "repo": "FeridunN12/ibo-iptv-playlist",
+      "path": "combined.m3u",
+      "last_commit": "2026-12-26T09:17:13Z",
+      "entries_found": 160
+    },
+    {
+      "repo": "FeridunN12/ibo-iptv-playlist",
+      "path": "docs/combined.m3u",
+      "last_commit": "2026-12-26T09:17:13Z",
+      "entries_found": 160
+    },
+    {
+      "repo": "mammadow/az-tr-iptv",
+      "path": "dist/playlist.m3u",
+      "last_commit": "2026-12-26T09:00:35Z",
+      "entries_found": 0
+    },
+    {
+      "repo": "YananHelena/iptvson",
+      "path": "playlist.m3u",
+      "last_commit": "2026-12-26T07:03:48Z",
+      "entries_found": 38
+    },
+    {
+      "repo": "haberizmahaber/radyogunes-turkiye-iptv-m3u",
+      "path": "turkiye.m3u",
+      "last_commit": "2026-12-25T12:01:25Z",
+      "entries_found": 1
     },
     {
       "repo": "haberizmahaber/radyogunes-turkiye-iptv-m3u",
@@ -87,5 +159,5 @@
       "entries_found": 228
     }
   ],
-  "errors": 11
+  "errors": 1
 }

@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2026-12-26T08:42:29.323467+00:00",
+  "updated_at_utc": "2026-12-27T08:53:19.712308+00:00",
   "official_pages": 38,
-  "pages_ok": 33,
-  "pages_with_candidates": 12,
-  "raw_candidates": 15,
-  "accepted_unique_candidates": 13,
+  "pages_ok": 34,
+  "pages_with_candidates": 13,
+  "raw_candidates": 16,
+  "accepted_unique_candidates": 14,
   "probe_statuses": {
+    "verified": 9,
     "restricted": 6,
-    "verified": 8,
     "unknown": 1
   },
   "sources": [
@@ -121,7 +121,7 @@
       "page_candidates": 1,
       "aux_scanned": 2,
       "candidates": [
-        "https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7&token=am5yYS9nWjlRNXVuTFo3WGpkTTFZNUFDV0VoeHE3TkkrejlCOGFsdlRVST0="
+        "https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7&token=ZlFDMlZ5YS9mcHorcUsxa0Y2YWk2Q1JkUGlsQzljeE1udkN2VGRMcTB6bz0="
       ],
       "identity_rejected_candidates": 0
     },
@@ -227,12 +227,14 @@
     {
       "name": "Meltem TV",
       "page": "https://www.meltemtv.com.tr/canli-yayin",
-      "status": "page_error",
-      "page_final_url": null,
-      "page_candidates": 0,
-      "aux_scanned": 0,
-      "candidates": [],
-      "error": "HTTPError"
+      "status": "ok",
+      "page_final_url": "https://www.meltemtv.com.tr/canli-yayin",
+      "page_candidates": 1,
+      "aux_scanned": 1,
+      "candidates": [
+        "https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8"
+      ],
+      "identity_rejected_candidates": 0
     },
     {
       "name": "NOW TV",
@@ -302,7 +304,7 @@
       "page_candidates": 1,
       "aux_scanned": 2,
       "candidates": [
-        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=b0dsUTVvZ09pWVRQMnkzWmdubTBaY0J0UWxZVWk1YkpyNTlxT3h1ZVpKQT0="
+        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=dVgweDFDNW5XZ1lkeGtXc3dRd3FnbmdvdlV0SFFENmRrU1p0S1hoM3piUT0="
       ],
       "identity_rejected_candidates": 0
     },

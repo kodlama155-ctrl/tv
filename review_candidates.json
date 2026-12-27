@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T08:50:45.959951+00:00",
-  "count": 60,
+  "updated_at_utc": "2026-12-27T09:01:13.682879+00:00",
+  "count": 62,
   "candidates": [
     {
       "name": "Agro TV (Turkiye) (1080p)",
@@ -323,6 +323,14 @@
       "reason": "uncatalogued-tr-identity"
     },
     {
+      "name": "Koza TV",
+      "tvg_id": "KozaTV.tr@SD",
+      "url": "https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8",
+      "source_kind": "iptv_org",
+      "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
       "name": "Moj TV (1080p)",
       "tvg_id": "MojTV.tr@SD",
       "url": "https://mojhls.wns.live/hls/stream.m3u8",
@@ -380,6 +388,14 @@
       "reason": "uncatalogued-tr-identity"
     },
     {
+      "name": "Radyo Gunes (360p)",
+      "tvg_id": "RadyoGunes.tr@SD",
+      "url": "https://hls.radyogunes.com/live-video/visual.m3u8",
+      "source_kind": "iptv_org",
+      "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
       "name": "Saban TV (720p)",
       "tvg_id": "SabanTV.tr@SD",
       "url": "https://radyotelekomtv.com/player/m3u8/f602c115ad39b05b388785cd07bb0027/f602c115ad39b05b388785cd07bb0027.m3u8",
@@ -400,8 +416,8 @@
       "tvg_id": "TABİİ.tr",
       "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8",
       "source_repo": "umutderler66/turkiye-iptv-m3u-m3u8",
-      "source_path": "kanallar.m3u8",
-      "source_updated": "2026-12-25T11:26:31Z",
+      "source_path": "kanallar.m3u",
+      "source_updated": "2026-12-26T10:53:32Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
