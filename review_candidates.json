@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T09:01:13.682879+00:00",
-  "count": 62,
+  "updated_at_utc": "2026-12-28T09:59:43.450117+00:00",
+  "count": 66,
   "candidates": [
     {
       "name": "Agro TV (Turkiye) (1080p)",
@@ -22,32 +22,45 @@
       "name": "beIN Sports 1 Turk (1080p)",
       "tvg_id": "beINSports1Turk.tr@SD",
       "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8",
-      "source_kind": "iptv_org",
-      "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "source_repo": "FeridunN12/ibo-iptv-playlist",
+      "source_path": "combined.m3u",
+      "source_updated": "2026-12-27T09:42:08Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
       "name": "beIN Sports 2 Turk (1080p)",
       "tvg_id": "beINSports2Turk.tr@SD",
       "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8",
-      "source_kind": "iptv_org",
-      "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "source_repo": "FeridunN12/ibo-iptv-playlist",
+      "source_path": "combined.m3u",
+      "source_updated": "2026-12-27T09:42:08Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
       "name": "beIN Sports 3 Turk (1080p)",
       "tvg_id": "beINSports3Turk.tr@SD",
       "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8",
-      "source_kind": "iptv_org",
-      "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "source_repo": "FeridunN12/ibo-iptv-playlist",
+      "source_path": "combined.m3u",
+      "source_updated": "2026-12-27T09:42:08Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
       "name": "beIN Sports 4 Turk (1080p)",
       "tvg_id": "beINSports4Turk.tr@SD",
       "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8",
-      "source_kind": "iptv_org",
-      "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "source_repo": "FeridunN12/ibo-iptv-playlist",
+      "source_path": "combined.m3u",
+      "source_updated": "2026-12-27T09:42:08Z",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
+      "name": "beIN SPORTS XTRA (EN) (1080p)",
+      "tvg_id": "beinsportsxtra.tr",
+      "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+      "source_repo": "admineren/tr-iptv",
+      "source_path": "playlist.m3u",
+      "source_updated": "2026-12-28T05:14:03Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -83,11 +96,37 @@
       "reason": "uncatalogued-tr-identity"
     },
     {
+      "name": "Cine 5 TV (1080p)",
+      "tvg_id": "Cine5TV.tr@SD",
+      "url": "https://host.onlineradyotv.net:8081/cine5tv/index.m3u8",
+      "source_kind": "iptv_org",
+      "source_name": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
       "name": "Deha TV (720p) [Geo-blocked]",
       "tvg_id": "DehaTV.tr@SD",
       "url": "https://live.artidijitalmedya.com/artidijital_dehatv/dehatv/playlist.m3u8",
       "source_kind": "upstream",
       "source_name": "https://raw.githubusercontent.com/omerdenizhan/IPTV-M3U/refs/heads/main/m3u/turkiye-iptv-org.m3u",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
+      "name": "FIFA+ (720p)",
+      "tvg_id": "fifaplus.tr",
+      "url": "https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8",
+      "source_repo": "admineren/tr-iptv",
+      "source_path": "playlist.m3u",
+      "source_updated": "2026-12-28T05:14:03Z",
+      "reason": "uncatalogued-tr-identity"
+    },
+    {
+      "name": "FIFA+ Women (720p)",
+      "tvg_id": "fifapluswomen.tr",
+      "url": "https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8",
+      "source_repo": "admineren/tr-iptv",
+      "source_path": "playlist.m3u",
+      "source_updated": "2026-12-28T05:14:03Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -323,7 +362,7 @@
       "reason": "uncatalogued-tr-identity"
     },
     {
-      "name": "Koza TV",
+      "name": "Koza TV SD",
       "tvg_id": "KozaTV.tr@SD",
       "url": "https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8",
       "source_kind": "iptv_org",
@@ -417,7 +456,7 @@
       "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8",
       "source_repo": "umutderler66/turkiye-iptv-m3u-m3u8",
       "source_path": "kanallar.m3u",
-      "source_updated": "2026-12-26T10:53:32Z",
+      "source_updated": "2026-12-27T13:14:22Z",
       "reason": "uncatalogued-tr-identity"
     },
     {

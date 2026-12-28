@@ -1,12 +1,12 @@
 {
-  "updated_at_utc": "2026-12-27T08:53:19.712308+00:00",
+  "updated_at_utc": "2026-12-28T09:52:16.603134+00:00",
   "official_pages": 38,
-  "pages_ok": 34,
-  "pages_with_candidates": 13,
-  "raw_candidates": 16,
-  "accepted_unique_candidates": 14,
+  "pages_ok": 32,
+  "pages_with_candidates": 12,
+  "raw_candidates": 15,
+  "accepted_unique_candidates": 15,
   "probe_statuses": {
-    "verified": 9,
+    "verified": 8,
     "restricted": 6,
     "unknown": 1
   },
@@ -55,7 +55,7 @@
       "name": "A2",
       "page": "https://www.atv.com.tr/a2tv/canli-yayin",
       "status": "ok",
-      "page_final_url": "https://www.atv.com.tr/a2tv/canli-yayin",
+      "page_final_url": "https://www.atv.com.tr/canli-yayin",
       "page_candidates": 0,
       "aux_scanned": 0,
       "candidates": [],
@@ -116,14 +116,12 @@
     {
       "name": "DMAX",
       "page": "https://www.dmax.com.tr/canli-izle",
-      "status": "ok",
-      "page_final_url": "https://www.dmax.com.tr/canli-izle",
-      "page_candidates": 1,
-      "aux_scanned": 2,
-      "candidates": [
-        "https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7&token=ZlFDMlZ5YS9mcHorcUsxa0Y2YWk2Q1JkUGlsQzljeE1udkN2VGRMcTB6bz0="
-      ],
-      "identity_rejected_candidates": 0
+      "status": "page_error",
+      "page_final_url": null,
+      "page_candidates": 0,
+      "aux_scanned": 0,
+      "candidates": [],
+      "error": "URLError"
     },
     {
       "name": "Dream TV",
@@ -251,9 +249,11 @@
       "page": "https://www.showtv.com.tr/canli-yayin",
       "status": "ok",
       "page_final_url": "https://www.showtv.com.tr/canli-yayin",
-      "page_candidates": 0,
+      "page_candidates": 1,
       "aux_scanned": 2,
-      "candidates": [],
+      "candidates": [
+        "https://ciner-erstreamer-live.ercdn.net/hls/showtv/index.m3u8"
+      ],
       "identity_rejected_candidates": 0
     },
     {
@@ -299,14 +299,12 @@
     {
       "name": "TLC",
       "page": "https://www.tlctv.com.tr/canli-izle",
-      "status": "ok",
-      "page_final_url": "https://www.tlctv.com.tr/canli-izle",
-      "page_candidates": 1,
-      "aux_scanned": 2,
-      "candidates": [
-        "https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&token=dVgweDFDNW5XZ1lkeGtXc3dRd3FnbmdvdlV0SFFENmRrU1p0S1hoM3piUT0="
-      ],
-      "identity_rejected_candidates": 0
+      "status": "page_error",
+      "page_final_url": null,
+      "page_candidates": 0,
+      "aux_scanned": 0,
+      "candidates": [],
+      "error": "URLError"
     },
     {
       "name": "TRT 3 Spor",
