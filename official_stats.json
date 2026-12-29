@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-28T09:52:16.603134+00:00",
+  "updated_at_utc": "2026-12-29T09:39:47.378898+00:00",
   "official_pages": 38,
-  "pages_ok": 32,
+  "pages_ok": 34,
   "pages_with_candidates": 12,
   "raw_candidates": 15,
   "accepted_unique_candidates": 15,
   "probe_statuses": {
-    "verified": 8,
-    "restricted": 6,
-    "unknown": 1
+    "restricted": 7,
+    "verified": 6,
+    "unknown": 2
   },
   "sources": [
     {
@@ -55,7 +55,7 @@
       "name": "A2",
       "page": "https://www.atv.com.tr/a2tv/canli-yayin",
       "status": "ok",
-      "page_final_url": "https://www.atv.com.tr/canli-yayin",
+      "page_final_url": "https://www.atv.com.tr/a2tv/canli-yayin",
       "page_candidates": 0,
       "aux_scanned": 0,
       "candidates": [],
@@ -116,12 +116,12 @@
     {
       "name": "DMAX",
       "page": "https://www.dmax.com.tr/canli-izle",
-      "status": "page_error",
-      "page_final_url": null,
+      "status": "ok",
+      "page_final_url": "https://www.wbd.com/details-of-broadcaster/turkey",
       "page_candidates": 0,
-      "aux_scanned": 0,
+      "aux_scanned": 2,
       "candidates": [],
-      "error": "URLError"
+      "identity_rejected_candidates": 0
     },
     {
       "name": "Dream TV",
@@ -299,12 +299,12 @@
     {
       "name": "TLC",
       "page": "https://www.tlctv.com.tr/canli-izle",
-      "status": "page_error",
-      "page_final_url": null,
+      "status": "ok",
+      "page_final_url": "https://www.wbd.com/details-of-broadcaster/turkey",
       "page_candidates": 0,
-      "aux_scanned": 0,
+      "aux_scanned": 2,
       "candidates": [],
-      "error": "URLError"
+      "identity_rejected_candidates": 0
     },
     {
       "name": "TRT 3 Spor",

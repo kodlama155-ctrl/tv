@@ -3,15 +3,15 @@
   "core_channels_total": 70,
   "core_channels_verified": 52,
   "core_channels_geo_restricted": 6,
-  "core_channels_device_restricted": 3,
+  "core_channels_device_restricted": 6,
   "core_channels_not_verified": 18,
   "status_counts": {
     "verified": 52,
     "restricted": 1,
     "absent": 2,
-    "device-restricted": 3,
-    "unknown": 6,
-    "geo-restricted": 6
+    "device-restricted": 6,
+    "geo-restricted": 6,
+    "unknown": 3
   },
   "missing_channels": [
     {
@@ -41,20 +41,6 @@
       "status": "device-restricted",
       "reason": "variant HTTP 403",
       "candidate_url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8"
-    },
-    {
-      "name": "Tele1",
-      "expected_category": "Haber",
-      "status": "unknown",
-      "reason": "manifest URLError",
-      "candidate_url": "https://tele1dvr.blutv.com/blutv_tele1_dvr2/live_720p2000000kbps/index.m3u8"
-    },
-    {
-      "name": "Kanal B",
-      "expected_category": "Haber",
-      "status": "unknown",
-      "reason": "manifest URLError",
-      "candidate_url": "https://tv.kanalb.tr/hls/kanalb/index.m3u8"
     },
     {
       "name": "TRT Spor",
@@ -129,9 +115,9 @@
     {
       "name": "Yaban TV",
       "expected_category": "Belgesel",
-      "status": "unknown",
-      "reason": "manifest URLError",
-      "candidate_url": "https://59cba4d34b678.streamlock.net/live1/yabantv/playlist.m3u8"
+      "status": "device-restricted",
+      "reason": "manifest HTTP 403",
+      "candidate_url": "https://yayin1.canlitv.fun/canlitv/yabantv.stream/chunklist_w1014802036.m3u8?hash=277c4cdf681d33702502fd78b88ac5e9"
     },
     {
       "name": "TGRT Belgesel",
@@ -139,6 +125,20 @@
       "status": "unknown",
       "reason": "manifest URLError",
       "candidate_url": "https://canli.ihlasdigitalassets.com/tgrtbelgesel.m3u8"
+    },
+    {
+      "name": "DMAX",
+      "expected_category": "Belgesel",
+      "status": "device-restricted",
+      "reason": "manifest HTTP 403",
+      "candidate_url": "https://dogus-live.daioncdn.net/dmax/dmax_720p.m3u8"
+    },
+    {
+      "name": "TLC",
+      "expected_category": "Belgesel",
+      "status": "device-restricted",
+      "reason": "manifest HTTP 403",
+      "candidate_url": "https://dogus-live.daioncdn.net/tlc/tlc.m3u8"
     }
   ]
 }
