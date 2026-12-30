@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-29T09:39:47.378898+00:00",
+  "updated_at_utc": "2026-12-30T09:23:12.239242+00:00",
   "official_pages": 38,
-  "pages_ok": 34,
+  "pages_ok": 35,
   "pages_with_candidates": 12,
   "raw_candidates": 15,
   "accepted_unique_candidates": 15,
   "probe_statuses": {
+    "verified": 7,
     "restricted": 7,
-    "verified": 6,
-    "unknown": 2
+    "unknown": 1
   },
   "sources": [
     {
@@ -178,12 +178,12 @@
     {
       "name": "Habitat TV",
       "page": "https://www.habitattv.com.tr/home.php",
-      "status": "page_error",
-      "page_final_url": null,
+      "status": "ok",
+      "page_final_url": "https://www.habitattv.com.tr/home.php",
       "page_candidates": 0,
-      "aux_scanned": 0,
+      "aux_scanned": 2,
       "candidates": [],
-      "error": "URLError"
+      "identity_rejected_candidates": 0
     },
     {
       "name": "KRT TV",

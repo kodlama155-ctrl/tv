@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T09:47:23.397726+00:00",
+  "updated_at_utc": "2026-12-30T09:31:04.713989+00:00",
   "catalog_channels": 240,
   "channels_in_previous_tr": 155,
   "missing_before_search": 85,
@@ -8,6 +8,7 @@
     "TRT 4K",
     "TV8",
     "Kanal 7",
+    "TRT 2",
     "AKİT TV",
     "Sözcü TV",
     "A News",
@@ -31,13 +32,15 @@
     "Habitat TV",
     "TGRT Belgesel",
     "Yaban TV",
+    "DMAX",
+    "TLC",
     "VAV TV",
+    "Al-Zahra TV Turkic",
     "FM TV",
     "Dream TV",
     "Number1 Rap TV",
     "Number1 Türk TV",
     "KN Music TV",
-    "Ada TV",
     "Kurdistan TV",
     "MyZen TV",
     "West Azerbaijan TV",
@@ -49,20 +52,18 @@
     "Alanya Posta TV",
     "Bir TV",
     "Edessa TV",
-    "Elsharq TV",
     "Erzurum Web TV",
     "TGRT EU",
     "ATV Avrupa",
     "Kanal 1",
     "Kanal 3",
-    "Kanal Firat",
     "Kanal Hayat",
+    "Mercan TV",
     "Natural TV",
     "Öncü TV",
     "Aras TV",
     "TELE1",
     "KRT TV",
-    "Kanal B",
     "S Sport",
     "S Sport 2",
     "TJK TV 2",
@@ -88,7 +89,6 @@
     "Kanal 38",
     "TV 38",
     "V TV",
-    "Kanal Avrupa",
     "TGRT Europe"
   ],
   "batch_size": 8,
@@ -109,6 +109,12 @@
     },
     {
       "name": "Kanal 7",
+      "category": "Ulusal",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "TRT 2",
       "category": "Ulusal",
       "files_matched": 0,
       "candidates": 0
@@ -252,7 +258,25 @@
       "candidates": 0
     },
     {
+      "name": "DMAX",
+      "category": "Belgesel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "TLC",
+      "category": "Belgesel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
       "name": "VAV TV",
+      "category": "Dini",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Al-Zahra TV Turkic",
       "category": "Dini",
       "files_matched": 0,
       "candidates": 0
@@ -284,12 +308,6 @@
     {
       "name": "KN Music TV",
       "category": "Müzik",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "Ada TV",
-      "category": "Uluslararası",
       "files_matched": 0,
       "candidates": 0
     },
@@ -360,12 +378,6 @@
       "candidates": 0
     },
     {
-      "name": "Elsharq TV",
-      "category": "Uluslararası",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
       "name": "Erzurum Web TV",
       "category": "Yerel",
       "files_matched": 0,
@@ -396,13 +408,13 @@
       "candidates": 0
     },
     {
-      "name": "Kanal Firat",
+      "name": "Kanal Hayat",
       "category": "Yerel",
       "files_matched": 0,
       "candidates": 0
     },
     {
-      "name": "Kanal Hayat",
+      "name": "Mercan TV",
       "category": "Yerel",
       "files_matched": 0,
       "candidates": 0
@@ -433,12 +445,6 @@
     },
     {
       "name": "KRT TV",
-      "category": "Haber",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "Kanal B",
       "category": "Haber",
       "files_matched": 0,
       "candidates": 0
@@ -590,12 +596,6 @@
     {
       "name": "V TV",
       "category": "Yerel",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
-      "name": "Kanal Avrupa",
-      "category": "Uluslararası",
       "files_matched": 0,
       "candidates": 0
     },
