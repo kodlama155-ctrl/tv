@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-30T09:23:12.239242+00:00",
+  "updated_at_utc": "2026-12-31T09:29:19.239221+00:00",
   "official_pages": 38,
   "pages_ok": 35,
   "pages_with_candidates": 12,
   "raw_candidates": 15,
   "accepted_unique_candidates": 15,
   "probe_statuses": {
+    "restricted": 6,
     "verified": 7,
-    "restricted": 7,
-    "unknown": 1
+    "unknown": 2
   },
   "sources": [
     {

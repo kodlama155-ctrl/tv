@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T09:31:17.600265+00:00",
-  "count": 85,
+  "updated_at_utc": "2026-12-31T09:37:53.618909+00:00",
+  "count": 84,
   "candidates": [
     {
       "name": "Agro TV (Turkiye) (1080p)",
@@ -32,7 +32,7 @@
       "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -57,7 +57,7 @@
       "url": "https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -66,7 +66,7 @@
       "url": "https://edge.kuzeykibrissmart.tv/brt2hd/bant1/chunks.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -107,7 +107,7 @@
       "url": "https://live.artidijitalmedya.com/artidijital_erciyestv/erciyestv/chunks.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -116,7 +116,7 @@
       "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798595714/ei/IhA0a7-tFtSchcIPpf-d6QY/ip/85.110.193.34/id/iYsBGrOHXx8.2/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr3---sn-u0g3uxax3-xncl.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/gcr/tr/ss/1/ssa/1/bui/AZIlyCg4eE3d5HEBiRZMbqJGl9D6zYa-NfiuXMWjAwpVSQbtKfbQPs4RzNATNYyl7cQ2G-ynyf8YpcBQ/spc/nfZ8ZmSRbt6yHwv8AkxTbKiwQK4NepJvj9qFA9Kewn1CsqMRjFjMFgHe_Hls/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1738375/met/1798574115,/mh/Ks/mm/44/mn/sn-u0g3uxax3-xncl/ms/lva/mv/m/mvi/3/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115/mt/1798573738/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,gcr,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAODFjxKKR2M7RGLQZvTbRCpBCUSwL7ucQEwoWj7wKuUDAiEA4DRz4v4Xlb1lyS-r6P6kUKXFonFsBuwzYIu4rAPmY2c%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIgVKucZLvEW5vADdLJQ6tR7cSW2WGRvpSLz4AWNLmxdPgCIQDj2ZaIpBMnWCsEOgQYhMkHPz9D1l7-Wx0FcfZ-sSS-EQ%3D%3D/playlist/index.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -125,7 +125,7 @@
       "url": "https://live.artidijitalmedya.com/artidijital_etv/etv/chunks.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -134,7 +134,7 @@
       "url": "https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -143,7 +143,7 @@
       "url": "https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -152,7 +152,7 @@
       "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798595850/ei/qhA0a8L_FNLU6dsPwPXl6A4/ip/85.110.193.34/id/UyG7IYU8On8.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr6---sn-u0g3uxax3-xncl.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCgp7UO7rhcNzl_4dce8uGBrkpu0RujuciHJ9L5obedD2czfpd3da-k7LM57iKsXS47XbczEtfbU/spc/nfZ8ZuC_cK7_FNEigUkYJrsf41RmraYl2mCcIqXZhrtDIYLiZT79BqU00Uc1/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1745250/met/1798574251,/mh/wr/mm/44/mn/sn-u0g3uxax3-xncl/ms/lva/mv/m/mvi/6/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116/mt/1798573981/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAM5pOEHINx_CRUNeg-QPgyKg3zO3e18BZ2XegsjWuFHcAiEAl7ygsAkoSsYF68qNSvHrk07rkfifinZ0BtkQoNN914o%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgKbK68P7SeADe2LNR17IL2IvIpdc3FS6PD_nZw83eWbkCIFiptYa_-QOPCn4SrRE13lBl6w6Nb2hUnzsrN0TFofLu/playlist/index.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -361,7 +361,7 @@
       "url": "https://live.artidijitalmedya.com/artidijital_grt/grt/chunks.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -386,7 +386,7 @@
       "url": "https://edge.kuzeykibrissmart.tv/kanalt/bant1/chunks.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -411,7 +411,7 @@
       "url": "https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/chunks.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -420,7 +420,7 @@
       "url": "https://edge.kuzeykibrissmart.tv/kibrisgenctv/bant1/chunks.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -429,7 +429,7 @@
       "url": "https://edge.kuzeykibrissmart.tv/kibristv/bant1/chunks.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -438,7 +438,7 @@
       "url": "https://canli2.kontv.com.tr/live/kontv.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -455,7 +455,7 @@
       "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798595738/ei/ORA0a7WKPNqR77MP47-gkAU/ip/85.110.193.34/id/UFL5hjoJ4so.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr5---sn-u0g3uxax3-xnce.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyChcOz1u_A4v8KpzZd52fevzj7qriaRJec3otPC5KdnYHA4TeD6gita_MY3s-8hvVNbK1to3vL3I/spc/nfZ8ZoQ3vzGMJ9SisBxSYqz82Lfwqp0PH73c2TPdVWBsOdGSjS_eSbrWEEE8/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1738375/met/1798574138,/mh/Q1/mm/44/mn/sn-u0g3uxax3-xnce/ms/lva/mv/m/mvi/5/pcm2cms/yes/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52227521/mt/1798573738/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgX3IAm25jpVPy6IjXwZLO895Kc3KF93TAxQmhf2MFobsCIQDddsBJDfbJf8LAByu2q5eU9zllb3t6y9dfX2r2np-8wA%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pcm2cms,pl,rms/lsig/APaTxxMwRQIgSFJ7MkdAZ9tij1O3CN76I71Dkrhiu6Kko9U1x6f0nYgCIQDAKwT3UrN70T5F21IW3D5qPfkI0QOG9V--B-90-_VHAg%3D%3D/playlist/index.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -464,7 +464,7 @@
       "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798595729/ei/MRA0a62TMr7Ti9oPzLKqyQw/ip/85.110.193.34/id/AW3E-gqGIVo.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-u0g3uxax3-xncl.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCj6U49pSOQa7fdxWPU92r2ayX5APoKH8ZPThTE9A2N0SStOVFrnn10W4Sg9ZJyPLE-sh7lIdOYn/spc/nfZ8ZgUUXN-M6mUNYDYW3s6sJqXNOTTQ7AWTNhaIphaOUz-U3dUpt2Mf43Oh/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1738375/met/1798574130,/mh/NB/mm/44/mn/sn-u0g3uxax3-xncl/ms/lva/mv/m/mvi/1/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52227521/mt/1798573738/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAOoaBk8gWqHepVyRUtaGSyw7_kETMxVsKrNdcaLu434dAiEAoxTBpxM5phix26-v8TWM8WdNh4AskqH9bee7KRc9bwU%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRgIhAJeZIMHyDRm14MF09mnG4FQcamQc0A3g6gVHG05PpfBMAiEAydhW9afhhA4DRT1t6LBvlbSMmmNzSHZUdTE8FNSS3aI%3D/playlist/index.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -473,7 +473,7 @@
       "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798595840/ei/oBA0a8OAFI7Ii9oP39-_0QE/ip/85.110.193.34/id/j1ta570lfGo.1/itag/95/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D136/rqh/1/hls_chunk_host/rr8---sn-u0g3uxax3-xncl.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCjDauSHNzDaJrdD6aRvKVK-1ybtyCHLcpQAcS7HbCSl4PeyfU_OobCO8G-wf0hLTnoTPc0Ljhua/spc/nfZ8ZoJgHWfKMJMuZuEFUdxyi_48tYa05kIEcmhL56L5vQwYWIe5xhEFRwlp/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1738375/met/1798574241,/mh/Aj/mm/44/mn/sn-u0g3uxax3-xncl/ms/lva/mv/m/mvi/8/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52338435/mt/1798573738/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIhAPRn_Bes6JmM7oQ1ZD3YPpGxDG5crmrKGbh7bGPmrh3WAiBGANq7rgBwKHfKlVxSIOjlskWF3xtz70cvbmCbJrIpJw%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgB0cH4Ua48we8EciJKno9dyf8qyyQotgWCIhlLu9AwgECIBInBIn8S5Yx5qutm71akdIFRN4dH9UxGMjBgypaJmcl/playlist/index.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -482,7 +482,7 @@
       "url": "https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/chunks.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -491,7 +491,7 @@
       "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798595722/ei/KhA0a-uBC-SS6LUP5I_EsAg/ip/85.110.193.34/id/1YO98cHu1zY.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-u0g3uxax3-xnce7.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/gcr/tr/ss/1/ssa/1/bui/AZIlyChgHO5KFaZsCIIWUJGgxDVrrRjDk8T7CUo0ioW2Ys4kzQbVygKe4Soh4Tu2tWuMCoH2brx7_Zqv/spc/nfZ8ZsPPI30tewEKV22SqjIfyQ0qQTo5kO8gC7xxwerY-zA0kT55sXb47iUg/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1738375/met/1798574122,/mh/HO/mm/44/mn/sn-u0g3uxax3-xnce7/ms/lva/mv/m/mvi/1/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/rwd/1/keepalive/yes/fexp/51565115,52227521/mt/1798573738/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,gcr,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAO2XXB2pSeAuSnMhY1aLuoabYMhw0LpejQt6yYbfQ9T1AiEArGLAbbxlsSeVSS-oOSy5n3EqavM73XAFWKodfmexWxs%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRgIhAIsuFyW-cHkOIg3UhqIIJ2Rb1PkEYvQ-oCiSJ0oQjbb5AiEApvps5Jo_WbwMiOV4warSs_hprzfGKyQz0FYexSwbvFY%3D/playlist/index.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -524,7 +524,7 @@
       "url": "https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/chunks.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -581,7 +581,7 @@
       "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798595703/ei/FxA0a_zPKbbHi9oP8ume-A8/ip/85.110.193.34/id/kpG7f3jF8bU.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr3---sn-u0g3uxax3-xnce7.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCj08oA9DYaNdIHOTjy7ZofhLBAah5g2Kw9TMYEHvrVdFAfmxtg5KvZn5wxYjgA462FcGgho-klF/spc/nfZ8Zk8yqMgI8WjcIOGC93_3Vf9vWddBzRMVxUgB-iwHj7l38sXg-CVywEWu/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1738375/met/1798574104,/mh/Lj/mm/44/mn/sn-u0g3uxax3-xnce7/ms/lva/mv/m/mvi/3/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116/mt/1798573738/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgDq_mS2jd-rrc3jyWFfZXCYywBkUmqqxUsb0IdCbyCnQCIBy0GR0Tk8aQwsk_EkaO8mZtXVq4YxE-PcoRlOewfoff/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgVoONbAlwV5Wi6S2lPkE491iMcocVDN99Bn4XRX9atpQCIBn6m1RshSaJ1b34Iv2FPv-wdTIrObIcYhGIGUOGmbxD/playlist/index.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -590,16 +590,7 @@
       "url": "https://edge.kuzeykibrissmart.tv/simtv/bant1/chunks.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
-      "reason": "uncatalogued-tr-identity"
-    },
-    {
-      "name": "Tabii",
-      "tvg_id": "TABİİ.tr",
-      "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8",
-      "source_repo": "umutderler66/turkiye-iptv-m3u-m3u8",
-      "source_path": "kanallar.m3u",
-      "source_updated": "2026-12-29T12:12:25Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -656,7 +647,7 @@
       "url": "https://tv-trtspor1.medya.trt.com.tr/master.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -665,7 +656,7 @@
       "url": "https://tv-trtspor2.medya.trt.com.tr/master.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -674,7 +665,7 @@
       "url": "https://stream-135962.castr.net/5ff366a512987e2c0a3dabfe/live_c0fe2ca0d9bf11f18685530ed38e3843/index.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -683,7 +674,7 @@
       "url": "https://edge.kuzeykibrissmart.tv/tv2020/bant1/chunks.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {
@@ -700,7 +691,7 @@
       "url": "https://live.artidijitalmedya.com/artidijital_van65/van65/chunks.m3u8",
       "source_repo": "admineren/tr-iptv",
       "source_path": "playlist.m3u",
-      "source_updated": "2026-12-30T01:05:21Z",
+      "source_updated": "2026-12-31T00:48:41Z",
       "reason": "uncatalogued-tr-identity"
     },
     {

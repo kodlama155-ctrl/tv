@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T09:34:15.474408+00:00",
+  "updated_at_utc": "2026-12-31T09:40:06.494208+00:00",
   "validation_mode": "Header-aware HLS manifest + variant + live-safe real media segment probes",
   "sources": [
     {
@@ -20,7 +20,7 @@
     {
       "url": "local:browser_discovered.m3u",
       "status": "ok",
-      "entries": 7
+      "entries": 9
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/tr.m3u",
@@ -50,51 +50,62 @@
     {
       "url": "local:discovered.m3u",
       "status": "ok",
-      "entries": 341
+      "entries": 314
     }
   ],
-  "raw_entries": 1409,
+  "raw_entries": 1384,
   "priority_entries": 79,
   "reuse_validation_mode": false,
   "cached_output_entries": 0,
   "cached_turkey_entries": 0,
   "official_entries": 15,
   "turkuvaz_official_entries": 7,
-  "browser_official_entries": 7,
-  "discovered_entries": 341,
+  "browser_official_entries": 9,
+  "discovered_entries": 314,
   "targeted_missing_entries": 0,
-  "unique_entries": 510,
-  "unique_stream_candidates": 510,
-  "prevalidation_raw_candidates": 573,
+  "unique_entries": 491,
+  "unique_stream_candidates": 491,
+  "prevalidation_raw_candidates": 554,
   "prevalidation_rejected": {
     "uncatalogued": 6,
     "vod-or-event-like": 1
   },
   "prevalidation_review_candidates": 56,
   "semantic_channels": 234,
-  "fallback_channels": 69,
-  "turkey_device_channels": 163,
+  "fallback_channels": 63,
+  "turkey_device_channels": 166,
   "turkey_device_reasons": {
-    "curated-category": 163
+    "curated-category": 166
   },
-  "duplicate_stream_variants_collapsed": 276,
+  "duplicate_stream_variants_collapsed": 257,
   "filtered_private_style_entries": 331,
   "filtered_false_identity_entries": 4,
-  "header_aware_entries": 48,
+  "header_aware_entries": 50,
   "validation_cache_enabled": false,
   "validation_cache_hits": 0,
-  "validation_fresh_checks": 510,
+  "validation_fresh_checks": 491,
   "selected_stream_sources": {
     "priority": 34,
-    "iptv_org": 131,
-    "github_discovery": 15,
-    "official_html": 7,
-    "upstream": 42,
-    "official_api": 3,
-    "official_browser": 2
+    "iptv_org": 132,
+    "github_discovery": 13,
+    "official_html": 8,
+    "official_api": 4,
+    "official_browser": 2,
+    "upstream": 41
   },
-  "domain_score_count": 208,
+  "domain_score_count": 205,
   "top_domain_scores": [
+    {
+      "domain": "live.artidijitalmedya.com",
+      "score": 90.85,
+      "samples": 66,
+      "verified": 61,
+      "restricted": 0,
+      "unknown": 0,
+      "dead": 5,
+      "drm": 0,
+      "verified_rate": 92.42
+    },
     {
       "domain": "dogus.daioncdn.net",
       "score": 90.62,
@@ -108,25 +119,14 @@
     },
     {
       "domain": "livetv.powerapp.com.tr",
-      "score": 90.0,
-      "samples": 10,
-      "verified": 10,
+      "score": 88.46,
+      "samples": 8,
+      "verified": 8,
       "restricted": 0,
       "unknown": 0,
       "dead": 0,
       "drm": 0,
       "verified_rate": 100.0
-    },
-    {
-      "domain": "live.artidijitalmedya.com",
-      "score": 89.58,
-      "samples": 67,
-      "verified": 61,
-      "restricted": 0,
-      "unknown": 0,
-      "dead": 6,
-      "drm": 0,
-      "verified_rate": 91.04
     },
     {
       "domain": "ciner.daioncdn.net",
@@ -140,17 +140,6 @@
       "verified_rate": 100.0
     },
     {
-      "domain": "rnttwmjcin.turknet.ercdn.net",
-      "score": 86.76,
-      "samples": 12,
-      "verified": 11,
-      "restricted": 0,
-      "unknown": 1,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 91.67
-    },
-    {
       "domain": "rmtftbjlne.turknet.ercdn.net",
       "score": 85.0,
       "samples": 5,
@@ -162,7 +151,7 @@
       "verified_rate": 100.0
     },
     {
-      "domain": "listen.powerapp.com.tr",
+      "domain": "cdn.ekoturk.net",
       "score": 83.33,
       "samples": 4,
       "verified": 4,
@@ -171,17 +160,6 @@
       "dead": 0,
       "drm": 0,
       "verified_rate": 100.0
-    },
-    {
-      "domain": "live.duhnet.tv",
-      "score": 82.86,
-      "samples": 9,
-      "verified": 7,
-      "restricted": 2,
-      "unknown": 0,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 77.78
     },
     {
       "domain": "edge.taksimbilisim.com",
@@ -195,7 +173,29 @@
       "verified_rate": 86.67
     },
     {
-      "domain": "trkvz-live.ercdn.net",
+      "domain": "b01c02nl.mediatriple.net",
+      "score": 82.35,
+      "samples": 12,
+      "verified": 10,
+      "restricted": 0,
+      "unknown": 2,
+      "dead": 0,
+      "drm": 0,
+      "verified_rate": 83.33
+    },
+    {
+      "domain": "rnttwmjcin.turknet.ercdn.net",
+      "score": 82.35,
+      "samples": 12,
+      "verified": 10,
+      "restricted": 0,
+      "unknown": 2,
+      "dead": 0,
+      "drm": 0,
+      "verified_rate": 83.33
+    },
+    {
+      "domain": "live.duhnet.tv",
       "score": 81.54,
       "samples": 8,
       "verified": 6,
@@ -204,17 +204,6 @@
       "dead": 0,
       "drm": 0,
       "verified_rate": 75.0
-    },
-    {
-      "domain": "cdn.ekoturk.net",
-      "score": 81.25,
-      "samples": 3,
-      "verified": 3,
-      "restricted": 0,
-      "unknown": 0,
-      "dead": 0,
-      "drm": 0,
-      "verified_rate": 100.0
     },
     {
       "domain": "demiroren.daioncdn.net",
@@ -261,15 +250,15 @@
       "verified_rate": 100.0
     },
     {
-      "domain": "ackaxsqacw.turknet.ercdn.net",
-      "score": 78.57,
-      "samples": 2,
-      "verified": 2,
-      "restricted": 0,
+      "domain": "trkvz-live.ercdn.net",
+      "score": 79.64,
+      "samples": 9,
+      "verified": 6,
+      "restricted": 3,
       "unknown": 0,
       "dead": 0,
       "drm": 0,
-      "verified_rate": 100.0
+      "verified_rate": 66.67
     },
     {
       "domain": "beyaztv-live.daioncdn.net",
@@ -314,61 +303,72 @@
       "dead": 0,
       "drm": 0,
       "verified_rate": 100.0
+    },
+    {
+      "domain": "ensonhaber-live.ercdn.net",
+      "score": 78.57,
+      "samples": 2,
+      "verified": 2,
+      "restricted": 0,
+      "unknown": 0,
+      "dead": 0,
+      "drm": 0,
+      "verified_rate": 100.0
     }
   ],
   "channel_name_sources": {
-    "turksat": 178,
+    "turksat": 176,
     "digiturk": 39,
-    "cleaned-source": 271,
-    "official-fallback": 22
+    "cleaned-source": 255,
+    "official-fallback": 21
   },
   "stream_validation_statuses": {
-    "verified": 270,
+    "verified": 263,
     "restricted": 71,
-    "unknown": 144,
-    "dead": 25
+    "unknown": 135,
+    "dead": 22
   },
-  "verified_entries": 163,
-  "restricted_entries": 25,
-  "unknown_entries": 42,
+  "verified_entries": 166,
+  "restricted_entries": 24,
+  "unknown_entries": 40,
   "unknown_retry_candidates": 25,
-  "unknown_retry_skipped_verified_sibling": 119,
+  "unknown_retry_skipped_verified_sibling": 110,
   "unknown_retry_recovered": 0,
   "unknown_retry_delay_seconds": 3,
   "unknown_retry_workers": 12,
   "dead_entries": 4,
   "drm_entries": 0,
   "all_non_dead_non_drm_entries": 230,
-  "turkey_device_entries": 163,
+  "turkey_device_entries": 166,
   "turkey_device_geo_fallbacks": 0,
   "turkey_device_restricted_fallbacks": 0,
-  "turkey_device_ephemeral_overrides": 0,
+  "turkey_device_ephemeral_overrides": 1,
   "core_channels_total": 70,
-  "core_channels_verified": 50,
-  "core_channels_geo_restricted": 6,
+  "core_channels_verified": 49,
+  "core_channels_geo_restricted": 7,
   "core_channels_device_restricted": 6,
-  "core_channels_not_verified": 20,
+  "core_channels_not_verified": 21,
   "categories_verified": {
     "Ulusal": 21,
     "Haber": 31,
-    "Spor": 6,
+    "Spor": 5,
     "Film & Dizi": 4,
-    "Çocuk": 5,
+    "Çocuk": 6,
     "Belgesel": 5,
-    "Dini": 9,
-    "Müzik": 16,
-    "Yerel": 46,
+    "Dini": 10,
+    "Müzik": 17,
+    "Yerel": 47,
     "Uluslararası": 20,
     "Diğer": 0
   },
   "categories_restricted": {
     "Ulusal": 3,
     "Haber": 4,
-    "Spor": 4,
+    "Spor": 5,
     "Film & Dizi": 2,
-    "Çocuk": 4,
+    "Çocuk": 3,
     "Belgesel": 6,
-    "Dini": 1,
+    "Dini": 0,
     "Müzik": 1,
     "Yerel": 0,
     "Uluslararası": 0,
@@ -382,8 +382,8 @@
     "Çocuk": 0,
     "Belgesel": 9,
     "Dini": 0,
-    "Müzik": 4,
-    "Yerel": 16,
+    "Müzik": 3,
+    "Yerel": 15,
     "Uluslararası": 5,
     "Diğer": 0
   }
