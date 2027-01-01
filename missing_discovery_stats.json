@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-31T09:37:40.676218+00:00",
+  "updated_at_utc": "2027-01-01T09:58:57.234661+00:00",
   "catalog_channels": 240,
-  "channels_in_previous_tr": 154,
-  "missing_before_search": 86,
+  "channels_in_previous_tr": 155,
+  "missing_before_search": 85,
   "prior_validation_aware": true,
   "missing_names": [
     "TRT 4K",
@@ -40,19 +40,17 @@
     "FM TV",
     "Dream TV",
     "Number1 Rap TV",
-    "Number1 Türk TV",
     "KN Music TV",
     "Kurdistan TV",
     "MyZen TV",
     "West Azerbaijan TV",
     "Finest TV",
     "TMB TV",
-    "Semerkand TV",
     "Kanal 33",
     "Alanya Posta TV",
     "Bir TV",
-    "Deniz Postasi TV",
     "Edessa TV",
+    "Elsharq TV",
     "Erzurum Web TV",
     "TGRT EU",
     "ATV Avrupa",
@@ -60,6 +58,7 @@
     "Meltem TV",
     "Kanal 3",
     "Kanal Hayat",
+    "Mercan TV",
     "Natural TV",
     "Öncü TV",
     "Aras TV",
@@ -307,12 +306,6 @@
       "candidates": 0
     },
     {
-      "name": "Number1 Türk TV",
-      "category": "Müzik",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
       "name": "KN Music TV",
       "category": "Müzik",
       "files_matched": 0,
@@ -349,12 +342,6 @@
       "candidates": 0
     },
     {
-      "name": "Semerkand TV",
-      "category": "Dini",
-      "files_matched": 0,
-      "candidates": 0
-    },
-    {
       "name": "Kanal 33",
       "category": "Yerel",
       "files_matched": 0,
@@ -373,14 +360,14 @@
       "candidates": 0
     },
     {
-      "name": "Deniz Postasi TV",
+      "name": "Edessa TV",
       "category": "Yerel",
       "files_matched": 0,
       "candidates": 0
     },
     {
-      "name": "Edessa TV",
-      "category": "Yerel",
+      "name": "Elsharq TV",
+      "category": "Uluslararası",
       "files_matched": 0,
       "candidates": 0
     },
@@ -422,6 +409,12 @@
     },
     {
       "name": "Kanal Hayat",
+      "category": "Yerel",
+      "files_matched": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Mercan TV",
       "category": "Yerel",
       "files_matched": 0,
       "candidates": 0

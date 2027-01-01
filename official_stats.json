@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-31T09:29:19.239221+00:00",
+  "updated_at_utc": "2027-01-01T09:50:20.574296+00:00",
   "official_pages": 38,
-  "pages_ok": 35,
-  "pages_with_candidates": 12,
-  "raw_candidates": 15,
-  "accepted_unique_candidates": 15,
+  "pages_ok": 32,
+  "pages_with_candidates": 11,
+  "raw_candidates": 14,
+  "accepted_unique_candidates": 14,
   "probe_statuses": {
-    "restricted": 6,
-    "verified": 7,
-    "unknown": 2
+    "restricted": 7,
+    "verified": 6,
+    "unknown": 1
   },
   "sources": [
     {
@@ -178,12 +178,12 @@
     {
       "name": "Habitat TV",
       "page": "https://www.habitattv.com.tr/home.php",
-      "status": "ok",
-      "page_final_url": "https://www.habitattv.com.tr/home.php",
+      "status": "page_error",
+      "page_final_url": null,
       "page_candidates": 0,
-      "aux_scanned": 2,
+      "aux_scanned": 0,
       "candidates": [],
-      "identity_rejected_candidates": 0
+      "error": "HTTPError"
     },
     {
       "name": "KRT TV",
@@ -225,14 +225,12 @@
     {
       "name": "Meltem TV",
       "page": "https://www.meltemtv.com.tr/canli-yayin",
-      "status": "ok",
-      "page_final_url": "https://www.meltemtv.com.tr/canli-yayin",
-      "page_candidates": 1,
-      "aux_scanned": 1,
-      "candidates": [
-        "https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8"
-      ],
-      "identity_rejected_candidates": 0
+      "status": "page_error",
+      "page_final_url": null,
+      "page_candidates": 0,
+      "aux_scanned": 0,
+      "candidates": [],
+      "error": "URLError"
     },
     {
       "name": "NOW TV",
@@ -411,12 +409,11 @@
     {
       "name": "beIN Sports Haber",
       "page": "https://beinsports.com.tr/canli-yayin",
-      "status": "ok",
-      "page_final_url": "https://beinsports.com.tr/canli-yayin",
+      "status": "page_too_large",
+      "page_final_url": null,
       "page_candidates": 0,
-      "aux_scanned": 2,
-      "candidates": [],
-      "identity_rejected_candidates": 0
+      "aux_scanned": 0,
+      "candidates": []
     }
   ]
 }
