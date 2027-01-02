@@ -1,123 +1,123 @@
 #EXTM3U
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="ARAS TV" tvg-name="ARAS TV" group-title="Yerel & Bolgesel",ARAS TV
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Aras TV" tvg-name="Aras TV" group-title="Yerel & Bolgesel",Aras TV
 http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
-# SOURCE: github:FeridunN12/ibo-iptv-playlist/combined.m3u
-# SOURCE-UPDATED: 2026-12-31T10:00:31Z
-#EXTINF:-1 tvg-id="BricveSatrancTV.tr@SD" tvg-logo="https://i.imgur.com/TXDV1ty.png" group-title="Undefined",Bric ve Satranc TV (480p) [Not 24/7]
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Manas TV" tvg-name="Manas TV" group-title="Yerel & Bolgesel",Manas TV
+http://120.70.60.179:9901/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=0
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Bric ve Satranc TV" tvg-name="Bric ve Satranc TV" group-title="Spor",Bric ve Satranc TV
 http://139.162.182.79/live/test/index.m3u8
 # SOURCE: github:Conakry-DT/epg/qazim-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="DMAX" tvg-name="DMAX" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/fileEntity/20180317/001300/001300000008479147/5c2c1b13-5607-4237-baad-79b43ed867d5.png" group-title="Qazim - Turkish Channels",DMAX
 http://185.32.44.154/ntvsport/index.m3u8
 # SOURCE: github:Conakry-DT/epg/qazim-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="TLC" tvg-name="TLC" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20151105/001300/001300000008478933/142b32ca-f2fb-43c5-9d6a-7f38fe865695.png" group-title="Qazim - Turkish Channels",TLC
 http://185.32.44.154/tlcturk/index.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Kanal D Drama" tvg-name="Kanal D Drama" tvg-logo="https://i.imgur.com/WIeZMKT.png" group-title="Avrupa & Drama",Kanal D Drama
 http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="FB TV" tvg-name="FB TV" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/fileEntity/20170528/001300/XTV100000548/e7cc06bb-3143-45d9-8929-c738e07c1bc6.png" group-title="Spor",FB TV
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
-# SOURCE: github:FeridunN12/ibo-iptv-playlist/combined.m3u
-# SOURCE-UPDATED: 2026-12-31T10:00:31Z
-#EXTINF:-1 tvg-id="ManasTV.kg@SD" tvg-logo="https://i.ibb.co/2Kvcj5Q/manas.jpg" group-title="Culture;Education;Entertainment",Manas TV (1080p)
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Manas TV" tvg-name="Manas TV" group-title="Yerel & Bolgesel",Manas TV
 http://212.42.111.152:8080/hls/manas.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Kanal D Drama" tvg-name="Kanal D Drama" tvg-logo="https://i.imgur.com/WIeZMKT.png" group-title="Avrupa & Drama",Kanal D Drama
 http://38.250.174.39:8199/play/a03r/index.m3u8
-# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="Med Muzik" tvg-name="Med Muzik" group-title="Muzik",Med Muzik
+# SOURCE: github:tcelik40/iptv-turkiye/turkiye_iptv.m3u
+# SOURCE-UPDATED: 2027-01-02T01:59:09Z
+#EXTINF:-1 tvg-id="MedMuzik.tr@SD" tvg-name="Med Müzik" tvg-logo="https://i.imgur.com/gtUFmCD.png" group-title="Müzik",Med Müzik
 http://54.36.110.140/live3/live3.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
 # SOURCE-UPDATED: 2026-12-26T07:03:48Z
 #EXTINF:-1 tvg-id="CNNTurk.tr" tvg-name="CNN Türk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png" group-title="Haber",CNN Türk
 http://85.117.61.84/cnnturk/index.m3u8
 # SOURCE: github:tcelik40/iptv-turkiye/turkiye_iptv.m3u
-# SOURCE-UPDATED: 2027-01-01T01:54:24Z
+# SOURCE-UPDATED: 2027-01-02T01:59:09Z
 #EXTINF:-1 tvg-id="BBCFirst.uk@Turkiye" tvg-name="BBC First Turkiye" tvg-logo="https://i.imgur.com/UBoBYUI.png" group-title="Sinema & Eğlence",BBC First Turkiye
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/bbc_first/index.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="Semerkand TV" tvg-logo="https://i.imgur.com/UVGGrQd.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Semerkand TV
 http://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="TV Den" tvg-name="TV Den" group-title="Yerel & Bolgesel",TV Den
 http://canli.tvden.com.tr/hls/live.m3u8
 # SOURCE: github:Conakry-DT/epg/qazim-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Show TV" tvg-name="Show TV" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20160607/001300/001300000008478870/91fdd69a-4042-4eb9-83c0-7c1f920ad38f.png" group-title="★ ULUSAL (Qazim)",Show TV
 http://ciner.daioncdn.net/showtv/showtv_1080p.m3u8?app=showtv_web
-# SOURCE: github:FeridunN12/ibo-iptv-playlist/combined.m3u
-# SOURCE-UPDATED: 2026-12-31T10:00:31Z
-#EXTINF:-1 tvg-id="ImamHusseinTV5.iq@SD" tvg-logo="https://i.imgur.com/Oq2Ve7C.png" group-title="Religious",Imam Hussein TV 5 (720p)
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Imam Hussein TV 5" tvg-name="Imam Hussein TV 5" group-title="Yerel & Bolgesel",Imam Hussein TV 5
 http://live.al-zahratv.com/live/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/qazim-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Euro D" tvg-name="Euro D" tvg-logo="https://i.imgur.com/x9kHsXo.png" group-title="Qazim - Ulusal",Euro D
 http://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/qazim-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="TEVE2" tvg-name="TEVE2" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20161010/001300/001300000008478957/4b3d2614-bd25-47f8-a5da-77bdc19454af.png" group-title="★ ULUSAL (Qazim)",TEVE2
 http://live.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="PowerTurk Taptaze" tvg-logo="https://i.ibb.co/F5K5xs9/powerturk-taptaze.png" group-title="TÜM KANALLAR (A-Z Sıralı)",PowerTurk Taptaze
 http://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="ATV" tvg-name="ATV" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20140406/001300/001300000008526498/c89730ab-fd3e-4ae9-8cb6-77ef1594328f.png" group-title="★ ULUSAL (IPtv Github)",ATV
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="ATV" tvg-name="ATV" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20140406/001300/001300000008526498/c89730ab-fd3e-4ae9-8cb6-77ef1594328f.png" group-title="★ ULUSAL (Open-TV-Atlas)",ATV
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Minika Go" tvg-name="Minika Go" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/logo/202406/20240628/78/0918137910235eb9542c_op.png" group-title="Cocuk",Minika Go
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Minika Cocuk" tvg-name="Minika Cocuk" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20141015/001300/001300000008479179/c41ea49a-7c2e-4cd7-aac3-614129ad1793.png" group-title="Cocuk",Minika Cocuk
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 # SOURCE: github:Conakry-DT/epg/qazim-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="TV 4" tvg-name="TV 4" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/logo/202202/20220215/79/20220215104143663mee_op.png" group-title="★ Sinema (Qazim)",TV 4
 http://turkmedya-live.ercdn.net/tv4/tv4_720p.m3u8
 # SOURCE: github:Conakry-DT/epg/qazim-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="NOW" tvg-name="NOW" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/logo/202502/20250213/48/1009529751885eb9b42e_op.png" group-title="★ ULUSAL (Qazim)",NOW
 http://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 # SOURCE: github:Conakry-DT/epg/qazim-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Meltem TV" tvg-name="Meltem TV" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20140406/001300/001300000008656382/60b40ee9-f78c-4d35-9eee-650b3a545684.png" group-title="Qazim - Ulusal",Meltem TV
 http://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="Haber61 TV" tvg-logo="https://i.imgur.com/2a2XUKl.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Haber61 TV
 http://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="fbtv.tr" tvg-logo="https://televizyon.com.tr/logos/fb-tv.webp" group-title="Spor",FB TV (720p)
 https://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="ARAS TV" tvg-logo="https://i.imgur.com/JsDCyWG.png" group-title="TÜM KANALLAR (A-Z Sıralı)",ARAS TV
 https://2.rtmp.org/tv217/yayin.stream/chunklist.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
 # SOURCE-UPDATED: 2026-12-26T07:03:48Z
 #EXTINF:-1 tvg-id="360.tr" tvg-name="360" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="Ulusal",360
 https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
-# SOURCE: github:FeridunN12/ibo-iptv-playlist/combined.m3u
-# SOURCE-UPDATED: 2026-12-31T10:00:31Z
-#EXTINF:-1 tvg-id="KurdistanTV.iq@SD" tvg-logo="https://i.imgur.com/mjQptpc.png" group-title="General",Kurdistan TV (720p) [Not 24/7]
-https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="DHA" tvg-name="DHA" group-title="Haber",DHA
 https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
 # SOURCE: github:alpayaydemir-ui/tv-kanal-listesi/turkiye-ucretsiz.m3u
@@ -125,7 +125,7 @@ https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
 #EXTINF:-1 tvg-id="Teve2.tr" group-title="General",Teve2
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-id="TEVE2.HD.tr" tvg-name="Teve2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/teve2-tr.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Teve2
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2_1080p.m3u8
 # SOURCE: github:alpayaydemir-ui/tv-kanal-listesi/turkiye-ucretsiz.m3u
@@ -133,43 +133,47 @@ https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2_1080p.m3u8
 #EXTINF:-1 group-title="Kesif",Akit TV
 https://akittv-live.ercdn.net/akittv/akittv_720p.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Love Nature" tvg-name="Love Nature" group-title="Yerel & Bolgesel",Love Nature
+https://amg01515-amg01515c26-xumo-us-4765.playouts.now.amagi.tv/playlist.m3u8
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="TV 264" tvg-name="TV 264" group-title="Yerel & Bolgesel",TV 264
 https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="TV 264" tvg-logo="https://i.imgur.com/tudXdOZ.png" group-title="TÜM KANALLAR (A-Z Sıralı)",TV 264
 https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8?md5=qb_9l3erQIDqZMjbKfALzA&expires=1651666386#all
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Semerkand TV" tvg-name="Semerkand TV" tvg-logo="https://itv224186.tmp.tivibu.com.tr:6430/images/poster/20250809846204.png" group-title="Belgesel & Kultur",Semerkand TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="Number 1 TV" tvg-logo="https://i.imgur.com/02cDIBi.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Number 1 TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/chunklist_b400000.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="number1tv.tr" tvg-logo="" group-title="Müzik",Number 1 TV (720p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="Number 1 Türk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/nr1-turk-tr.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Number 1 Türk
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/chunklist_b400000.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Number 1 Ask" tvg-name="Number 1 Ask" group-title="Muzik",Number 1 Ask
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Number 1 Damar" tvg-name="Number 1 Damar" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/fileEntity/20171127/001300/XTV100000715/e694243b-3cee-4f0c-866c-d1f35b8bc846.png" group-title="Muzik",Number 1 Damar
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Number 1 Dance" tvg-name="Number 1 Dance" group-title="Muzik",Number 1 Dance
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Luys TV" tvg-name="Luys TV" group-title="Yerel & Bolgesel",Luys TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8
 # SOURCE: github:mahmutya-maker/turkiye-iptv/turkiye.m3u
@@ -180,6 +184,10 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe45
 # SOURCE-UPDATED: 2026-12-26T07:03:48Z
 #EXTINF:-1 tvg-id="FlashHaberTV.tr" tvg-name="Flash Haber" group-title="Haber",Flash Haber
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Love Nature" tvg-name="Love Nature" group-title="Yerel & Bolgesel",Love Nature
+https://bamus-klowdtv.amagi.tv/playlist.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
 # SOURCE-UPDATED: 2026-12-26T07:03:48Z
 #EXTINF:-1 tvg-id="BeyazTV.tr" tvg-name="Beyaz TV" tvg-logo="https://i.imgur.com/uykIdML.png" group-title="Ulusal",Beyaz TV
@@ -189,11 +197,11 @@ https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
 #EXTINF:-1 tvg-id="BeyazTV.tr" tvg-name="Beyaz TV" group-title="01 | Ulusal",Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="bikanal.tr" tvg-logo="https://www.bikanal.com/frontend/img/logo-dark.webp" group-title="Ulusal",BiKanal (720p)
 https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Edessa TV" tvg-name="Edessa TV" group-title="Yerel & Bolgesel",Edessa TV
 https://canli.edessatv.com/hls/stream.m3u8
 # SOURCE: github:mahmutya-maker/turkiye-iptv/turkiye.m3u
@@ -201,11 +209,11 @@ https://canli.edessatv.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TGRTBelgesel.tr" tvg-name="TGRT Belgesel" group-title="03 | Belgesel ve Yaşam",TGRT Belgesel
 https://canli.ihlasdigitalassets.com/tgrtbelgesel.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="kanalb.tr" tvg-logo="https://televizyon.com.tr/logos/kanal-b.webp" group-title="Ulusal",Kanal B (1080p)
 https://canli.kanalb.tr/hls/kanalb/1_2/index.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Sercem TV" tvg-name="Sercem TV" group-title="Yerel & Bolgesel",Sercem TV
 https://canli.sercemtv.com.tr/hls/0/stream.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
@@ -213,57 +221,53 @@ https://canli.sercemtv.com.tr/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-name="TGRT Haber" tvg-logo="https://i.imgur.com/PrxwKDw.png" group-title="Haber",TGRT Haber
 https://canli.tgrthaber.com/tgrt.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="TGRT Belgesel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tgrt-haber-tr.png" group-title="TÜM KANALLAR (A-Z Sıralı)",TGRT Belgesel
 https://canli.tgrthaber.com/tgrtbelgesel.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Cine 1" tvg-name="Cine 1" group-title="Ulusal",Cine 1
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="Cine 1" tvg-logo="https://cine1.com.tr/img/cine1loogo.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Cine 1
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="tv42.tr" tvg-logo="https://www.tv42haber.com/logo.png" group-title="Haber",TV42 (480p)
 https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="ATV Alanya" tvg-name="ATV Alanya" group-title="★ Yerel (IPtv Github)",ATV Alanya
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="ATV Alanya" tvg-name="ATV Alanya" group-title="★ Yerel (Open-TV-Atlas)",ATV Alanya
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Haber61 TV" tvg-name="Haber61 TV" group-title="Yerel & Bolgesel",Haber61 TV
 https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Kanal 23" tvg-name="Kanal 23" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/logo/202003/20200327/202003270730438110om_op.png" group-title="Yerel & Bolgesel",Kanal 23
 https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="kanal23.tr" tvg-logo="https://televizyon.com.tr/logos/kanal-23.webp" group-title="Ulusal",Kanal 23 (1080p)
 https://cdn-kanal23.yayin.com.tr/kanal23/tracks-v1a1/mono.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="kanalavrupa.tr" tvg-logo="https://televizyon.com.tr/logos/kanal-avrupa.webp" group-title="Ulusal",Kanal Avrupa (1080p)
 https://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/tracks-v1a1/mono.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="kanalddrama.tr" tvg-logo="" group-title="Dizi",Kanal D Drama (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
 # SOURCE-UPDATED: 2026-12-26T07:03:48Z
 #EXTINF:-1 tvg-id="Ekoturk.tr" tvg-name="Ekotürk" tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/5ffc18c6cfef0b15933a8b65" group-title="Haber",Ekotürk
 https://cdn.ekoturk.net/hls/master.m3u8
-# SOURCE: github:FeridunN12/ibo-iptv-playlist/combined.m3u
-# SOURCE-UPDATED: 2026-12-31T10:00:31Z
-#EXTINF:-1 tvg-id="BabyFirst.us@US" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Kids",BabyFirst (720p)
-https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="TRT World" tvg-name="TRT World" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/logo/202002/20200204/20200204000041006rlv_op.png" group-title="Haber",TRT World
-https://cdn.pishow.tv/ott/live/266/master.m3u8
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="BabyFirst" tvg-name="BabyFirst" group-title="Yerel & Bolgesel",BabyFirst
+https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 # SOURCE: github:alpayaydemir-ui/tv-kanal-listesi/turkiye-ucretsiz.m3u
 # SOURCE-UPDATED: 2026-12-29T21:11:30Z
 #EXTINF:-1 tvg-id="KNMusicTV.az@SD" tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png" group-title="Music",KN Music TV (1080p)
@@ -285,19 +289,19 @@ https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8
 #EXTINF:-1 tvg-id="BloombergHT.tr" tvg-name="Bloomberg HT" tvg-logo="https://i.imgur.com/bmkXfIE.png" group-title="Haber",Bloomberg HT
 https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web
 # SOURCE: github:tcelik40/iptv-turkiye/turkiye_iptv.m3u
-# SOURCE-UPDATED: 2027-01-01T01:54:24Z
+# SOURCE-UPDATED: 2027-01-02T01:59:09Z
 #EXTINF:-1 tvg-id="HaberturkTV.tr@SD" tvg-name="Habertürk TV" tvg-logo="https://i.imgur.com/6Tw3rUp.png" group-title="Haber",Habertürk TV
 https://ciner.daioncdn.net/haberturktv/haberturktv.m3u8?app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b&ce=3
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="htspor.tr" tvg-logo="https://televizyon.com.tr/logos/ht-spor.webp" group-title="Spor",HT Spor (1080p)
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-id="SHOW.TV.HD.tr" tvg-name="Show TV" tvg-logo="https://dsmart-static-v2.ercdn.net//resize-width/400/content/E/aM/11889/Thumbnail.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Show TV
 https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558#all
 # SOURCE: github:tcelik40/iptv-turkiye/turkiye_iptv.m3u
-# SOURCE-UPDATED: 2027-01-01T01:54:24Z
+# SOURCE-UPDATED: 2027-01-02T01:59:09Z
 #EXTINF:-1 tvg-id="ShowTV.tr@SD" tvg-name="Show TV" tvg-logo="https://i.imgur.com/1l7SCCu.png" group-title="Ulusal",Show TV
 https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558&st=RBzhSuGauna0OGld-DJUVA&e=1664766175&tv=1
 # SOURCE: github:mahmutya-maker/turkiye-iptv/turkiye.m3u
@@ -313,11 +317,11 @@ https://demiroren-live.daioncdn.net/teve2/teve2_1080p.m3u8
 #EXTINF:-1 tvg-id="KanalD.tr" tvg-name="Kanal D" tvg-logo="https://i.imgur.com/9o1atM6.png" group-title="Ulusal",Kanal D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 # SOURCE: github:Conakry-DT/epg/qazim-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Kanal D" tvg-name="Kanal D" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20160607/001300/001300000008478844/c084d475-4308-498a-b357-eee3070d36ca.png" group-title="★ ULUSAL (Qazim)",Kanal D
 https://demiroren.daioncdn.net/kanald/kanald_1080p.m3u8?app=kanald_web
 # SOURCE: github:tcelik40/iptv-turkiye/turkiye_iptv.m3u
-# SOURCE-UPDATED: 2027-01-01T01:54:24Z
+# SOURCE-UPDATED: 2027-01-02T01:59:09Z
 #EXTINF:-1 tvg-id="Teve2.tr@SD" tvg-name="Teve2" tvg-logo="https://i.imgur.com/6wX3t4B.png" group-title="Ulusal",Teve2
 https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd
 # SOURCE: github:mahmutya-maker/turkiye-iptv/turkiye.m3u
@@ -337,7 +341,7 @@ https://dogus-live.daioncdn.net/startv/playlist.m3u8
 #EXTINF:-1 tvg-id="TLC.tr" tvg-name="TLC" group-title="03 | Belgesel ve Yaşam",TLC
 https://dogus-live.daioncdn.net/tlc/tlc.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="kralpoptv.tr" tvg-logo="https://televizyon.com.tr/logos/kral-pop-tv.webp" group-title="Müzik",Kral Pop TV (720p)
 https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
@@ -345,19 +349,19 @@ https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
 #EXTINF:-1 tvg-id="NTV.tr" tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png" group-title="Haber",NTV
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-id="NTV.HD.tr" tvg-name="NTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/ntv-tr.png" group-title="TÜM KANALLAR (A-Z Sıralı)",NTV
 https://dogus.daioncdn.net/ntv/ntv_720p.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="startv.tr" tvg-logo="https://www.startv.com.tr/images/logo.svg" group-title="Ulusal",Star TV (720p)
 https://dogus.daioncdn.net/startv/startv.m3u8?&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
 # SOURCE: github:Conakry-DT/epg/qazim-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Star TV" tvg-name="Star TV" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20140406/001300/001300000008478854/390a4930-4c04-4ebd-945d-5d6337d5f638.png" group-title="★ ULUSAL (Qazim)",Star TV
 https://dogus.daioncdn.net/startv/startv.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9
 # SOURCE: github:tcelik40/iptv-turkiye/turkiye_iptv.m3u
-# SOURCE-UPDATED: 2027-01-01T01:54:24Z
+# SOURCE-UPDATED: 2027-01-02T01:59:09Z
 #EXTINF:-1 tvg-id="StarTV.tr@SD" tvg-name="Star TV" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="Ulusal",Star TV
 https://dogus.daioncdn.net/startv/startv.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
 # SOURCE: github:alpayaydemir-ui/tv-kanal-listesi/turkiye-ucretsiz.m3u
@@ -369,123 +373,119 @@ https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=1740db13-3ee9-4858-8d2c-b
 #EXTINF:-1 tvg-id="StarTV.tr" tvg-name="Star TV" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="Ulusal",Star TV
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Dost TV" tvg-name="Dost TV" tvg-logo="https://itv224186.tmp.tivibu.com.tr:6430/images/poster/20260707185958.png" group-title="Belgesel & Kultur",Dost TV
 https://dost.stream.emsal.im/tv/live.m3u8
 # SOURCE: github:tcelik40/iptv-turkiye/turkiye_iptv.m3u
-# SOURCE-UPDATED: 2027-01-01T01:54:24Z
+# SOURCE-UPDATED: 2027-01-02T01:59:09Z
 #EXTINF:-1 tvg-id="KralPopTV.tr@SD" tvg-name="Kral Pop TV" tvg-logo="https://i.imgur.com/ch365lh.png" group-title="Müzik",Kral Pop TV
 https://dygedge.radyotvonline.net/kralpop/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="adatv.tr" tvg-logo="" group-title="Ulusal",Ada TV (1080p)
 https://edge.kuzeykibrissmart.tv/adatv/bant1/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Altas TV" tvg-name="Altas TV" group-title="Yerel & Bolgesel",Altas TV
 https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Bir TV" tvg-name="Bir TV" group-title="Yerel & Bolgesel",Bir TV
 https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Cay TV" tvg-name="Cay TV" group-title="Yerel & Bolgesel",Cay TV
 https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="fortunatv.tr" tvg-logo="" group-title="Ulusal",Fortuna TV (1080p)
 https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Guneydogu TV" tvg-name="Guneydogu TV" group-title="Yerel & Bolgesel",Guneydogu TV
 https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Icel TV" tvg-name="Icel TV" group-title="Yerel & Bolgesel",Icel TV
 https://edge.taksimbilisim.com/iceltv/bant1/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Kanal 32" tvg-name="Kanal 32" group-title="Yerel & Bolgesel",Kanal 32
 https://edge.taksimbilisim.com/kanal32/bant1/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Kocaeli TV" tvg-name="Kocaeli TV" group-title="Yerel & Bolgesel",Kocaeli TV
 https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Line TV" tvg-name="Line TV" group-title="Yerel & Bolgesel",Line TV
 https://edge.taksimbilisim.com/linetv/bant1/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="ETV Manisa" tvg-name="ETV Manisa" group-title="Yerel & Bolgesel",ETV Manisa
 https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="MTürk TV" tvg-name="MTürk TV" group-title="Yerel & Bolgesel",MTürk TV
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="MTurk TV" tvg-name="MTurk TV" group-title="Yerel & Bolgesel",MTurk TV
 https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="Afroturk TV" tvg-name="Afroturk TV" group-title="Yerel & Bolgesel",Afroturk TV
-https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8
-# SOURCE: github:FeridunN12/ibo-iptv-playlist/combined.m3u
-# SOURCE-UPDATED: 2026-12-31T10:00:31Z
-#EXTINF:-1 tvg-id="TurkHaberTV.tr@SD" tvg-logo="https://i.imgur.com/2AcRKdL.png" group-title="News",TurkHaber TV (1080p)
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="TurkHaber TV" tvg-name="TurkHaber TV" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/logo/202308/20230823/71/20230823142730975vmo_op.png" group-title="Haber",TurkHaber TV
 https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="tv1.tr" tvg-logo="" group-title="Ulusal",TV 1 (720p)
 https://edge.taksimbilisim.com/tv1/bant1/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="TV 52" tvg-name="TV 52" group-title="Yerel & Bolgesel",TV 52
 https://edge.taksimbilisim.com/tv52/bant1/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="Çay TV" tvg-logo="https://i.imgur.com/ndupxwu.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Çay TV
 https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="Icel TV" tvg-logo="https://i.imgur.com/CGwImKv.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Icel TV
 https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="Kanal 32" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EK3%3C/text%3E%3C/svg%3E" group-title="TÜM KANALLAR (A-Z Sıralı)",Kanal 32
 https://edge1.socialsmart.tv/kanal32/bant1/chunks.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="Kanal 33" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/kanal-33-tr.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Kanal 33
 https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="Kocaeli TV" tvg-logo="https://i.imgur.com/LeTP4zq.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Kocaeli TV
 https://edge1.socialsmart.tv/kocaelitv/bant1/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-id="LINETV.tr" tvg-name="Line TV" tvg-logo="https://i.imgur.com/6GNp7f8.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Line TV
 https://edge1.socialsmart.tv/linetv/bant1/chunks.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="ETV MANiSA" tvg-logo="https://i.ibb.co/QKXtdkz/sOd3INg.png" group-title="TÜM KANALLAR (A-Z Sıralı)",ETV MANiSA
 https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="TurkHaber TV" tvg-logo="https://i.ibb.co/ySv65wg/turk-haber.png" group-title="TÜM KANALLAR (A-Z Sıralı)",TurkHaber TV
 https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="TV 52" tvg-logo="https://i.imgur.com/k4R5CzO.png" group-title="TÜM KANALLAR (A-Z Sıralı)",TV 52
 https://edge1.socialsmart.tv/tv52/bant1/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="turkhaber.tr" tvg-logo="" group-title="Haber",TürkHaber TV (1080p)
 https://edge2.taksimbilisim.com/turkhaber/bant1/chunks.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="Ekol Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/ekoturk-tr.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Ekol Sports
 https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="Ekol TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/ekoturk-tr.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Ekol TV
 https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8
 # SOURCE: github:alpayaydemir-ui/tv-kanal-listesi/turkiye-ucretsiz.m3u
@@ -493,14 +493,9 @@ https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8
 #EXTINF:-1 group-title="Kesif",Bengü Türk
 https://ensonhaber-live.ercdn.net/benguturk/benguturk.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="diyanettv.tr" tvg-logo="https://televizyon.com.tr/logos/diyanet-tv.webp" group-title="Yaşam",Diyanet TV (1080p)
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
-# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="TRT World" tvg-name="TRT World" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/logo/202002/20200204/20200204000041006rlv_op.png" group-title="Haber",TRT World
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://fta.ektv.in/live/416/master.m3u8
 # SOURCE: github:alpayaydemir-ui/tv-kanal-listesi/turkiye-ucretsiz.m3u
 # SOURCE-UPDATED: 2026-12-29T21:11:30Z
 #EXTINF:-1 group-title="Kesif",Gzt
@@ -510,16 +505,16 @@ https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/chunklist_w733566454.m3u8
 #EXTINF:-1 tvg-id="HalkTV.tr" tvg-name="Halk TV" tvg-logo="https://i.imgur.com/xM0HA30.png" group-title="Haber",Halk TV
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="ATV Alanya" tvg-logo="https://i.imgur.com/bUwarR0.png" group-title="TÜM KANALLAR (A-Z Sıralı)",ATV Alanya
 https://helga.iptv2022.com/sh/AlanyaTV/tracks-v1a1/mono.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-id="CNN.TÜRK.HD.tr" tvg-name="CNN Türk" tvg-logo="https://i.ibb.co/bFsmkwJ/cnn-turk.png" group-title="TÜM KANALLAR (A-Z Sıralı)",CNN Türk
 https://helga.iptv2022.com/sh/cnn_turk/tracks-v4a1/mono.ts.m3u8?filter.tracks=a1v1v2v3v4&|User-Agent=okhttp/3.8.0/|Referer=https://turkcanli.tv/#all
-# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="4U TV" tvg-name="4U TV" group-title="Yerel & Bolgesel",4U TV
+# SOURCE: github:tcelik40/iptv-turkiye/turkiye_iptv.m3u
+# SOURCE-UPDATED: 2027-01-02T01:59:09Z
+#EXTINF:-1 tvg-id="4UTV.tr@SD" tvg-name="4U TV" tvg-logo="https://i.imgur.com/PexhKwp.png" group-title="Sinema & Eğlence",4U TV
 https://hls.4utv.live/hls/stream.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
 # SOURCE-UPDATED: 2026-12-26T07:03:48Z
@@ -529,9 +524,13 @@ https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 # SOURCE-UPDATED: 2026-12-28T18:16:37Z
 #EXTINF:-1 tvg-id="UlusalKanal.tr" tvg-name="Ulusal Kanal" group-title="02 | Haber",Ulusal Kanal
 https://internettv.guventechnology.com/hls/ulusaltv/index.m3u8
-# SOURCE: github:FeridunN12/ibo-iptv-playlist/combined.m3u
-# SOURCE-UPDATED: 2026-12-31T10:00:31Z
-#EXTINF:-1 tvg-id="LoveNature.ca@SD" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Documentary",Love Nature (720p)
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Stingray Naturescape" tvg-name="Stingray Naturescape" group-title="Yerel & Bolgesel",Stingray Naturescape
+https://jmp2.uk/plu-5812bd9f249444e05d09cc4e.m3u8
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Love Nature" tvg-name="Love Nature" group-title="Yerel & Bolgesel",Love Nature
 https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
 # SOURCE-UPDATED: 2026-12-26T07:03:48Z
@@ -542,11 +541,11 @@ https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
 #EXTINF:-1 tvg-id="Kanal7.tr" tvg-name="Kanal 7" tvg-logo="https://i.imgur.com/0gq9xOm.png" group-title="Ulusal",Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-id="KANAL.7.HD.tr" tvg-name="Kanal 7" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/kanal-7-tr.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8
 # SOURCE: github:tcelik40/iptv-turkiye/turkiye_iptv.m3u
-# SOURCE-UPDATED: 2027-01-01T01:54:24Z
+# SOURCE-UPDATED: 2027-01-02T01:59:09Z
 #EXTINF:-1 tvg-id="KanalD.tr@SD" tvg-name="Kanal D" tvg-logo="https://i.imgur.com/9o1atM6.png" group-title="Ulusal",Kanal D
 https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 # SOURCE: github:alpayaydemir-ui/tv-kanal-listesi/turkiye-ucretsiz.m3u
@@ -554,272 +553,272 @@ https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 #EXTINF:-1 group-title="Kesif",KRT
 https://krtdvr.blutv.com/blutv_krt_live_dvr/live_720p4350000kbps/index.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Lalegul TV" tvg-name="Lalegul TV" tvg-logo="https://itv224186.tmp.tivibu.com.tr:6430/images/poster/20250809845650.png" group-title="Belgesel & Kultur",Lalegul TV
 https://lbl.netmedya.net/hls/lalegultv.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="POWER DANCE" tvg-logo="https://i.ibb.co/5hwZ7xw/power-dance.png" group-title="TÜM KANALLAR (A-Z Sıralı)",POWER DANCE
 https://listen.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="POWER LOVE" tvg-logo="https://i.ibb.co/bJL1VnX/power-love.png" group-title="TÜM KANALLAR (A-Z Sıralı)",POWER LOVE
 https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="PowerTurk Akustik" tvg-logo="https://i.imgur.com/driabBO.png" group-title="TÜM KANALLAR (A-Z Sıralı)",PowerTurk Akustik
 https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="PowerTurk Slow" tvg-logo="https://i.ibb.co/R4pcKqK/powerturk-slow.png" group-title="TÜM KANALLAR (A-Z Sıralı)",PowerTurk Slow
 https://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Spacetoon Turkey" tvg-name="Spacetoon Turkey" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/logo/202501/20250115/73/1141070662375eb7f426_op.png" group-title="Cocuk",Spacetoon Turkey
 #EXTVLCOPT:http-referrer=https://spacetoon.com.tr/
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="aksutv.tr" tvg-logo="https://www.aksutv.com.tr/favicon.ico" group-title="Ulusal",Aksu TV (1080p)
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Aksu TV" tvg-name="Aksu TV" group-title="Yerel & Bolgesel",Aksu TV
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="anadolunet.tr" tvg-logo="" group-title="Ulusal",Anadolu Net TV (1080p)
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Anadolu Net TV" tvg-name="Anadolu Net TV" group-title="Yerel & Bolgesel",Anadolu Net TV
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="astv.tr" tvg-logo="https://televizyon.com.tr/logos/as-tv.webp" group-title="Ulusal",AS TV (1080p)
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="brtv.tr" tvg-logo="" group-title="Ulusal",BRTV (1080p)
 https://live.artidijitalmedya.com/artidijital_brtv/brtv/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="BRTV" tvg-name="BRTV" group-title="Yerel & Bolgesel",BRTV
 https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="ciftcitv.tr" tvg-logo="https://televizyon.com.tr/logos/ciftci-tv.webp" group-title="Yaşam",Çiftçi TV (1080p)
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="Çiftçi TV" tvg-name="Çiftçi TV" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/logo/202003/20200302/20200302114910325fpj_op.png" group-title="Belgesel & Kultur",Çiftçi TV
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Ciftci TV" tvg-name="Ciftci TV" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/logo/202003/20200302/20200302114910325fpj_op.png" group-title="Belgesel & Kultur",Ciftci TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="denizpostasi.tr" tvg-logo="https://kayserihabercom.teimg.com/kayserihaber-com/uploads/2026/05/logolar/kayseri-haber-logo1.png" group-title="Haber",Deniz Postası TV (1080p)
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="Deniz Postası TV" tvg-name="Deniz Postası TV" group-title="★ Sinema (IPtv Github)",Deniz Postası TV
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Deniz Postasi TV" tvg-name="Deniz Postasi TV" group-title="★ Sinema (Open-TV-Atlas)",Deniz Postasi TV
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="DİM TV" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EDT%3C/text%3E%3C/svg%3E" group-title="TÜM KANALLAR (A-Z Sıralı)",DİM TV
 https://live.artidijitalmedya.com/artidijital_dimtv/dimtv/chunks.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="diyartv.tr" tvg-logo="" group-title="Ulusal",Diyar TV (1080p)
 https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Diyar TV" tvg-name="Diyar TV" group-title="Yerel & Bolgesel",Diyar TV
 https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="Er TV" tvg-name="Er TV" group-title="Yerel & Bolgesel",Er TV
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="ERTV" tvg-name="ERTV" group-title="Yerel & Bolgesel",ERTV
 https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="estv.tr" tvg-logo="https://www.estv.com.tr/vendor/te/assets/images/placeholder.png" group-title="Ulusal",ES TV (1080p)
 https://live.artidijitalmedya.com/artidijital_estv/estv/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="ES TV" tvg-name="ES TV" group-title="★ Yerel (IPtv Github)",ES TV
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="ES TV" tvg-name="ES TV" group-title="★ Yerel (Open-TV-Atlas)",ES TV
 https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="ETV Kayseri" tvg-name="ETV Kayseri" group-title="Yerel & Bolgesel",ETV Kayseri
 https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="hunattv.tr" tvg-logo="https://www.hunattv.com.tr/burningswell.svg" group-title="Ulusal",Hunat TV (1080p)
 https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Hunat TV" tvg-name="Hunat TV" group-title="Yerel & Bolgesel",Hunat TV
 https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="kanal12.tr" tvg-logo="" group-title="Ulusal",Kanal 12 (1080p)
 https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Kanal 12" tvg-name="Kanal 12" group-title="Yerel & Bolgesel",Kanal 12
 https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="kanal15.tr" tvg-logo="https://televizyon.com.tr/logos/kanal-15.webp" group-title="Ulusal",Kanal 15 (1080p)
 https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Kanal 15" tvg-name="Kanal 15" group-title="Yerel & Bolgesel",Kanal 15
 https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Kanal 23" tvg-name="Kanal 23" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/logo/202003/20200327/202003270730438110om_op.png" group-title="Yerel & Bolgesel",Kanal 23
 https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="kanal26.tr" tvg-logo="https://televizyon.com.tr/logos/kanal-26.webp" group-title="Ulusal",Kanal 26 (1080p)
 https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="Kanal 26" tvg-name="Kanal 26" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20161228/001300/XTV100000370/13859a91-db66-472e-bb05-33f9077b59d0.png" group-title="★ Yerel (IPtv Github)",Kanal 26
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Kanal 26" tvg-name="Kanal 26" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20161228/001300/XTV100000370/13859a91-db66-472e-bb05-33f9077b59d0.png" group-title="★ Yerel (Open-TV-Atlas)",Kanal 26
 https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="kanal58.tr" tvg-logo="https://televizyon.com.tr/logos/kanal-58.webp" group-title="Ulusal",Kanal 58 (1080p)
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="KANAL 58" tvg-name="KANAL 58" group-title="Yerel & Bolgesel",KANAL 58
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Kanal 58" tvg-name="Kanal 58" group-title="Yerel & Bolgesel",Kanal 58
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="kanalfirat.tr" tvg-logo="https://televizyon.com.tr/logos/kanal-firat.webp" group-title="Ulusal",Kanal Fırat (1080p)
 https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Kanal Firat" tvg-name="Kanal Firat" group-title="Yerel & Bolgesel",Kanal Firat
 https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="kanalv.tr" tvg-logo="https://televizyon.com.tr/logos/kanal-v.webp" group-title="Ulusal",Kanal V (720p)
 https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="kaytv.tr" tvg-logo="https://s.kaytv.com.tr/dosya/logo/kay-tv-og.jpg" group-title="Ulusal",Kay TV (1080p)
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Kay TV" tvg-name="Kay TV" group-title="Yerel & Bolgesel",Kay TV
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
-# SOURCE: github:FeridunN12/ibo-iptv-playlist/combined.m3u
-# SOURCE-UPDATED: 2026-12-31T10:00:31Z
-#EXTINF:-1 tvg-id="KentTurk.tr@SD" tvg-logo="https://i.imgur.com/FQKPjsm.png" group-title="General",Kent Turk (1080p) [Not 24/7]
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Kent Turk" tvg-name="Kent Turk" group-title="Yerel & Bolgesel",Kent Turk
 https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="konyaolaytv.tr" tvg-logo="https://konyaolaytv.com.tr/resimler/logo.webp" group-title="Ulusal",Konya Olay TV (1080p)
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Konya Olay TV" tvg-name="Konya Olay TV" group-title="Yerel & Bolgesel",Konya Olay TV
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="lifetv.tr" tvg-logo="https://www.lifetv.com.tr/favicon.png" group-title="Ulusal",Life TV (1080p)
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Life TV" tvg-name="Life TV" group-title="Yerel & Bolgesel",Life TV
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
-# SOURCE: github:FeridunN12/ibo-iptv-playlist/combined.m3u
-# SOURCE-UPDATED: 2026-12-31T10:00:31Z
-#EXTINF:-1 tvg-id="MaviKaradenizTV.tr@SD" tvg-logo="https://i.imgur.com/wyWappU.png" group-title="General",MaviKaradeniz TV (1080p) [Not 24/7]
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="MaviKaradeniz TV" tvg-name="MaviKaradeniz TV" group-title="Yerel & Bolgesel",MaviKaradeniz TV
 https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="mercantv.tr" tvg-logo="https://televizyon.com.tr/logos/mercan-tv.webp" group-title="Ulusal",Mercan TV (HATA)
 https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Mercan TV" tvg-name="Mercan TV" group-title="Yerel & Bolgesel",Mercan TV
 https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8
-# SOURCE: github:FeridunN12/ibo-iptv-playlist/combined.m3u
-# SOURCE-UPDATED: 2026-12-31T10:00:31Z
-#EXTINF:-1 tvg-id="OlayTurkTV.tr@SD" tvg-logo="https://i.imgur.com/e9ca6gc.png" group-title="News",OlayTurk TV (720p) [Geo-blocked]
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="OlayTurk TV" tvg-name="OlayTurk TV" group-title="Yerel & Bolgesel",OlayTurk TV
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="on4tv.tr" tvg-logo="https://televizyon.com.tr/logos/on4-tv.webp" group-title="Ulusal",On4 TV (1080p)
 https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="On4 TV" tvg-name="On4 TV" group-title="Belgesel & Kultur",On4 TV
 https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="Power Turk" tvg-name="Power Turk" tvg-logo="https://itv224186.tmp.tivibu.com.tr:6430/images/poster/20250801838792.png" group-title="★ Music (IPtv Github)",Power Turk
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="PowerTurk TV" tvg-name="PowerTurk TV" tvg-logo="https://itv224186.tmp.tivibu.com.tr:6430/images/poster/20250801838792.png" group-title="★ Music (Open-TV-Atlas)",PowerTurk TV
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="Power TV" tvg-name="Power TV" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20150703/001300/001300000000007154408/cb0cd678-ac53-4326-8618-87763237fb10.png" group-title="★ Music (IPtv Github)",Power TV
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Power TV" tvg-name="Power TV" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20150703/001300/001300000000007154408/cb0cd678-ac53-4326-8618-87763237fb10.png" group-title="★ Music (Open-TV-Atlas)",Power TV
 https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="sat7turk.tr" tvg-logo="https://www.sat7turk.com/favicon.png" group-title="Yaşam",Sat7 Türk (1080p)
 https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="Sat7 Türk" tvg-name="Sat7 Türk" group-title="Belgesel & Kultur",Sat7 Türk
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Sat 7 Turk" tvg-name="Sat 7 Turk" group-title="Belgesel & Kultur",Sat 7 Turk
 https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="sunrtv.tr" tvg-logo="" group-title="Ulusal",Sun RTV (1080p)
 https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Sun RTV" tvg-name="Sun RTV" group-title="Yerel & Bolgesel",Sun RTV
 https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="tempotv.tr" tvg-logo="" group-title="Ulusal",Tempo TV (1080p)
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Tempo TV" tvg-name="Tempo TV" group-title="Yerel & Bolgesel",Tempo TV
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="tivi6.tr" tvg-logo="https://yt3.googleusercontent.com/mmu4LvepafZPvIjnDOV7CdyW9VleMw7V253IH23epsU7tU-tzcMjGRJwzJUIhX6-WlR9H3RGYg=s900-c-k-c0x00ffffff-no-rj" group-title="Ulusal",Tivi6 (720p)
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="tontv.tr" tvg-logo="https://static.daktilo.com/sites/1705/uploads/2025/11/01/sosyal-medya-logo.png" group-title="Ulusal",Ton TV (1080p)
 https://live.artidijitalmedya.com/artidijital_tontv/tontv/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Ton TV" tvg-name="Ton TV" group-title="Yerel & Bolgesel",Ton TV
 https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="tv41.tr" tvg-logo="https://tv41.com.tr/wp-content/uploads/2024/01/cropped-footer_logo-1-150x150.png" group-title="Ulusal",TV 41 (1080p)
 https://live.artidijitalmedya.com/artidijital_tv41/tv41/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="TV 41" tvg-name="TV 41" group-title="Yerel & Bolgesel",TV 41
 https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="urfanatiktv.tr" tvg-logo="" group-title="Ulusal",Urfa Natik TV (1080p)
 https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/chunks.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Urfa Natik TV" tvg-name="Urfa Natik TV" group-title="Yerel & Bolgesel",Urfa Natik TV
 https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Van 65 TV" tvg-name="Van 65 TV" group-title="Yerel & Bolgesel",Van 65 TV
 https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
 # SOURCE: github:mahmutya-maker/turkiye-iptv/turkiye.m3u
@@ -827,19 +826,19 @@ https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
 #EXTINF:-1 tvg-id="CNNTurk.tr" tvg-name="CNN Türk" group-title="02 | Haber",CNN Türk
 https://live.duhnet.tv/S2/HLS_LIVE/cnnturknp/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="dreamturk.tr" tvg-logo="https://static.dreamturk.com.tr/assets/dist/images/dream-turk-logoV2.png" group-title="Müzik",Dream Türk (720p)
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="eurod.tr" tvg-logo="https://www.tvyayinakisi.com/wp-content/uploads/2025/09/euro-d.webp" group-title="Uluslararası",Euro D (720p)
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="Euro D" tvg-logo="https://i.ibb.co/jMQTJmh/euro-d.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Euro D
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/track_4_1000/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="teve2.tr" tvg-logo="https://image.tv2.com.tr/i/tv2/100/1200x630/655241fd3ab1662a383aa949.jpg" group-title="Ulusal",Teve2 (720p)
 https://live.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
 # SOURCE: github:mahmutya-maker/turkiye-iptv/turkiye.m3u
@@ -850,152 +849,164 @@ https://live.duhnet.tv/S2/HLS_LIVE/teve2np/track_4_1000/playlist.m3u8
 # SOURCE-UPDATED: 2026-12-28T18:16:37Z
 #EXTINF:-1 tvg-id="Kanal7.tr" tvg-name="Kanal 7" group-title="01 | Ulusal",Kanal 7
 https://live.kanal7.com/live/kanal7LiveDesktop/index.m3u8
-# SOURCE: github:FeridunN12/ibo-iptv-playlist/combined.m3u
-# SOURCE-UPDATED: 2026-12-31T10:00:31Z
-#EXTINF:-1 tvg-id="YOLTV.de@SD" tvg-logo="https://i.imgur.com/rTBX6lS.png" group-title="General",YOL TV (720p)
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="YOL TV" tvg-name="YOL TV" group-title="Yerel & Bolgesel",YOL TV
 https://live.yoltv.com/hls/stream.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="powerdance.tr" tvg-logo="" group-title="Müzik",Power Dance (1080p)
 https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="powerlove.tr" tvg-logo="" group-title="Müzik",Power Love (1080p)
 https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="powertv.tr" tvg-logo="https://cdn.powergroup.com.tr/image/700x700/powerapp/new_logo_v2.png?v=1054" group-title="Müzik",Power TV (720p)
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/chunklist_b2096000_sltur.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Power TV" tvg-name="Power TV" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20150703/001300/001300000000007154408/cb0cd678-ac53-4326-8618-87763237fb10.png" group-title="Muzik",Power TV
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="Power Turk" tvg-name="Power Turk" tvg-logo="https://itv224186.tmp.tivibu.com.tr:6430/images/poster/20250801838792.png" group-title="Muzik",Power Turk
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="PowerTurk TV" tvg-name="PowerTurk TV" tvg-logo="https://itv224186.tmp.tivibu.com.tr:6430/images/poster/20250801838792.png" group-title="Muzik",PowerTurk TV
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="PowerTurk TV" tvg-logo="https://i.ibb.co/xXcBD2C/powerturk.png" group-title="TÜM KANALLAR (A-Z Sıralı)",PowerTurk TV
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlists.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="Power Türk Akustik" tvg-name="Power Türk Akustik" group-title="Muzik",Power Türk Akustik
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="PowerTurk Akustik" tvg-name="PowerTurk Akustik" group-title="Muzik",PowerTurk Akustik
 https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="Power Türk Slow" tvg-name="Power Türk Slow" group-title="Muzik",Power Türk Slow
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="PowerTurk Slow" tvg-name="PowerTurk Slow" group-title="Muzik",PowerTurk Slow
 https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="Power Türk Taptaze" tvg-name="Power Türk Taptaze" group-title="Muzik",Power Türk Taptaze
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="PowerTurk Taptaze" tvg-name="PowerTurk Taptaze" group-title="Muzik",PowerTurk Taptaze
 https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="kanal7avrupa.tr" tvg-logo="https://www.kanal7.com/favicon.ico" group-title="Uluslararası",Kanal 7 Avrupa (720p)
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/chunklist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Kanal 7 Avrupa" tvg-name="Kanal 7 Avrupa" tvg-logo="https://i.imgur.com/wlfyj5l.png" group-title="Avrupa & Drama",Kanal 7 Avrupa
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-id="ÜLKE.TV.HD.tr" tvg-name="Ülke TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/ulke-tv-tr.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Ülke TV
 https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
-# SOURCE: github:FeridunN12/ibo-iptv-playlist/combined.m3u
-# SOURCE-UPDATED: 2026-12-31T10:00:31Z
-#EXTINF:-1 tvg-id="StingrayNaturescape.ca@SD" tvg-logo="https://i.imgur.com/882kd90.png" group-title="Music",Stingray Naturescape (1080p)
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Stingray Naturescape" tvg-name="Stingray Naturescape" group-title="Yerel & Bolgesel",Stingray Naturescape
 https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="dmax.tr" tvg-logo="https://www.tvyayinakisi.com/wp-content/uploads/2020/05/dmaxlogo.jpg" group-title="Belgesel",DMAX (HATA)
 https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798595679/ei/_w80a7mQGubCx_AP1pHZ6QM/ip/85.110.193.34/id/M14UOzJZ9MQ.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr4---sn-u0g3uxax3-xnce7.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/gcr/tr/ss/1/ssa/1/bui/AZIlyCgfiVY1e_UvpNg_DvUuh1VCZLlfQOfnGcm5eR5ifrmJ5aNijDq3adwBtJGonslwMPqrkTNmk3Av/spc/nfZ8Zufwj3jk3L1S6IWq4iNRpHhWqMoy7UxTm3Hsv8BqLC2u73QlDwFMIBy_/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1738375/met/1798574080,/mh/aF/mm/44/mn/sn-u0g3uxax3-xnce7/ms/lva/mv/m/mvi/4/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116/mt/1798573738/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,gcr,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgCmyl8aPhROCnJtcinhFyGnHik3fMJcjfeedcSspaNU4CIBzokxTEzzk1a1AXPWpdHOl0IiO9TdR3vQ87mYFg9PmC/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAMcur3R1pHpcMwmpptux-TfEed27F9GDnUNkX7slR6yNAiB7w8EJywuQOGNqceyDcsexIPWXvwmX9A1ZMiWVxf_t6Q%3D%3D/playlist/index.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="tlc.tr" tvg-logo="https://televizyon.com.tr/logos/tlc.webp" group-title="Yaşam",TLC (HATA)
 https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798595689/ei/CRA0a9iUHLOn6dsP_KSc6Q4/ip/85.110.193.34/id/aI34It-Qtww.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr2---sn-u0g3uxax3-xnce7.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/gcr/tr/ss/1/ssa/1/bui/AZIlyCh1gt1S5wdGnaGjkYEpVofWd6KdPsw7Pv5othPTbkkLGsXKzFXr4D0UCfyF5aQHqs6udQtzwDDt/spc/nfZ8ZvzQNHQB3qVnXcXLIGUniirXnCFdCXJilpu6FHdiXSHnZ1eDGDFx2AjL/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1738375/met/1798574090,/mh/qk/mm/44/mn/sn-u0g3uxax3-xnce7/ms/lva/mv/m/mvi/2/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115/mt/1798573738/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,gcr,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgbwxixQNeFZFZ7HmDCyI-D0Rm-YGOTNLJHNe-Kf0qVIwCIQDr4oqk2KTpp8LKn5wxzGvtCAZ-BQDPMlV12QsQikb0Rg%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIgK6jInHJ1j4mXYS1YtxsIwNnjBtoemIaagyjjrzKUqv0CIQDpNZwxXYbo5IdowUuS7K4a7mR9LNrKxIGkGc4zspAPaw%3D%3D/playlist/index.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="beinsportshaber.tr" tvg-logo="https://i.imgur.com/QWo0x7S.jpg" group-title="Spor",beIN Sports Haber (HATA)
 https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798595697/ei/ERA0a_7_DvqFhc4P-vGOmAo/ip/85.110.193.34/id/i7UpPgxfZZ8.2/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr3---sn-u0g3uxax3-xncl.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCjeOi25NLfVd5fdt9NVtLnKcquNH1BzU799vGYI-Sm4bgczhwvVBCp9sFV_y9XJWOeeEresn--M/spc/nfZ8Zv6PdsA7rRWgLXDKG1HHTWLANntDxAdo-2gOC4PYn9217P9t-L_Hxhsm/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1738375/met/1798574098,/mh/FN/mm/44/mn/sn-u0g3uxax3-xncl/ms/lva/mv/m/mvi/3/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52227522/mt/1798573738/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgZRrUocVMPaN6XvRSMoRgbJ2_6HTQ5GLSD2PyTxK2dc8CIQDTUAYp2MeU4F4_gEXUvvz4raBERH62WDHzCLqPA7813A%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgHPjABrGLsr_8WnohuR3CnvO98euZgFAoa4ZEC6lxDJ0CIH7VX46sBL7xYSJXf9M7nsZy1aOgeYEdCF3qcRNcx0Vw/playlist/index.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="krt.tr" tvg-logo="https://s.krttv.com.tr/assets/web/favicons/android-icon-192x192.png" group-title="Haber",KRT (HATA)
 https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798595751/ei/RxA0a8SBI8fU6dsPwPDzwAs/ip/85.110.193.34/id/5172cb38f4a2c556/itag/616/source/youtube/requiressl/yes/ratebypass/yes/pfa/1/wft/1/sgovp/clen%3D4052489143%3Bdur%3D10314.133%3Bgir%3Dyes%3Bitag%3D356%3Blmt%3D1798529263795134/rqh/1/hls_chunk_host/rr4---sn-u0g3uxax3-xnce.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/380/met/1798574151,/mh/ZH/mm/31,29/mn/sn-u0g3uxax3-xnce,sn-nv47lnsk/ms/au,rdu/mv/m/mvi/4/pl/21/rms/au,au/force_finished/1/pcm2/no/initcwndbps/1738375/bui/AZIlyCgrGFlkCwLFCwpRhGxSifsmrv1dmA16vUL0-aNIPbGiU14NJ95-jqIVhzkdIduIfx5rq0fVwi40/spc/nfZ8Zt6GOITlMDU5-oCOBw9CTM5WoHA3jXI3lfFmYeijKQ3wuQ-DTAbSunK9wuM/vprv/1/playlist_type/CLEAN/dover/13/txp/5432234/epbp/1/mt/1798573794/fvip/2/short_key/1/keepalive/yes/fexp/51565115,52338435/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,wft,sgovp,rqh,xpc,force_finished,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRQIhAK0x8UvmJffly7itpCMFMJ8n69jj8O8auiA-2oZb6qBQAiBC1jUkTyAiu4jQWzVyY8-nlTi7Rvghtoba2NeaVozf7g%3D%3D/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIgXW8ccZbuAExgNNJK6FA8lIwyLR-xoEbA0LRXjcb76hQCIQDvHGL0holx6g4OO0OGGX3WZlTGh7xcYd-cDTlJExbvUA%3D%3D/playlist/index.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="tv100.tr" tvg-logo="https://televizyon.com.tr/logos/tv-100.webp" group-title="Haber",TV100 (HATA)
 https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798595769/ei/WRA0a8imBr-Lp-oPsMaFoQ4/ip/85.110.193.34/id/4WSvLRk83-c.2/itag/301/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D299/rqh/1/hls_chunk_host/rr2---sn-u0g3uxax3-xnce7.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCgZevc3yAWgBA-sl7v3avNayzUNav3bnkQ4hHoZ5iNZdqnsGW9xMScarZcpPcoSEN2TIxEUiH29/spc/nfZ8ZnHAViw_P1IM04PGCXcfAnOWDBjjZcT2gklYunb9wB-Di2A-YYmar2RA/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1738375/met/1798574169,/mh/Jb/mm/44/mn/sn-u0g3uxax3-xnce7/ms/lva/mv/m/mvi/2/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52227522/mt/1798573738/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgBVN5dFLI5hGv9zdEATr-lyCx_10K5iMwnX6Z2Q0xSRkCIQCc7mSqLiP4WHIa3mN-2FyCFOGHcikTs0jBsxnyD2DI-w%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgaF7G1cC3TEnk1jsAoDWSw-l28XxprRQLO30mNlz0ANICICSLFWEieIGcrOK8LOtUxcdBR5bNV3psbVXVP5yN6A5D/playlist/index.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="ulketv.tr" tvg-logo="https://televizyon.com.tr/logos/ulke-tv.webp" group-title="Haber",Ülke TV (HATA)
 https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798595777/ei/YRA0a5uFMbHni9oPweDOkA0/ip/85.110.193.34/id/ZjNKzPq0Fww.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-u0g3uxax3-xncl.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCikvTGnGE5aLbfufe0A4MB-bGGQ3HOISN550sYTYaGS6_SJolHz3JntDDsPtCxo0aPggHdVKo-_/spc/nfZ8ZkHSNYqgUGzBmGED17GvfFlt6YX6fNeBsgwRmbBiunKLGjn6nF61UlQv/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1745250/met/1798574178,/mh/SS/mm/44/mn/sn-u0g3uxax3-xncl/ms/lva/mv/m/mvi/1/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52227522,52338434,52406349/mt/1798573981/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgDanp8kbzgbkVKNCUhgnxdRoeYbDw7IWJWZ1WI043kDMCIFYTH2l2OLXSJGisxPCPP5R221d2g0KWQH0okxiFwWeu/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRgIhAM3L2qn8v4LI8W1dUzgdq6t9cUXAj9mOKtmXeW_ioFZqAiEA3z4oSpuaFEOry6gy9yOHspqDgYABxt6xbyLXMvnDiIE%3D/playlist/index.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="haberglobal.tr" tvg-logo="https://televizyon.com.tr/logos/haber-global.webp" group-title="Haber",Haber Global (HATA)
 https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798595785/ei/aRA0a5TbMJjui9oP8p-A-QE/ip/85.110.193.34/id/EqoCJ8BPxtE.368/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-u0g3uxax3-xnce7.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCh6CxvE5_dA_nYWAvrLZVTzsQrewF_bvkgAc-_x5bT30tHsFPts1cwyt8Wr5kl6iFXydmRbabEQ/spc/nfZ8Zm3cdRY__Dg2VOckAZBMy3Yhn9jhEvu1JKo5GxUQxK_YbOdRFMqQh4Ew/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1738375/met/1798574186,/mh/UE/mm/44/mn/sn-u0g3uxax3-xnce7/ms/lva/mv/m/mvi/1/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52227521,52338434/mt/1798573738/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIhALh1Gtg90UlPpHzPeTkvdYognYUtB6GamK8DuOITQwNmAiAuEp_xvYwdH4LfoiC2qz8juszNlc4Ha823_8kg_ThJsA%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAOc082Ux-uWBSbgvve65lHZB357KGe-Tx0XiEoxjgh2lAiBPSdKdTluMox8oD9QSHpq0LbP8GWkaQIg5vDMfW48n5Q%3D%3D/playlist/index.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="haberturk.tr" tvg-logo="https://televizyon.com.tr/logos/haberturk.webp" group-title="Haber",Habertürk (HATA)
 https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798595793/ei/cRA0a7D8BfnDx_APv8Gi6Qc/ip/85.110.193.34/id/LKrcsLN1-n0.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr5---sn-u0g3uxax3-xncl.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCjuaFAvzUhEI2yXKJGbnnHnQROn6p6sJUL50VmLMmBrOQVheDg7Y0KWtMFctsUTfuyyy_qg9Mzg/spc/nfZ8Zh32RXy6NSeoezCfcP2-un7JR3R9URV9txv2NXkZFN-JN6C7x0Vx-CxP/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1738375/met/1798574193,/mh/9x/mm/44/mn/sn-u0g3uxax3-xncl/ms/lva/mv/m/mvi/5/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116/mt/1798573738/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIhAPEY8RwsnH2xV-4vyQJEbXOSmfa7bPGQ8g3j5iR-Q3sqAiB6L5wpVT46P8tLU69LlYN0P4RxQ55AiqawzOuY9z3YGw%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIgfTMwYXwTliaYvzgSl53WS2CAFh4WZvDgHAZIwuLDmeQCIQC0Y2NvtgSASl-pF89-Tac-gbUfyKSM6dzX2loZ6UHGmw%3D%3D/playlist/index.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="sozcutv.tr" tvg-logo="https://televizyon.com.tr/logos/sozcu-tv.webp" group-title="Haber",Sözcü TV (HATA)
 https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798595801/ei/eRA0a9jCBceL_NUP08Wd4Qw/ip/85.110.193.34/id/ztmY_cCtUl0.4/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr3---sn-u0g3uxax3-xnce.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCh6LylCfL23n6RW6GGowdt9Aj868q-HKWJNL8ruwiJQ5jhpenYD0cnDNH4NuknKmf7DlI4JfmAj/spc/nfZ8ZgExFLfn9yrOoYqwPeVMcD1BtCy_7uPLA3o8YXE1Ba7BN9Px_Imdr3jO/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1738375/met/1798574201,/mh/2L/mm/44/mn/sn-u0g3uxax3-xnce/ms/lva/mv/m/mvi/3/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52227521/mt/1798573738/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgNx4M5qbZWiq_VDQ7x9r0emJLttRYW9fOOpUeGq7IVg4CID7LmzWHzToDivlbAkDZqUa_wS01kj8ddL_Tl-s-rq7K/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRgIhAM6Vo82knaRTZCJr7fdUil2jh9HW0FGgvlt2iP6eUbkfAiEAx8RB9Iti0TiY4QJu01SLmFM88TCJ9KmTLlnzAwELCyM%3D/playlist/index.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="akittv.tr" tvg-logo="https://televizyon.com.tr/logos/akit-tv.webp" group-title="Haber",Akit TV (HATA)
 https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798595831/ei/lhA0a5-yO6Cmhc4P9ePRiAQ/ip/85.110.193.34/id/N3b7VDAp5dc.1/itag/95/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D136/rqh/1/hls_chunk_host/rr2---sn-u0g3uxax3-xnce.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCgsP-wziyuMkFzh7IKSqev3PsIk05D7pAnNqBGK57dKZfElbm9Rr-KASf3D6OT2Em1pcEyqUfei/spc/nfZ8ZuZl_OPK5dhYixUqpYnYONyfGcvfxJcIlGD2gh9NhW_XFBKYTbhv0l3e/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1738375/met/1798574231,/mh/lt/mm/44/mn/sn-u0g3uxax3-xnce/ms/lva/mv/m/mvi/2/pcm2cms/yes/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116/mt/1798573738/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIhANyU6zOlImq-BbHOCkLoTuZE7PUmCktjksO56zdYQAH-AiAJiA8Btfiu9-MI3s2kmeJGLPGnCZJFV3aVpxf3o_cZHQ%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pcm2cms,pl,rms/lsig/APaTxxMwRQIhAMPmw20x_mF8UToRzf287WhdS5lrb-73PxgfG4rfyh1QAiBh-_EOGFE2ynTsDva0IiWD3okfhZsOhkA0CM8WdnMwzw%3D%3D/playlist/index.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="semerkandtv.tr" tvg-logo="https://www.semerkandtv.com.tr/assets/brand/favicon.ico" group-title="Yaşam",Semerkand TV (HATA)
 https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798595888/ei/0BA0a5_aMue4v_IP1qPQsAM/ip/85.110.193.34/id/yekgywg1_qg.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr6---sn-u0g3uxax3-xncl.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/bui/AZIlyCjDZQXEKx8NT89Cfdphji7UpdoUXKiRQ_QEPs6t2cvMORVcCRWVGNKJ8KkEy7trKyEQjLLCUrRx/spc/nfZ8ZpJISd_YlhSw90aXb9h58vjxzq3wFln4owoRE-ggYE4bNWn30Az0gkG3/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1745250/met/1798574289,/mh/50/mm/44/mn/sn-u0g3uxax3-xncl/ms/lva/mv/m/mvi/6/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/rwd/1/keepalive/yes/fexp/51565115/mt/1798573981/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgfVFiJRNLkSRSK0cJTf36ccrrHN6TYskKYViocfR4P_UCIBvuqvzrjOZs6_JvqQFLAYKPOtnlZhGiB1WSpEV8SoSy/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgeNJdr6yVRTfnQNQ_zSOQc943-7FDRUx76C27IbVelSoCIG2eoqJ9ruL3xx1-S5sfNuJQ0dHZvRZRYjPuk7_eLG_o/playlist/index.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="tbmmtv.tr" tvg-logo="https://televizyon.com.tr/logos/tbmm-tv.webp" group-title="Haber",TBMM TV (720p)
 https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Finest TV" tvg-name="Finest TV" group-title="Yerel & Bolgesel",Finest TV
+https://media.finest.tv/hls/live.m3u8
 # SOURCE: github:tcelik40/iptv-turkiye/turkiye_iptv.m3u
-# SOURCE-UPDATED: 2027-01-01T01:54:24Z
+# SOURCE-UPDATED: 2027-01-02T01:59:09Z
 #EXTINF:-1 tvg-id="ElsharqTV.tr@SD" tvg-name="Elsharq TV" tvg-logo="https://i.imgur.com/8vmfZb5.png" group-title="Yerel & Diğer",Elsharq TV
 https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
-# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="Mekameleen TV" tvg-name="Mekameleen TV" group-title="Haber",Mekameleen TV
+# SOURCE: github:tcelik40/iptv-turkiye/turkiye_iptv.m3u
+# SOURCE-UPDATED: 2027-01-02T01:59:09Z
+#EXTINF:-1 tvg-id="MekameleenTV.tr@SD" tvg-name="Mekameleen TV" tvg-logo="https://i.imgur.com/q7iVchl.png" group-title="Haber",Mekameleen TV
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
-# SOURCE: github:FeridunN12/ibo-iptv-playlist/combined.m3u
-# SOURCE-UPDATED: 2026-12-31T10:00:31Z
-#EXTINF:-1 tvg-id="LoveNature.ca@HD" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Documentary",Love Nature HD (1080p)
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Love Nature" tvg-name="Love Nature" group-title="Yerel & Bolgesel",Love Nature
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="TRT World" tvg-name="TRT World" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/logo/202002/20200204/20200204000041006rlv_op.png" group-title="Haber",TRT World
-https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
-# SOURCE: github:FeridunN12/ibo-iptv-playlist/combined.m3u
-# SOURCE-UPDATED: 2026-12-31T10:00:31Z
-#EXTINF:-1 tvg-id="WestAzerbaijanTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/2/21/Urmia_TV.svg/960px-Urmia_TV.svg.png" group-title="General",West Azerbaijan TV (576p)
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="West Azerbaijan TV" tvg-name="West Azerbaijan TV" group-title="Yerel & Bolgesel",West Azerbaijan TV
 https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
 # SOURCE-UPDATED: 2026-12-26T07:03:48Z
 #EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW" tvg-logo="https://i.imgur.com/5EYjWK7.png" group-title="Ulusal",NOW
 https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
 # SOURCE: github:tcelik40/iptv-turkiye/turkiye_iptv.m3u
-# SOURCE-UPDATED: 2027-01-01T01:54:24Z
+# SOURCE-UPDATED: 2027-01-02T01:59:09Z
 #EXTINF:-1 tvg-id="NOW.tr@SD" tvg-name="NOW" tvg-logo="https://i.imgur.com/5EYjWK7.png" group-title="Ulusal",NOW
-https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=neulTUceu53A6uhVRJYtxQ&e=1798782572
+https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=R1guiJyprixX5wVFvOmZww&e=1798869505
+# SOURCE: github:tcelik40/iptv-turkiye/turkiye_iptv.m3u
+# SOURCE-UPDATED: 2027-01-02T01:59:09Z
+#EXTINF:-1 tvg-id="DiscoveryChannel.tr@SD" tvg-name="Discovery Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Sinema & Eğlence",Discovery Channel
+https://one.st23.lol/hls/discovery/index.m3u8
+# SOURCE: github:tcelik40/iptv-turkiye/turkiye_iptv.m3u
+# SOURCE-UPDATED: 2027-01-02T01:59:09Z
+#EXTINF:-1 tvg-id="NationalGeographic.tr@SD" tvg-name="National Geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Belgesel & Kültür",National Geographic
+https://one.st23.lol/hls/natgeo/index.m3u8
+# SOURCE: github:tcelik40/iptv-turkiye/turkiye_iptv.m3u
+# SOURCE-UPDATED: 2027-01-02T01:59:09Z
+#EXTINF:-1 tvg-id="NationalGeographicWild.tr@SD" tvg-name="National Geographic Wild" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Belgesel & Kültür",National Geographic Wild
+https://one.st23.lol/hls/natgeowild/index.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="vavtv.tr" tvg-logo="https://i.tmgrup.com.tr/vavtv/site/v2/c/i/vavtv-logo.svg" group-title="Ulusal",Vav TV (1080p)
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="anews.tr" tvg-logo="https://iahbr.tmgrup.com.tr/site/v2/i/aNews_1200x630.png" group-title="Uluslararası",A News (1080p)
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="DMAX" tvg-name="DMAX" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/fileEntity/20180317/001300/001300000008479147/5c2c1b13-5607-4237-baad-79b43ed867d5.png" group-title="Belgesel & Kultur",DMAX
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="KRT" tvg-name="KRT" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/logo/202401/20240118/96/1039569395805eb7f426_op.png" group-title="Haber",KRT
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
@@ -1007,11 +1018,11 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/s
 #EXTINF:-1 group-title="Kesif",Haberturk
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv_1080p.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="showmax.tr" tvg-logo="https://www.showmax.com.tr/assets/dist/images/base/logo.svg" group-title="Ulusal",ShowMax TV (1080p)
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="showtv.tr" tvg-logo="https://televizyon.com.tr/logos/show-tv.webp" group-title="Ulusal",Show TV (1080p)
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
@@ -1019,7 +1030,7 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
 #EXTINF:-1 tvg-id="ShowTV.tr" tvg-name="Show TV" tvg-logo="https://i.imgur.com/1l7SCCu.png" group-title="Ulusal",Show TV
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="showtv.tr" tvg-logo="https://televizyon.com.tr/logos/show-tv.webp" group-title="Ulusal",Show TV (720p)
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_720p.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
@@ -1039,7 +1050,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A Spor" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="Spor",A Spor
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 # SOURCE: github:Conakry-DT/epg/qazim-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="ATV" tvg-name="ATV" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20140406/001300/001300000008526498/c89730ab-fd3e-4ae9-8cb6-77ef1594328f.png" group-title="★ ULUSAL (Qazim)",ATV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
@@ -1047,7 +1058,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV" tvg-logo="https://i.imgur.com/HyVUwFC.png" group-title="Ulusal",ATV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="atv.tr" tvg-logo="https://iatv.tmgrup.com.tr/site/v2/i/atv-logo.png" group-title="Ulusal",ATV (1080p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_720p.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
@@ -1058,44 +1069,48 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 # SOURCE-UPDATED: 2026-12-26T07:03:48Z
 #EXTINF:-1 tvg-id="MinikaCocuk.tr" tvg-name="Minika Çocuk" tvg-logo="https://i.imgur.com/VCywMTv.png" group-title="Çocuk",Minika Çocuk
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
-# SOURCE: github:FeridunN12/ibo-iptv-playlist/combined.m3u
-# SOURCE-UPDATED: 2026-12-31T10:00:31Z
-#EXTINF:-1 tvg-id="MCTV.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/c/ca/MC_TV_logosu.png" group-title="Entertainment",MC TV (720p)
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="MC TV" tvg-name="MC TV" group-title="Yerel & Bolgesel",MC TV
 https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&output=playlist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="MC TV" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EMT%3C/text%3E%3C/svg%3E" group-title="TÜM KANALLAR (A-Z Sıralı)",MC TV
 https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&type=live&service=wowza&protocol=https&output=playlist.m3u8
-# SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
-#EXTINF:-1 tvg-id="BABY.TV.tr" tvg-name="Baby TV" tvg-logo="https://i.imgur.com/02kCsqR.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Baby TV
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="BabyTV" tvg-name="BabyTV" group-title="Yerel & Bolgesel",BabyTV
 https://saran-live.ercdn.net/babytv/index.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Disney Jr." tvg-name="Disney Jr." tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/logo/202506/20250624/66/1037336465715eb9542c_op.png" group-title="Cocuk",Disney Jr.
 https://saran-live.ercdn.net/disneyjunior/index.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="FX" tvg-name="FX" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20160211/001300/001300000000000741833/f018bfb0-0a96-4c16-8dd4-1c64eddfd098.png" group-title="★ ULUSAL (IPtv Github)",FX
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="FX" tvg-name="FX" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20160211/001300/001300000000000741833/f018bfb0-0a96-4c16-8dd4-1c64eddfd098.png" group-title="★ ULUSAL (Open-TV-Atlas)",FX
 https://saran-live.ercdn.net/fx/index.m3u8
-# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="Almahriah TV" tvg-name="Almahriah TV" group-title="Haber",Almahriah TV
+# SOURCE: github:tcelik40/iptv-turkiye/turkiye_iptv.m3u
+# SOURCE-UPDATED: 2027-01-02T01:59:09Z
+#EXTINF:-1 tvg-id="AlmahriahTV.tr@SD" tvg-name="Almahriah TV" tvg-logo="https://i.imgur.com/GgEeTNr.png" group-title="Haber",Almahriah TV
 https://starmenajo.com/hls/almahriah/index.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Ilke TV" tvg-name="Ilke TV" group-title="Haber",Ilke TV
 https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="Sat7 Türk" tvg-name="Sat7 Türk" group-title="Belgesel & Kultur",Sat7 Türk
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Sat 7 Turk" tvg-name="Sat 7 Turk" group-title="Belgesel & Kultur",Sat 7 Turk
 https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist.m3u8
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Sat 7 Turk" tvg-name="Sat 7 Turk" group-title="Belgesel & Kultur",Sat 7 Turk
+https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist_dvr.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
 # SOURCE-UPDATED: 2026-12-26T07:03:48Z
 #EXTINF:-1 tvg-id="Tele1.tr" tvg-name="TELE1" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Haber",TELE1
 https://tele1-live.ercdn.net/tele1/tele1.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="tjktv.tr" tvg-logo="https://televizyon.com.tr/logos/tjk-tv.webp" group-title="Spor",TJK TV (1080p)
 https://tjktv-live.tjk.org/taytv/taytv.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
@@ -1103,7 +1118,7 @@ https://tjktv-live.tjk.org/taytv/taytv.m3u8
 #EXTINF:-1 tvg-id="TJKTV.tr" tvg-name="TJK TV" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Spor",TJK TV
 https://tjktv-live.tjk.org/tjktv.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="TJK TV 2" tvg-name="TJK TV 2" group-title="Spor",TJK TV 2
 https://tjktv-live.tjk.org/tjktv2/tjktv2.m3u8
 # SOURCE: github:alpayaydemir-ui/tv-kanal-listesi/turkiye-ucretsiz.m3u
@@ -1111,7 +1126,7 @@ https://tjktv-live.tjk.org/tjktv2/tjktv2.m3u8
 #EXTINF:-1 group-title="Kesif",Sözcü TV
 https://trkvz-live.daioncdn.net/atv/atv.m3u8
 # SOURCE: github:Conakry-DT/epg/qazim-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="TRT 1" tvg-name="TRT 1" tvg-logo="https://itv224186.tmp.tivibu.com.tr:6430/images/poster/20250801839124.png" group-title="Qazim - Ulusal",TRT 1
 https://trt.daioncdn.net/trt-1/master.m3u8?app=web
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
@@ -1119,19 +1134,19 @@ https://trt.daioncdn.net/trt-1/master.m3u8?app=web
 #EXTINF:-1 tvg-id="TRTSporYildiz.tr" tvg-name="TRT Spor Yıldız" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg/960px-TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg.png" group-title="Spor",TRT Spor Yıldız
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 # SOURCE: github:tcelik40/iptv-turkiye/turkiye_iptv.m3u
-# SOURCE-UPDATED: 2027-01-01T01:54:24Z
+# SOURCE-UPDATED: 2027-01-02T01:59:09Z
 #EXTINF:-1 tvg-id="TRTSpor.tr@SD" tvg-name="TRT Spor" tvg-logo="https://i.imgur.com/6tv0zxh.png" group-title="Spor",TRT Spor
 https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor
-# SOURCE: github:FeridunN12/ibo-iptv-playlist/combined.m3u
-# SOURCE-UPDATED: 2026-12-31T10:00:31Z
-#EXTINF:-1 tvg-id="PersianaTurkiye.fr@SD" tvg-logo="" group-title="Entertainment",Persiana Turkiye
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Persiana Turkiye" tvg-name="Persiana Turkiye" group-title="Yerel & Bolgesel",Persiana Turkiye
 https://turkhls.persiana.live/hls/stream.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-id="24.TV.tr" tvg-name="24 TV" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="TÜM KANALLAR (A-Z Sıralı)",24 TV
 https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-id="360.HD.tr" tvg-name="360" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="TÜM KANALLAR (A-Z Sıralı)",360
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 # SOURCE: github:mahmutya-maker/turkiye-iptv/turkiye.m3u
@@ -1139,15 +1154,15 @@ https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 #EXTINF:-1 tvg-id="TV4.tr" tvg-name="TV 4" group-title="01 | Ulusal",TV 4
 https://turkmedya-live.ercdn.net/tv4/tv4_720p.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trteba.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17936012.png" group-title="Eğitim",TRT EBA İlkokul (720p)
 https://tv-e-okul00.medya.trt.com.tr/master.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trteba.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17936012.png" group-title="Eğitim",TRT EBA Ortaokul (720p)
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trteba.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17936012.png" group-title="Eğitim",TRT EBA Lise (720p)
 https://tv-e-okul02.medya.trt.com.tr/master.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
@@ -1155,11 +1170,11 @@ https://tv-e-okul02.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png" group-title="Ulusal",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 # SOURCE: github:Conakry-DT/epg/qazim-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="TRT 1" tvg-name="TRT 1" tvg-logo="https://itv224186.tmp.tivibu.com.tr:6430/images/poster/20250801839124.png" group-title="★ ULUSAL (Qazim)",TRT 1
 https://tv-trt1.medya.trt.com.tr/master_480.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trt1.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/10660277.png" group-title="Ulusal",TRT 1 (720p)
 https://tv-trt1.medya.trt.com.tr/master_720.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
@@ -1167,23 +1182,23 @@ https://tv-trt1.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="TRT2.tr" tvg-name="TRT 2" tvg-logo="https://i.imgur.com/iOCQdyD.png" group-title="Kültür & Yaşam",TRT 2
 https://tv-trt2.medya.trt.com.tr/master.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-id="TRT.3.-..SPOR.tr" tvg-name="TRT 3 / TBMM TV" tvg-logo="https://i.imgur.com/JrWFwBd.png" group-title="TÜM KANALLAR (A-Z Sıralı)",TRT 3 / TBMM TV
 https://tv-trt3.live.trt.com.tr/master.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trtarabi.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/7027905.png" group-title="Uluslararası",TRT Arabi (1080p)
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trtarabi.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/7027905.png" group-title="Uluslararası",TRT Arabi (720p)
 https://tv-trtarabi.medya.trt.com.tr/master_720.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trtavaz.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/7027789.png" group-title="Uluslararası",TRT Avaz (1080p)
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trtavaz.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/7027789.png" group-title="Uluslararası",TRT Avaz (720p)
 https://tv-trtavaz.medya.trt.com.tr/master_720.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
@@ -1195,23 +1210,23 @@ https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-name="TRT Çocuk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png" group-title="Çocuk",TRT Çocuk
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trtcocuk.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/13060701.png" group-title="Çocuk",TRT Çocuk (720p)
 https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trtdiyanetcocuk.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/16370726.png" group-title="Çocuk",TRT Diyanet Çocuk (1080p)
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trtdiyanetcocuk.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/16370726.png" group-title="Çocuk",TRT Diyanet Çocuk (720p)
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trtgenc.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/trtgenc-logo-yeni-21660543.png" group-title="Ulusal",TRT Genç (1080p)
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trtgenc.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/trtgenc-logo-yeni-21660543.png" group-title="Ulusal",TRT Genç (720p)
 https://tv-trtgenc.medya.trt.com.tr/master_720.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
@@ -1219,15 +1234,15 @@ https://tv-trtgenc.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="TRTHaber.tr" tvg-name="TRT Haber" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png" group-title="Haber",TRT Haber
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trthaber.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/8971102.png" group-title="Haber",TRT Haber (720p)
 https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trtkurdi.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/14812637.png" group-title="Uluslararası",TRT Kurdî (1080p)
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trtkurdi.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/14812637.png" group-title="Uluslararası",TRT Kurdî (720p)
 https://tv-trtkurdi.medya.trt.com.tr/master_720.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
@@ -1235,7 +1250,7 @@ https://tv-trtkurdi.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-name="TRT Müzik" tvg-logo="https://i.imgur.com/JgUzRH8.png" group-title="Müzik",TRT Müzik
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trtmuzik.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/12382043.png" group-title="Müzik",TRT Müzik (720p)
 https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
@@ -1247,7 +1262,7 @@ https://tv-trtspor1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTSpor.tr" tvg-name="TRT Spor" group-title="04 | Spor",TRT Spor
 https://tv-trtspor1.medya.trt.com.tr/master_720.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="TRT Spor Yıldız" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-spor-yildiz-tr.png" group-title="TÜM KANALLAR (A-Z Sıralı)",TRT Spor Yıldız
 https://tv-trtspor2.medya.trt.com.tr/master.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
@@ -1255,23 +1270,23 @@ https://tv-trtspor2.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTTurk.tr" tvg-name="TRT Türk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TRT_T%C3%BCrk_logo.svg/960px-TRT_T%C3%BCrk_logo.svg.png" group-title="Kültür & Yaşam",TRT Türk
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trtturk.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/11787778.png" group-title="Uluslararası",TRT Türk (720p)
 https://tv-trtturk.medya.trt.com.tr/master_720.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trtworld.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/7834584.png" group-title="Uluslararası",TRT World (1080p)
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="trtworld.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/7834584.png" group-title="Uluslararası",TRT World (720p)
 https://tv-trtworld.medya.trt.com.tr/master_720.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="benguturk.tr" tvg-logo="https://televizyon.com.tr/logos/benguturk.webp" group-title="Haber",Bengütürk (720p)
 https://tv.ensonhaber.com/benguturk/benguturk.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Bloomberg HT" tvg-name="Bloomberg HT" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20140406/001300/001300000008479056/2ac93cde-8cde-4032-b8c9-3743648ebd8c.png" group-title="Haber",Bloomberg HT
 https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
 # SOURCE: github:YananHelena/iptvson/playlist.m3u
@@ -1283,11 +1298,11 @@ https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 #EXTINF:-1 tvg-id="HaberturkTV.tr" tvg-name="Habertürk" tvg-logo="https://i.imgur.com/6Tw3rUp.png" group-title="Haber",Habertürk
 https://tv.ensonhaber.com/haberturk/haberturk.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-name="TV100" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tv100-tr.png" group-title="TÜM KANALLAR (A-Z Sıralı)",TV100
 https://tv.ensonhaber.com/tv100/tv100.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="24 TV" tvg-name="24 TV" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/fileEntity/20180508/001300/001300000008479203/a226bfdd-9fe8-4c1c-bc0f-f64e624830a6.png" group-title="Haber",24 TV
 https://tv.ensonhaber.com/tv24/tv24.m3u8
 # SOURCE: github:alpayaydemir-ui/tv-kanal-listesi/turkiye-ucretsiz.m3u
@@ -1295,7 +1310,7 @@ https://tv.ensonhaber.com/tv24/tv24.m3u8
 #EXTINF:-1 group-title="Kesif",TV100
 https://tv100-live.daioncdn.net/tv100/tv100_1080p.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="tv4.tr" tvg-logo="https://televizyon.com.tr/logos/tv4.webp" group-title="Ulusal",TV4 (1080p)
 https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
 # SOURCE: github:mahmutya-maker/turkiye-iptv/turkiye.m3u
@@ -1307,7 +1322,7 @@ https://tv8-live.daioncdn.net/tv8bucuk/tv8bucuk_1080p.m3u8
 #EXTINF:-1 tvg-id="TV8.tr" tvg-name="TV8" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png" group-title="Ulusal",TV8
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="tv8bucuk.tr" tvg-logo="https://televizyon.com.tr/logos/tv8-5.webp" group-title="Ulusal",TV8,5 (1080p)
 https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web&ce=3
 # SOURCE: github:alpayaydemir-ui/tv-kanal-listesi/turkiye-ucretsiz.m3u
@@ -1315,11 +1330,11 @@ https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web&ce=3
 #EXTINF:-1 tvg-id="TV85.tr" group-title="General",TV 8.5
 https://tv8.daioncdn.net/tv8bucuk/tv8bucuk_1080p.m3u8?app=tv8bucuk_web&ce=3
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="tvnet.tr" tvg-logo="http://www.tvnet.com.tr/img/index-image.jpg" group-title="Haber",Tvnet (720p)
 https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/chunklist.m3u8
 # SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
-# SOURCE-UPDATED: 2026-12-31T12:03:32Z
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
 #EXTINF:-1 tvg-id="TVNET.tr" tvg-name="TVNET" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tvnet-tr.png" group-title="TÜM KANALLAR (A-Z Sıralı)",TVNET
 https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8
 # SOURCE: github:alpayaydemir-ui/tv-kanal-listesi/turkiye-ucretsiz.m3u
@@ -1327,7 +1342,7 @@ https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8
 #EXTINF:-1 group-title="Kesif",TV Net
 https://tvnet-live.lg.mncdn.com/tvnet/tvnet/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="tytturk.tr" tvg-logo="https://televizyon.com.tr/logos/tyt-turk.webp" group-title="Haber",TYT Türk (720p)
 https://tytturk-live.ercdn.net/tytturk/tytturk.m3u8
 # SOURCE: github:alpayaydemir-ui/tv-kanal-listesi/turkiye-ucretsiz.m3u
@@ -1335,34 +1350,46 @@ https://tytturk-live.ercdn.net/tytturk/tytturk.m3u8
 #EXTINF:-1 group-title="Kesif",Tyt Türk
 https://tytturk-live.ercdn.net/tytturk/tytturk_1080p.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="nowtv.tr" tvg-logo="https://tpsbayxekmes.merlincdn.net//img/logos/logo.svg" group-title="Ulusal",NOW TV (720p)
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="NOW" tvg-name="NOW" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/logo/202502/20250213/48/1009529751885eb9b42e_op.png" group-title="Ulusal",NOW
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
+# SOURCE: github:umutderler66/turkiye-iptv-m3u-m3u8/kanallar.m3u
+# SOURCE-UPDATED: 2027-01-01T12:26:13Z
+#EXTINF:-1 tvg-name="Meltem TV" tvg-logo="https://i.imgur.com/C3m6w5S.png" group-title="TÜM KANALLAR (A-Z Sıralı)",Meltem TV
+https://vhxyrsly.rocketcdn.com/meltemtv/chunklist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="meltemtv.tr" tvg-logo="https://meltemtv.com.tr/uploads/favicon.jpg" group-title="Ulusal",Meltem TV (720p)
 https://vhxyrsly.rocketcdn.com/meltemtv/meltemtv.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Meltem TV" tvg-name="Meltem TV" tvg-logo="https://gbzottvsc11.tvplus.com.tr:33207/CPS/images/universal/film/film/poster/20140406/001300/001300000008656382/60b40ee9-f78c-4d35-9eee-650b3a545684.png" group-title="Belgesel & Kultur",Meltem TV
 https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Love Nature" tvg-name="Love Nature" group-title="Yerel & Bolgesel",Love Nature
+https://vizioaaaa-blueantmedia-usa-vizio-pghll.amagi.tv/playlist/vizioAAAA-blueantmedia-usa-vizio/playlist.m3u8
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Haber61 TV" tvg-name="Haber61 TV" group-title="Yerel & Bolgesel",Haber61 TV
 https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
 # SOURCE: github:admineren/tr-iptv/playlist.m3u
-# SOURCE-UPDATED: 2027-01-01T01:07:00Z
+# SOURCE-UPDATED: 2027-01-02T01:03:57Z
 #EXTINF:-1 tvg-id="yabantv.tr" tvg-logo="https://televizyon.com.tr/logos/yaban-tv.webp" group-title="Ulusal",Yaban TV (HATA)
 https://yayin1.canlitv.fun/canlitv/yabantv.stream/chunklist_w1014802036.m3u8?hash=277c4cdf681d33702502fd78b88ac5e9
 # SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
+#EXTINF:-1 tvg-id="Ada TV" tvg-name="Ada TV" group-title="Yerel & Bolgesel",Ada TV
+https://yayin1.canlitv.fun/live/kibrisadatv.stream/playlist.m3u8
+# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
+# SOURCE-UPDATED: 2027-01-01T15:01:55Z
 #EXTINF:-1 tvg-id="Finans Turk TV" tvg-name="Finans Turk TV" group-title="Haber",Finans Turk TV
 https://yayin30.haber100.com/live/finansturk/playlist.m3u8
-# SOURCE: github:Conakry-DT/epg/tr-tidox.m3u
-# SOURCE-UPDATED: 2026-12-31T13:21:39Z
-#EXTINF:-1 tvg-id="Zarok TV" tvg-name="Zarok TV" group-title="Cocuk",Zarok TV
+# SOURCE: github:tcelik40/iptv-turkiye/turkiye_iptv.m3u
+# SOURCE-UPDATED: 2027-01-02T01:59:09Z
+#EXTINF:-1 tvg-id="ZarokTV.tr@SD" tvg-name="Zarok TV" tvg-logo="https://i.imgur.com/o0eevnb.png" group-title="Yerel & Diğer",Zarok TV
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
